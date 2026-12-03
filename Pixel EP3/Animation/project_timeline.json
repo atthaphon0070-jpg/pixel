@@ -1,0 +1,226 @@
+{
+ "fps": 30,
+ "resolution": [
+  1080,
+  1920
+ ],
+ "duration": 68.4,
+ "narration_starts": {
+  "VOICE 01.mp3": 0.3,
+  "VOICE 02.mp3": 8.9,
+  "VOICE 03.mp3": 17.4,
+  "VOICE 04.mp3": 26.8,
+  "VOICE 05.mp3": 37.0,
+  "VOICE 06.mp3": 46.55,
+  "VOICE 07.mp3": 57.55
+ },
+ "labels": [
+  [
+   1.62,
+   4.3,
+   "IMPACT"
+  ],
+  [
+   10.9,
+   12.6,
+   "SOFT TISSUE COMPRESSION"
+  ],
+  [
+   13.0,
+   14.5,
+   "BONE FORCE"
+  ],
+  [
+   22.0,
+   23.6,
+   "PAIN SIGNAL"
+  ],
+  [
+   24.1,
+   26.2,
+   "PAIN SIGNAL"
+  ],
+  [
+   28.5,
+   31.6,
+   "RUPTURED CAPILLARIES"
+  ],
+  [
+   34.0,
+   36.6,
+   "BRUISE"
+  ],
+  [
+   38.3,
+   41.2,
+   "INFLAMMATION"
+  ],
+  [
+   42.0,
+   45.0,
+   "SWELLING"
+  ],
+  [
+   51.0,
+   54.0,
+   "DAYS LATER"
+  ]
+ ],
+ "subtitle_cues": [
+  [
+   0.3,
+   1.84,
+   "One careless step."
+  ],
+  [
+   2.3099999999999996,
+   3.77,
+   "One tiny toe."
+  ],
+  [
+   3.96,
+   5.890000000000001,
+   "So why does hitting it against a chair"
+  ],
+  [
+   5.91,
+   8.09,
+   "hurt so incredibly much?"
+  ],
+  [
+   8.9,
+   10.270000000000001,
+   "At the moment of impact,"
+  ],
+  [
+   10.290000000000001,
+   12.32,
+   "the soft tissue is suddenly compressed"
+  ],
+  [
+   12.34,
+   14.43,
+   "between the hard surface and bone,"
+  ],
+  [
+   14.510000000000002,
+   16.69,
+   "damaging some of the surrounding cells."
+  ],
+  [
+   17.4,
+   20.15,
+   "Your toes contain sensitive nerve endings."
+  ],
+  [
+   20.229999999999997,
+   22.689999999999998,
+   "The sudden pressure activates pain receptors,"
+  ],
+  [
+   22.709999999999997,
+   24.389999999999997,
+   "sending a powerful warning through your"
+  ],
+  [
+   24.409999999999997,
+   26.06,
+   "nervous system to your brain."
+  ],
+  [
+   26.8,
+   29.18,
+   "Tiny blood vessels may also rupture,"
+  ],
+  [
+   29.2,
+   31.110000000000003,
+   "allowing blood to leak into the surrounding"
+  ],
+  [
+   31.130000000000003,
+   32.03,
+   "tissue."
+  ],
+  [
+   32.11,
+   33.68,
+   "Even without an open wound,"
+  ],
+  [
+   33.7,
+   35.48,
+   "a bruise can begin to form beneath the"
+  ],
+  [
+   35.5,
+   36.4,
+   "skin."
+  ],
+  [
+   37.0,
+   39.42,
+   "Your body responds with inflammation."
+  ],
+  [
+   39.55,
+   41.629999999999995,
+   "Fluid builds up around the injured tissue,"
+  ],
+  [
+   41.65,
+   43.79,
+   "causing swelling and making your little"
+  ],
+  [
+   43.81,
+   45.9,
+   "toe even more sensitive."
+  ],
+  [
+   46.629999999999995,
+   48.779999999999994,
+   "Meanwhile, immune cells begin clearing"
+  ],
+  [
+   48.8,
+   50.849999999999994,
+   "damaged material and leaked blood."
+  ],
+  [
+   51.11,
+   52.38999999999999,
+   "Over the following days,"
+  ],
+  [
+   52.41,
+   54.589999999999996,
+   "the tissue gradually repairs itself,"
+  ],
+  [
+   54.61,
+   56.839999999999996,
+   "and the swelling begins to disappear."
+  ],
+  [
+   57.55,
+   59.79,
+   "A minor injury can heal naturally,"
+  ],
+  [
+   60.029999999999994,
+   62.23,
+   "but severe or persistent pain could"
+  ],
+  [
+   62.25,
+   63.269999999999996,
+   "mean a fracture."
+  ],
+  [
+   63.56999999999999,
+   66.44,
+   "All of this, from one careless step."
+  ]
+ ]
+}

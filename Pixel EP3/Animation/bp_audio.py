@@ -231,7 +231,9 @@ def build():
     # sidechain ducking from the narration envelope
     venv = np.abs(voice).max(1)
     k = int(0.25 * SR)
-    venv = np.convolve(venv, np.ones(k) / k, 'same')
+    cs = np.concatenate([[0], np.cumsum(venv)])
+    idx = np.arange(N)
+    venv = (cs[np.minimum(idx + k // 2, N)] - cs[np.maximum(idx - k // 2, 0)]) / k
     duck = 1 - 0.55 * np.clip(venv / 0.05, 0, 1)
     bed = (mus * 0.9 + fx * 1.0)
     bed[:, 0] *= duck; bed[:, 1] *= duck
