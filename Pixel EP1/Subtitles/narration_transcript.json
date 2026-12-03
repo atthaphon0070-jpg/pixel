@@ -1,0 +1,1017 @@
+{
+ "1": {
+  "text": "The moment your finger touches a flame, damage begins almost instantly. But beneath the surface, your body reacts in ways you can't even see.",
+  "words": [
+   [
+    " The",
+    0.0,
+    0.22
+   ],
+   [
+    " moment",
+    0.22,
+    0.58
+   ],
+   [
+    " your",
+    0.58,
+    0.8
+   ],
+   [
+    " finger",
+    0.8,
+    1.2
+   ],
+   [
+    " touches",
+    1.2,
+    1.56
+   ],
+   [
+    " a",
+    1.56,
+    1.74
+   ],
+   [
+    " flame,",
+    1.74,
+    2.14
+   ],
+   [
+    " damage",
+    2.5,
+    2.78
+   ],
+   [
+    " begins",
+    2.78,
+    3.24
+   ],
+   [
+    " almost",
+    3.24,
+    3.74
+   ],
+   [
+    " instantly.",
+    3.74,
+    4.58
+   ],
+   [
+    " But",
+    5.26,
+    5.52
+   ],
+   [
+    " beneath",
+    5.52,
+    6.04
+   ],
+   [
+    " the",
+    6.04,
+    6.32
+   ],
+   [
+    " surface,",
+    6.32,
+    6.68
+   ],
+   [
+    " your",
+    7.16,
+    7.24
+   ],
+   [
+    " body",
+    7.24,
+    7.54
+   ],
+   [
+    " reacts",
+    7.54,
+    7.98
+   ],
+   [
+    " in",
+    7.98,
+    8.16
+   ],
+   [
+    " ways",
+    8.16,
+    8.42
+   ],
+   [
+    " you",
+    8.42,
+    8.88
+   ],
+   [
+    " can't",
+    8.88,
+    9.42
+   ],
+   [
+    " even",
+    9.42,
+    9.56
+   ],
+   [
+    " see.",
+    9.56,
+    10.04
+   ]
+  ]
+ },
+ "2": {
+  "text": "As heat enters the skin, cells in the outer layers begin to break down. Their proteins lose shape, membranes weaken, and the tissue starts to suffer thermal damage.",
+  "words": [
+   [
+    " As",
+    0.0,
+    0.24
+   ],
+   [
+    " heat",
+    0.24,
+    0.52
+   ],
+   [
+    " enters",
+    0.52,
+    0.88
+   ],
+   [
+    " the",
+    0.88,
+    1.08
+   ],
+   [
+    " skin,",
+    1.08,
+    1.42
+   ],
+   [
+    " cells",
+    1.86,
+    2.08
+   ],
+   [
+    " in",
+    2.08,
+    2.3
+   ],
+   [
+    " the",
+    2.3,
+    2.38
+   ],
+   [
+    " outer",
+    2.38,
+    2.64
+   ],
+   [
+    " layers",
+    2.64,
+    3.0
+   ],
+   [
+    " begin",
+    3.0,
+    3.26
+   ],
+   [
+    " to",
+    3.26,
+    3.42
+   ],
+   [
+    " break",
+    3.42,
+    3.58
+   ],
+   [
+    " down.",
+    3.58,
+    3.94
+   ],
+   [
+    " Their",
+    4.44,
+    4.56
+   ],
+   [
+    " proteins",
+    4.56,
+    4.9
+   ],
+   [
+    " lose",
+    4.9,
+    5.24
+   ],
+   [
+    " shape,",
+    5.24,
+    5.64
+   ],
+   [
+    " membranes",
+    6.04,
+    6.48
+   ],
+   [
+    " weaken,",
+    6.48,
+    6.84
+   ],
+   [
+    " and",
+    7.38,
+    7.42
+   ],
+   [
+    " the",
+    7.42,
+    7.52
+   ],
+   [
+    " tissue",
+    7.52,
+    7.84
+   ],
+   [
+    " starts",
+    7.84,
+    8.16
+   ],
+   [
+    " to",
+    8.16,
+    8.4
+   ],
+   [
+    " suffer",
+    8.4,
+    8.62
+   ],
+   [
+    " thermal",
+    8.62,
+    9.06
+   ],
+   [
+    " damage.",
+    9.06,
+    9.46
+   ]
+  ]
+ },
+ "3": {
+  "text": "At the same time, pain receptors are triggered. They send urgent electrical signals through nearby nerves, warning your brain that something is wrong.",
+  "words": [
+   [
+    " At",
+    0.0,
+    0.24
+   ],
+   [
+    " the",
+    0.24,
+    0.34
+   ],
+   [
+    " same",
+    0.34,
+    0.56
+   ],
+   [
+    " time,",
+    0.56,
+    0.86
+   ],
+   [
+    " pain",
+    1.2,
+    1.44
+   ],
+   [
+    " receptors",
+    1.44,
+    1.9
+   ],
+   [
+    " are",
+    1.9,
+    2.1
+   ],
+   [
+    " triggered.",
+    2.1,
+    2.4
+   ],
+   [
+    " They",
+    2.9,
+    3.0
+   ],
+   [
+    " send",
+    3.0,
+    3.24
+   ],
+   [
+    " urgent",
+    3.24,
+    3.7
+   ],
+   [
+    " electrical",
+    3.7,
+    4.04
+   ],
+   [
+    " signals",
+    4.04,
+    4.64
+   ],
+   [
+    " through",
+    4.64,
+    4.9
+   ],
+   [
+    " nearby",
+    4.9,
+    5.24
+   ],
+   [
+    " nerves,",
+    5.24,
+    5.74
+   ],
+   [
+    " warning",
+    6.0,
+    6.3
+   ],
+   [
+    " your",
+    6.3,
+    6.52
+   ],
+   [
+    " brain",
+    6.52,
+    6.82
+   ],
+   [
+    " that",
+    6.82,
+    7.02
+   ],
+   [
+    " something",
+    7.02,
+    7.48
+   ],
+   [
+    " is",
+    7.48,
+    7.74
+   ],
+   [
+    " wrong.",
+    7.74,
+    8.02
+   ]
+  ]
+ },
+ "4": {
+  "text": "That sharp burning pain is actually your body's alarm system. It tells you to pull away fast, helping limit the damage before it spreads deeper.",
+  "words": [
+   [
+    " That",
+    0.0,
+    0.22
+   ],
+   [
+    " sharp",
+    0.22,
+    0.68
+   ],
+   [
+    " burning",
+    0.68,
+    1.18
+   ],
+   [
+    " pain",
+    1.18,
+    1.6
+   ],
+   [
+    " is",
+    1.6,
+    1.88
+   ],
+   [
+    " actually",
+    1.88,
+    2.38
+   ],
+   [
+    " your",
+    2.38,
+    2.58
+   ],
+   [
+    " body's",
+    2.58,
+    2.96
+   ],
+   [
+    " alarm",
+    2.96,
+    3.24
+   ],
+   [
+    " system.",
+    3.24,
+    3.68
+   ],
+   [
+    " It",
+    4.1,
+    4.3
+   ],
+   [
+    " tells",
+    4.3,
+    4.54
+   ],
+   [
+    " you",
+    4.54,
+    4.7
+   ],
+   [
+    " to",
+    4.7,
+    4.82
+   ],
+   [
+    " pull",
+    4.82,
+    5.08
+   ],
+   [
+    " away",
+    5.08,
+    5.34
+   ],
+   [
+    " fast,",
+    5.34,
+    5.84
+   ],
+   [
+    " helping",
+    6.32,
+    6.48
+   ],
+   [
+    " limit",
+    6.48,
+    6.84
+   ],
+   [
+    " the",
+    6.84,
+    7.02
+   ],
+   [
+    " damage",
+    7.02,
+    7.36
+   ],
+   [
+    " before",
+    7.36,
+    7.86
+   ],
+   [
+    " it",
+    7.86,
+    8.18
+   ],
+   [
+    " spreads",
+    8.18,
+    8.44
+   ],
+   [
+    " deeper.",
+    8.44,
+    8.78
+   ]
+  ]
+ },
+ "5": {
+  "text": "If the heat is strong enough, the injured layers of skin may begin to separate. Fluid collects between them, creating a blister that protects the fragile tissue underneath.",
+  "words": [
+   [
+    " If",
+    0.0,
+    0.16
+   ],
+   [
+    " the",
+    0.16,
+    0.3
+   ],
+   [
+    " heat",
+    0.3,
+    0.52
+   ],
+   [
+    " is",
+    0.52,
+    0.66
+   ],
+   [
+    " strong",
+    0.66,
+    0.98
+   ],
+   [
+    " enough,",
+    0.98,
+    1.28
+   ],
+   [
+    " the",
+    1.66,
+    1.74
+   ],
+   [
+    " injured",
+    1.74,
+    2.04
+   ],
+   [
+    " layers",
+    2.04,
+    2.34
+   ],
+   [
+    " of",
+    2.34,
+    2.54
+   ],
+   [
+    " skin",
+    2.54,
+    2.88
+   ],
+   [
+    " may",
+    2.88,
+    3.16
+   ],
+   [
+    " begin",
+    3.16,
+    3.38
+   ],
+   [
+    " to",
+    3.38,
+    3.5
+   ],
+   [
+    " separate.",
+    3.5,
+    3.96
+   ],
+   [
+    " Fluid",
+    4.48,
+    4.88
+   ],
+   [
+    " collects",
+    4.88,
+    5.22
+   ],
+   [
+    " between",
+    5.22,
+    5.58
+   ],
+   [
+    " them,",
+    5.58,
+    5.92
+   ],
+   [
+    " creating",
+    6.14,
+    6.4
+   ],
+   [
+    " a",
+    6.4,
+    6.56
+   ],
+   [
+    " blister",
+    6.56,
+    6.96
+   ],
+   [
+    " that",
+    6.96,
+    7.2
+   ],
+   [
+    " protects",
+    7.2,
+    7.56
+   ],
+   [
+    " the",
+    7.56,
+    7.76
+   ],
+   [
+    " fragile",
+    7.76,
+    8.12
+   ],
+   [
+    " tissue",
+    8.12,
+    8.52
+   ],
+   [
+    " underneath.",
+    8.52,
+    8.94
+   ]
+  ]
+ },
+ "6": {
+  "text": "Then the repair process begins. Immune cells clear away damaged tissue, blood flow increases, and surviving skin cells start dividing to rebuild the injured area.",
+  "words": [
+   [
+    " Then",
+    0.0,
+    0.36
+   ],
+   [
+    " the",
+    0.36,
+    0.58
+   ],
+   [
+    " repair",
+    0.58,
+    0.96
+   ],
+   [
+    " process",
+    0.96,
+    1.36
+   ],
+   [
+    " begins.",
+    1.36,
+    1.88
+   ],
+   [
+    " Immune",
+    2.5,
+    2.86
+   ],
+   [
+    " cells",
+    2.86,
+    3.16
+   ],
+   [
+    " clear",
+    3.16,
+    3.6
+   ],
+   [
+    " away",
+    3.6,
+    3.86
+   ],
+   [
+    " damaged",
+    3.86,
+    4.24
+   ],
+   [
+    " tissue,",
+    4.24,
+    4.74
+   ],
+   [
+    " blood",
+    5.04,
+    5.24
+   ],
+   [
+    " flow",
+    5.24,
+    5.5
+   ],
+   [
+    " increases,",
+    5.5,
+    6.04
+   ],
+   [
+    " and",
+    6.38,
+    6.42
+   ],
+   [
+    " surviving",
+    6.42,
+    6.94
+   ],
+   [
+    " skin",
+    6.94,
+    7.32
+   ],
+   [
+    " cells",
+    7.32,
+    7.7
+   ],
+   [
+    " start",
+    7.7,
+    8.0
+   ],
+   [
+    " dividing",
+    8.0,
+    8.52
+   ],
+   [
+    " to",
+    8.52,
+    8.88
+   ],
+   [
+    " rebuild",
+    8.88,
+    9.42
+   ],
+   [
+    " the",
+    9.42,
+    9.72
+   ],
+   [
+    " injured",
+    9.72,
+    10.0
+   ],
+   [
+    " area.",
+    10.0,
+    10.38
+   ]
+  ]
+ },
+ "7": {
+  "text": "Healing doesn't happen in seconds, of course. This is a time lapse view of what your body does over time. Little by little, new skin forms, the wound closes, and the surface becomes whole again. All from one brief touch of a flame.",
+  "words": [
+   [
+    " Healing",
+    0.0,
+    0.32
+   ],
+   [
+    " doesn't",
+    0.32,
+    0.72
+   ],
+   [
+    " happen",
+    0.72,
+    1.0
+   ],
+   [
+    " in",
+    1.0,
+    1.16
+   ],
+   [
+    " seconds,",
+    1.16,
+    1.54
+   ],
+   [
+    " of",
+    1.82,
+    1.9
+   ],
+   [
+    " course.",
+    1.9,
+    2.12
+   ],
+   [
+    " This",
+    2.78,
+    2.92
+   ],
+   [
+    " is",
+    2.92,
+    3.06
+   ],
+   [
+    " a",
+    3.06,
+    3.16
+   ],
+   [
+    " time",
+    3.16,
+    3.42
+   ],
+   [
+    " lapse",
+    3.42,
+    3.7
+   ],
+   [
+    " view",
+    3.7,
+    3.98
+   ],
+   [
+    " of",
+    3.98,
+    4.18
+   ],
+   [
+    " what",
+    4.18,
+    4.32
+   ],
+   [
+    " your",
+    4.32,
+    4.44
+   ],
+   [
+    " body",
+    4.44,
+    4.74
+   ],
+   [
+    " does",
+    4.74,
+    5.04
+   ],
+   [
+    " over",
+    5.04,
+    5.22
+   ],
+   [
+    " time.",
+    5.22,
+    5.6
+   ],
+   [
+    " Little",
+    6.16,
+    6.4
+   ],
+   [
+    " by",
+    6.4,
+    6.6
+   ],
+   [
+    " little,",
+    6.6,
+    6.88
+   ],
+   [
+    " new",
+    7.2,
+    7.36
+   ],
+   [
+    " skin",
+    7.36,
+    7.62
+   ],
+   [
+    " forms,",
+    7.62,
+    8.14
+   ],
+   [
+    " the",
+    8.52,
+    8.6
+   ],
+   [
+    " wound",
+    8.6,
+    8.84
+   ],
+   [
+    " closes,",
+    8.84,
+    9.32
+   ],
+   [
+    " and",
+    9.78,
+    9.86
+   ],
+   [
+    " the",
+    9.86,
+    9.96
+   ],
+   [
+    " surface",
+    9.96,
+    10.3
+   ],
+   [
+    " becomes",
+    10.3,
+    10.74
+   ],
+   [
+    " whole",
+    10.74,
+    11.02
+   ],
+   [
+    " again.",
+    11.02,
+    11.3
+   ],
+   [
+    " All",
+    11.9,
+    12.18
+   ],
+   [
+    " from",
+    12.18,
+    12.46
+   ],
+   [
+    " one",
+    12.46,
+    12.76
+   ],
+   [
+    " brief",
+    12.76,
+    13.16
+   ],
+   [
+    " touch",
+    13.16,
+    13.5
+   ],
+   [
+    " of",
+    13.5,
+    13.7
+   ],
+   [
+    " a",
+    13.7,
+    13.78
+   ],
+   [
+    " flame.",
+    13.78,
+    14.1
+   ]
+  ]
+ }
+}

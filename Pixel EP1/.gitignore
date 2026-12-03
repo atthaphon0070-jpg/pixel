@@ -1,0 +1,4 @@
+Render/*.mp4
+__pycache__/
+Sound_Effects/stem_*.wav
+Render/previews/

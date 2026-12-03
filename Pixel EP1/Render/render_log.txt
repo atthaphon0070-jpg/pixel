@@ -1,0 +1,43 @@
+frame 0/2268  0s elapsed
+frame 60/2268  4s elapsed
+frame 120/2268  13s elapsed
+frame 180/2268  21s elapsed
+frame 240/2268  30s elapsed
+/home/user/pixel/Pixel EP1/Animation/biopixel/core.py:47: RuntimeWarning: divide by zero encountered in divide
+  t = np.clip((x - a) / (b - a), 0, 1)
+/home/user/pixel/Pixel EP1/Animation/biopixel/core.py:47: RuntimeWarning: divide by zero encountered in divide
+  t = np.clip((x - a) / (b - a), 0, 1)
+frame 300/2268  44s elapsed
+frame 360/2268  62s elapsed
+frame 420/2268  77s elapsed
+frame 480/2268  92s elapsed
+frame 540/2268  110s elapsed
+frame 600/2268  127s elapsed
+frame 660/2268  145s elapsed
+frame 720/2268  161s elapsed
+frame 780/2268  180s elapsed
+frame 840/2268  199s elapsed
+frame 900/2268  211s elapsed
+frame 960/2268  219s elapsed
+frame 1020/2268  232s elapsed
+frame 1080/2268  250s elapsed
+frame 1140/2268  271s elapsed
+frame 1200/2268  287s elapsed
+frame 1260/2268  304s elapsed
+frame 1320/2268  322s elapsed
+frame 1380/2268  337s elapsed
+frame 1440/2268  352s elapsed
+frame 1500/2268  364s elapsed
+frame 1560/2268  383s elapsed
+frame 1620/2268  405s elapsed
+frame 1680/2268  425s elapsed
+frame 1740/2268  445s elapsed
+frame 1800/2268  464s elapsed
+frame 1860/2268  479s elapsed
+frame 1920/2268  501s elapsed
+frame 1980/2268  519s elapsed
+frame 2040/2268  533s elapsed
+frame 2100/2268  548s elapsed
+frame 2160/2268  560s elapsed
+frame 2220/2268  575s elapsed
+done 593.0762023925781
