@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+Pixel EP2/Render/*
+!Pixel EP2/Render/.gitkeep
