@@ -1,0 +1,557 @@
+{
+ "VOICE 01.mp3": {
+  "text": "A venomous snake strikes fast. Its fangs pierce the skin and inject venom deep into the tissue.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.18
+   ],
+   [
+    " venomous",
+    0.18,
+    0.64
+   ],
+   [
+    " snake",
+    0.64,
+    0.92
+   ],
+   [
+    " strikes",
+    0.92,
+    1.34
+   ],
+   [
+    " fast.",
+    1.34,
+    1.84
+   ],
+   [
+    " Its",
+    2.48,
+    2.58
+   ],
+   [
+    " fangs",
+    2.58,
+    3.0
+   ],
+   [
+    " pierce",
+    3.0,
+    3.42
+   ],
+   [
+    " the",
+    3.42,
+    3.62
+   ],
+   [
+    " skin",
+    3.62,
+    3.96
+   ],
+   [
+    " and",
+    3.96,
+    4.22
+   ],
+   [
+    " inject",
+    4.22,
+    4.52
+   ],
+   [
+    " venom",
+    4.52,
+    4.9
+   ],
+   [
+    " deep",
+    4.9,
+    5.28
+   ],
+   [
+    " into",
+    5.28,
+    5.6
+   ],
+   [
+    " the",
+    5.6,
+    5.76
+   ],
+   [
+    " tissue.",
+    5.76,
+    6.06
+   ]
+  ]
+ },
+ "VOICE 02.mp3": {
+  "text": "The venom spreads beneath the skin, moving through the spaces between cells.",
+  "words": [
+   [
+    " The",
+    0.0,
+    0.2
+   ],
+   [
+    " venom",
+    0.2,
+    0.46
+   ],
+   [
+    " spreads",
+    0.46,
+    0.98
+   ],
+   [
+    " beneath",
+    0.98,
+    1.36
+   ],
+   [
+    " the",
+    1.36,
+    1.6
+   ],
+   [
+    " skin,",
+    1.6,
+    1.96
+   ],
+   [
+    " moving",
+    2.38,
+    2.66
+   ],
+   [
+    " through",
+    2.66,
+    2.94
+   ],
+   [
+    " the",
+    2.94,
+    3.08
+   ],
+   [
+    " spaces",
+    3.08,
+    3.5
+   ],
+   [
+    " between",
+    3.5,
+    3.96
+   ],
+   [
+    " cells.",
+    3.96,
+    4.38
+   ]
+  ]
+ },
+ "VOICE 03.mp3": {
+  "text": "Almost immediately, toxic enzymes begin damaging nearby cells and breaking down tissue.",
+  "words": [
+   [
+    " Almost",
+    0.0,
+    0.36
+   ],
+   [
+    " immediately,",
+    0.36,
+    1.1
+   ],
+   [
+    " toxic",
+    1.66,
+    1.88
+   ],
+   [
+    " enzymes",
+    1.88,
+    2.48
+   ],
+   [
+    " begin",
+    2.48,
+    2.78
+   ],
+   [
+    " damaging",
+    2.78,
+    3.26
+   ],
+   [
+    " nearby",
+    3.26,
+    3.58
+   ],
+   [
+    " cells",
+    3.58,
+    4.06
+   ],
+   [
+    " and",
+    4.06,
+    4.36
+   ],
+   [
+    " breaking",
+    4.36,
+    4.68
+   ],
+   [
+    " down",
+    4.68,
+    4.96
+   ],
+   [
+    " tissue.",
+    4.96,
+    5.24
+   ]
+  ]
+ },
+ "VOICE 04.mp3": {
+  "text": "Small blood vessels become leaky and fragile. Fluid escapes and the area starts to swell.",
+  "words": [
+   [
+    " Small",
+    0.0,
+    0.42
+   ],
+   [
+    " blood",
+    0.42,
+    0.7
+   ],
+   [
+    " vessels",
+    0.7,
+    1.06
+   ],
+   [
+    " become",
+    1.06,
+    1.44
+   ],
+   [
+    " leaky",
+    1.44,
+    2.0
+   ],
+   [
+    " and",
+    2.0,
+    2.12
+   ],
+   [
+    " fragile.",
+    2.12,
+    2.62
+   ],
+   [
+    " Fluid",
+    3.34,
+    3.5
+   ],
+   [
+    " escapes",
+    3.5,
+    3.9
+   ],
+   [
+    " and",
+    3.9,
+    4.4
+   ],
+   [
+    " the",
+    4.4,
+    4.5
+   ],
+   [
+    " area",
+    4.5,
+    4.82
+   ],
+   [
+    " starts",
+    4.82,
+    5.12
+   ],
+   [
+    " to",
+    5.12,
+    5.42
+   ],
+   [
+    " swell.",
+    5.42,
+    5.7
+   ]
+  ]
+ },
+ "VOICE 05.mp3": {
+  "text": "Some snake venoms can destroy tissue, trigger bleeding, and cause severe pain within minutes.",
+  "words": [
+   [
+    " Some",
+    0.0,
+    0.28
+   ],
+   [
+    " snake",
+    0.28,
+    0.64
+   ],
+   [
+    " venoms",
+    0.64,
+    1.08
+   ],
+   [
+    " can",
+    1.08,
+    1.24
+   ],
+   [
+    " destroy",
+    1.24,
+    1.6
+   ],
+   [
+    " tissue,",
+    1.6,
+    2.12
+   ],
+   [
+    " trigger",
+    2.54,
+    2.66
+   ],
+   [
+    " bleeding,",
+    2.66,
+    3.08
+   ],
+   [
+    " and",
+    3.52,
+    3.66
+   ],
+   [
+    " cause",
+    3.66,
+    3.9
+   ],
+   [
+    " severe",
+    3.9,
+    4.38
+   ],
+   [
+    " pain",
+    4.38,
+    4.8
+   ],
+   [
+    " within",
+    4.8,
+    5.06
+   ],
+   [
+    " minutes.",
+    5.06,
+    5.48
+   ]
+  ]
+ },
+ "VOICE 06.mp3": {
+  "text": "The body reacts with intense inflammation, but that response can add even more swelling and damage.",
+  "words": [
+   [
+    " The",
+    0.0,
+    0.2
+   ],
+   [
+    " body",
+    0.2,
+    0.44
+   ],
+   [
+    " reacts",
+    0.44,
+    0.8
+   ],
+   [
+    " with",
+    0.8,
+    1.06
+   ],
+   [
+    " intense",
+    1.06,
+    1.52
+   ],
+   [
+    " inflammation,",
+    1.52,
+    2.2
+   ],
+   [
+    " but",
+    2.62,
+    2.82
+   ],
+   [
+    " that",
+    2.82,
+    2.96
+   ],
+   [
+    " response",
+    2.96,
+    3.36
+   ],
+   [
+    " can",
+    3.36,
+    3.64
+   ],
+   [
+    " add",
+    3.64,
+    3.8
+   ],
+   [
+    " even",
+    3.8,
+    4.1
+   ],
+   [
+    " more",
+    4.1,
+    4.46
+   ],
+   [
+    " swelling",
+    4.46,
+    4.82
+   ],
+   [
+    " and",
+    4.82,
+    5.06
+   ],
+   [
+    " damage.",
+    5.06,
+    5.36
+   ]
+  ]
+ },
+ "VOICE 07.mp3": {
+  "text": "That's why a venomous snake bite is a medical emergency. Fast treatment can save tissue and save lives.",
+  "words": [
+   [
+    " That's",
+    0.0,
+    0.36
+   ],
+   [
+    " why",
+    0.36,
+    0.54
+   ],
+   [
+    " a",
+    0.54,
+    0.7
+   ],
+   [
+    " venomous",
+    0.7,
+    1.16
+   ],
+   [
+    " snake",
+    1.16,
+    1.4
+   ],
+   [
+    " bite",
+    1.4,
+    1.64
+   ],
+   [
+    " is",
+    1.64,
+    1.84
+   ],
+   [
+    " a",
+    1.84,
+    2.0
+   ],
+   [
+    " medical",
+    2.0,
+    2.34
+   ],
+   [
+    " emergency.",
+    2.34,
+    2.96
+   ],
+   [
+    " Fast",
+    3.6,
+    3.72
+   ],
+   [
+    " treatment",
+    3.72,
+    4.12
+   ],
+   [
+    " can",
+    4.12,
+    4.38
+   ],
+   [
+    " save",
+    4.38,
+    4.66
+   ],
+   [
+    " tissue",
+    4.66,
+    5.1
+   ],
+   [
+    " and",
+    5.1,
+    5.7
+   ],
+   [
+    " save",
+    5.7,
+    6.0
+   ],
+   [
+    " lives.",
+    6.0,
+    6.36
+   ]
+  ]
+ }
+}
