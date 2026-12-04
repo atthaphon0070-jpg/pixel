@@ -1,0 +1,89 @@
+{
+  "traits": {
+    "A": {
+      "tint": [
+        1.0,
+        0.985,
+        0.95
+      ],
+      "eye": 1.0,
+      "asym": 1.0,
+      "size": 1.06,
+      "brow": 0.55
+    },
+    "B": {
+      "tint": [
+        0.96,
+        0.98,
+        1.0
+      ],
+      "eye": 1.32,
+      "asym": 1.0,
+      "size": 1.0,
+      "brow": -0.45
+    },
+    "C": {
+      "tint": [
+        1.0,
+        0.97,
+        0.9
+      ],
+      "eye": 1.05,
+      "asym": 0.78,
+      "size": 0.96,
+      "brow": 0.0
+    }
+  },
+  "expressions": {
+    "neutral": {
+      "mouth": "smile"
+    },
+    "excited": {
+      "mouth": "grin",
+      "brow": 0.7,
+      "open": 1.25,
+      "brow_up": 0.08
+    },
+    "surprised": {
+      "mouth": "o",
+      "open": 1.35,
+      "psize": 0.55,
+      "brow_up": 0.12
+    },
+    "scared": {
+      "mouth": "o",
+      "open": 1.4,
+      "psize": 0.45,
+      "brow": -0.75,
+      "sweat": 1.0
+    },
+    "dizzy": {
+      "mouth": "wavy",
+      "dizzy": 1.0,
+      "t": 0.4
+    },
+    "determined": {
+      "mouth": "flat",
+      "brow": 0.9,
+      "open": 0.9
+    },
+    "confused": {
+      "mouth": "wavy",
+      "brow": -0.5,
+      "look": [
+        -0.6,
+        -0.4
+      ]
+    },
+    "tired": {
+      "mouth": "flat",
+      "lid": 0.45,
+      "brow": -0.3
+    },
+    "peaceful": {
+      "mouth": "calm",
+      "open": 0.05
+    }
+  },
+  "notes": "Procedural definition: engine.new_swimmer(kind, x, y, ang, size, **expression) + engine.draw_swimmer(img, cam, swimmer)."
+}
