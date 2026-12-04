@@ -1,0 +1,1 @@
+Reusable assets for this folder live as code in ../Animation (bp_bio.py: cells, capsaicin, TRPV1, membrane, nerves, papillae, flames, milk, head anatomy; bp_human.py: face, hands, chili, glasses; bp_engine.py: SDF pixel renderer).

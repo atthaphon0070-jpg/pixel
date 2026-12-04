@@ -1,0 +1,4 @@
+__pycache__/
+*.npy
+Music/stems/
+Render/ep7_clean_noaudio.mp4

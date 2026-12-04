@@ -1,0 +1,8 @@
+{
+  "integrated_lufs": -14.1,
+  "true_peak_dbtp": -1.3,
+  "narration_rms_speech_db": -18.658511872532628,
+  "music_rms_speech_db": -36.20158655002265,
+  "music_rms_gaps_db": -31.3895977633614,
+  "music_below_narration_in_speech_db": 17.54307467749002
+}
