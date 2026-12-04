@@ -1,0 +1,21 @@
+VOICE 01.mp3  [6.03s]  placed at 1.80s-7.83s
+Ouch! A tiny piece of wood just invaded your body. But what happens beneath your skin?
+
+VOICE 02.mp3  [6.43s]  placed at 8.00s-14.43s
+The splinter pierces your protective skin barrier, damaging nearby cells and triggering sensitive nerve endings.
+
+VOICE 03.mp3  [4.52s]  placed at 15.50s-20.02s
+Injured cells release chemical signals, calling your immune system into action.
+
+VOICE 04.mp3  [5.80s]  placed at 20.60s-26.40s
+Immune cells rush toward the injury, clearing damaged material and fighting any invading bacteria.
+
+VOICE 05.mp3  [6.11s]  placed at 29.00s-35.11s
+But the wooden splinter can remain trapped, causing inflammation, swelling, and sometimes infection.
+
+VOICE 06.mp3  [6.92s]  placed at 38.00s-44.92s
+Remove an exposed splinter with clean tweezers, then wash the area. Deep splinters may need medical care.
+
+VOICE 07.mp3  [6.84s]  placed at 46.50s-53.34s
+Over time, surviving skin cells rebuild the damaged area. Your microscopic repair team gets to work.
+
