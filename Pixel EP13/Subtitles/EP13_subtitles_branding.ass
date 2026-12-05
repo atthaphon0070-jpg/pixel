@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter SemiBold,64,&H00FFFFFF,&H00FFFFFF,&H40000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,80,80,0,1
+Style: Brand,Inter,64,&H00FFFFFF,&H00FFFFFF,&H90000000,&H70000000,-1,0,0,0,100,100,0,0,1,1.5,4,7,0,0,0,1
+Style: Brand2,Inter SemiBold,38,&H00FFFFFF,&H00FFFFFF,&H90000000,&H70000000,0,0,0,0,100,100,1,0,1,1.2,3,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:01:17.40,Brand,,0,0,0,,{\pos(60,96)}Bio Pixel
+Dialogue: 2,0:00:00.00,0:01:17.40,Brand2,,0,0,0,,{\pos(63,172)}By Boxer
+Dialogue: 1,0:00:00.00,0:00:03.42,Sub,,0,0,0,,{\pos(540,1517)}Robito, David, and Lisa\Nare flying through the air
+Dialogue: 1,0:00:03.42,0:00:05.90,Sub,,0,0,0,,{\pos(540,1517)}on another\Nunexpected adventure!
+Dialogue: 1,0:00:06.14,0:00:06.95,Sub,,0,0,0,,{\pos(540,1517)}But wait!
+Dialogue: 1,0:00:07.08,0:00:09.10,Sub,,0,0,0,,{\pos(540,1517)}That's not where they're\Nsupposed to land!
+Dialogue: 1,0:00:09.28,0:00:11.60,Sub,,0,0,0,,{\pos(540,1517)}The tiny swimmers\Nland near an eyebrow
+Dialogue: 1,0:00:11.60,0:00:15.20,Sub,,0,0,0,,{\pos(540,1517)}and the fluid begins\Nsliding down toward the eye.
+Dialogue: 1,0:00:15.52,0:00:16.85,Sub,,0,0,0,,{\pos(540,1517)}David screams!
+Dialogue: 1,0:00:16.94,0:00:18.60,Sub,,0,0,0,,{\pos(540,1517)}"Wrong destination again!"
+Dialogue: 1,0:00:18.82,0:00:21.20,Sub,,0,0,0,,{\pos(540,1517)}As the semen reaches\Nthe eye's surface,
+Dialogue: 1,0:00:21.38,0:00:24.20,Sub,,0,0,0,,{\pos(540,1517)}the sensitive tissue\Nmay become irritated.
+Dialogue: 1,0:00:24.46,0:00:26.90,Sub,,0,0,0,,{\pos(540,1517)}Sensory nerves send warning\Nsignals to the brain,
+Dialogue: 1,0:00:27.04,0:00:29.80,Sub,,0,0,0,,{\pos(540,1517)}causing a burning or\Nstinging sensation.
+Dialogue: 1,0:00:29.92,0:00:32.90,Sub,,0,0,0,,{\pos(540,1517)}Tiny blood vessels in the\Nconjunctiva may expand,
+Dialogue: 1,0:00:33.20,0:00:35.30,Sub,,0,0,0,,{\pos(540,1517)}making the eye appear red.
+Dialogue: 1,0:00:35.58,0:00:39.30,Sub,,0,0,0,,{\pos(540,1517)}Meanwhile, the body's natural\Ndefense system kicks into action.
+Dialogue: 1,0:00:39.60,0:00:41.70,Sub,,0,0,0,,{\pos(540,1517)}Tears begin flowing\Nand rapid blinking
+Dialogue: 1,0:00:41.70,0:00:44.40,Sub,,0,0,0,,{\pos(540,1517)}helps wash away the\Nunfamiliar fluid.
+Dialogue: 1,0:00:44.62,0:00:46.55,Sub,,0,0,0,,{\pos(540,1517)}Robito looks\Naround in panic!
+Dialogue: 1,0:00:46.74,0:00:48.35,Sub,,0,0,0,,{\pos(540,1517)}"Why is everything\Nflooding?"
+Dialogue: 1,0:00:48.54,0:00:49.65,Sub,,0,0,0,,{\pos(540,1517)}Lisa replies,
+Dialogue: 1,0:00:49.78,0:00:52.15,Sub,,0,0,0,,{\pos(540,1517)}"The eye is trying\Nto wash us away!"
+Dialogue: 1,0:00:52.38,0:00:54.20,Sub,,0,0,0,,{\pos(540,1517)}If semen enters your eye,
+Dialogue: 1,0:00:54.36,0:00:56.98,Sub,,0,0,0,,{\pos(540,1517)}rinse it immediately with\Nclean water or saline
+Dialogue: 1,0:00:56.98,0:00:58.44,Sub,,0,0,0,,{\pos(540,1517)}and don't rub it.
+Dialogue: 1,0:00:58.44,0:01:00.76,Sub,,0,0,0,,{\pos(540,1517)}Some sexually\Ntransmitted infections
+Dialogue: 1,0:01:00.76,0:01:02.80,Sub,,0,0,0,,{\pos(540,1517)}can also affect the eyes.
+Dialogue: 1,0:01:03.04,0:01:04.70,Sub,,0,0,0,,{\pos(540,1517)}Seek medical advice\Nif you're concerned
+Dialogue: 1,0:01:04.70,0:01:08.90,Sub,,0,0,0,,{\pos(540,1517)}or if pain, redness, or\Nblurred vision persists.
+Dialogue: 1,0:01:09.12,0:01:10.55,Sub,,0,0,0,,{\pos(540,1517)}And just like that,
+Dialogue: 1,0:01:10.68,0:01:13.55,Sub,,0,0,0,,{\pos(540,1517)}another unexpected\Nadventure comes to an end!
+Dialogue: 1,0:01:13.74,0:01:16.35,Sub,,0,0,0,,{\pos(540,1517)}Definitely not the\Ndestination they imagined!
