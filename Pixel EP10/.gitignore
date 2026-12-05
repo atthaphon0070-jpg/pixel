@@ -1,0 +1,7 @@
+Render/segments/
+Render/layer_cache/
+Render/video_subs.mp4
+Render/video_clean.mp4
+Render/*.log
+Project/__pycache__/
+Render/MASTER_*.mp4

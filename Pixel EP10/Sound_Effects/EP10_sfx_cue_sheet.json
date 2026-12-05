@@ -1,0 +1,227 @@
+[
+ {
+  "t": 0.0,
+  "gain": 0.1,
+  "desc": "microscopic shimmer"
+ },
+ {
+  "t": 2.85,
+  "gain": 0.3,
+  "desc": "crash-zoom whoosh"
+ },
+ {
+  "t": 7.7,
+  "gain": 0.2,
+  "desc": "anatomical dive"
+ },
+ {
+  "t": 15.1,
+  "gain": 0.18,
+  "desc": "transition into tubule"
+ },
+ {
+  "t": 15.6,
+  "gain": 0.08,
+  "desc": "epithelium reveal shimmer"
+ },
+ {
+  "t": 21.2,
+  "gain": 0.18,
+  "desc": "into molecular scale"
+ },
+ {
+  "t": 22.5,
+  "gain": 0.08,
+  "desc": "DNA replication sparkle"
+ },
+ {
+  "t": 24.6,
+  "gain": 0.22,
+  "desc": "cell division accent"
+ },
+ {
+  "t": 24.65,
+  "gain": 0.07,
+  "desc": "division chime"
+ },
+ {
+  "t": 26.35,
+  "gain": 0.22,
+  "desc": "cell division accent"
+ },
+ {
+  "t": 26.4,
+  "gain": 0.07,
+  "desc": "division chime"
+ },
+ {
+  "t": 27.6,
+  "gain": 0.07,
+  "desc": "three lineages glow"
+ },
+ {
+  "t": 27.75,
+  "gain": 0.07,
+  "desc": "three lineages glow"
+ },
+ {
+  "t": 27.9,
+  "gain": 0.07,
+  "desc": "three lineages glow"
+ },
+ {
+  "t": 29.2,
+  "gain": 0.06,
+  "desc": "nutrient twinkles"
+ },
+ {
+  "t": 33.0,
+  "gain": 0.15,
+  "desc": "time-lapse"
+ },
+ {
+  "t": 34.6,
+  "gain": 0.07,
+  "desc": "head shaping"
+ },
+ {
+  "t": 36.4,
+  "gain": 0.05,
+  "desc": "tail growth sweep"
+ },
+ {
+  "t": 38.0,
+  "gain": 0.07,
+  "desc": "mitochondria gather"
+ },
+ {
+  "t": 39.7,
+  "gain": 0.18,
+  "desc": "residual cytoplasm released"
+ },
+ {
+  "t": 41.3,
+  "gain": 0.08,
+  "desc": "discovery tone"
+ },
+ {
+  "t": 47.3,
+  "gain": 0.07,
+  "desc": "meet our heroes"
+ },
+ {
+  "t": 49.8,
+  "gain": 0.08,
+  "desc": "Robito eyes open"
+ },
+ {
+  "t": 52.05,
+  "gain": 0.22,
+  "desc": "fluid shift"
+ },
+ {
+  "t": 52.15,
+  "gain": 0.09,
+  "desc": "David surprise"
+ },
+ {
+  "t": 52.75,
+  "gain": 0.07,
+  "desc": "David dizzy wobble"
+ },
+ {
+  "t": 53.75,
+  "gain": 0.06,
+  "desc": "David embarrassed"
+ },
+ {
+  "t": 55.2,
+  "gain": 0.06,
+  "desc": "Lisa sparkle"
+ },
+ {
+  "t": 56.95,
+  "gain": 0.07,
+  "desc": "Lisa smile"
+ },
+ {
+  "t": 57.95,
+  "gain": 0.08,
+  "desc": "David surprised by Robito"
+ },
+ {
+  "t": 58.5,
+  "gain": 0.09,
+  "desc": "formation complete"
+ },
+ {
+  "t": 59.2,
+  "gain": 0.12,
+  "desc": "spermiation release"
+ },
+ {
+  "t": 62.1,
+  "gain": 0.07,
+  "desc": "David floppy tail"
+ },
+ {
+  "t": 63.55,
+  "gain": 0.07,
+  "desc": "Robito surprise"
+ },
+ {
+  "t": 65.45,
+  "gain": 0.24,
+  "desc": "into rete testis"
+ },
+ {
+  "t": 66.7,
+  "gain": 0.14,
+  "desc": "efferent ductules"
+ },
+ {
+  "t": 67.85,
+  "gain": 0.18,
+  "desc": "out to route map"
+ },
+ {
+  "t": 68.1,
+  "gain": 0.07,
+  "desc": "route trace"
+ },
+ {
+  "t": 69.1,
+  "gain": 0.08,
+  "desc": "epididymis reveal"
+ },
+ {
+  "t": 74.0,
+  "gain": 0.18,
+  "desc": "pull-back"
+ },
+ {
+  "t": 77.85,
+  "gain": 0.12,
+  "desc": "cut back to heroes"
+ },
+ {
+  "t": 78.44,
+  "gain": 0.08,
+  "desc": "Robito named"
+ },
+ {
+  "t": 79.26,
+  "gain": 0.07,
+  "desc": "David named"
+ },
+ {
+  "t": 79.78,
+  "gain": 0.06,
+  "desc": "Lisa named"
+ },
+ {
+  "t": 80.6,
+  "gain": 0.08,
+  "desc": "cinematic ending rise"
+ }
+]
