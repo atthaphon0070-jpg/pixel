@@ -5,9 +5,10 @@
 
 | Item | Path |
 |---|---|
-| **Final movie** (1920×1080, 30 fps, H.264 + AAC 48 kHz, English subtitles burned in) | `Final/BioPixel_Movie_EP01_The_Journey_of_Life.mp4` |
-| Clean version (no burned subtitles) | `Final/BioPixel_Movie_EP01_The_Journey_of_Life_CLEAN_no_subtitles.mp4` |
-| English subtitles (SRT, 217 cues, ≤ 2 lines) | `Subtitles/BioPixel_Movie_EP01_The_Journey_of_Life.en.srt` |
+| **Final movie, high quality** (native 1920×1080, 30 fps, H.264 + AAC 48 kHz, premium subtitles burned in) | `Final/BioPixel_Movie_EP01_The_Journey_of_Life_HQ.mp4` (~6 Mb/s, ~465 MB; delivered directly, not stored in git) |
+| Clean version, high quality (no burned subtitles) | `Final/BioPixel_Movie_EP01_The_Journey_of_Life_CLEAN_no_subtitles_HQ.mp4` (delivered directly, not stored in git) |
+| Compact copy in the repository (same picture, ~1.1 Mb/s so it fits GitHub's 100 MB file limit) | `Final/BioPixel_Movie_EP01_The_Journey_of_Life.mp4` |
+| English subtitles: animated, styled (ASS) and plain (SRT); one line at a time | `Subtitles/BioPixel_Movie_EP01_The_Journey_of_Life.en.ass`, `.en.srt` |
 | Thumbnail | `Final/BioPixel_Movie_EP01_thumbnail.png` |
 | Chapter renders (10) | `Chapter_01/` … `Chapter_10/` |
 | Master timeline (sentence level, word alignment, shot list) | `Master_Timeline/` |
@@ -22,10 +23,11 @@
 ### Rebuild from source
 ```
 cd "BioPixel Movie EP01/Project"
-python3 timeline.py          # narration master, timeline, SRT
-python3 render.py --all -j 4 # pixel frames -> Render/chapter_XX.mkv (640x360 lossless)
+python3 timeline.py          # narration master + timeline
+python3 subtitles.py         # single-line premium subtitles (.ass + .srt)
+python3 render.py --all -j 4 # frames -> Render/chapter_XX.mkv (native 1920x1080; BP_SCALE=1 gives the old 640x360)
 python3 audio.py             # music + SFX stems, ducked premix
-python3 assemble.py          # loudnorm, 1080p masters, chapters, thumbnail
+python3 assemble.py concat audio send final chapters thumb
 ```
 
 ## Chapters
@@ -41,6 +43,20 @@ python3 assemble.py          # loudnorm, 1080p masters, chapters, thumbnail
 | 8 | A New Beginning | 6:46.9 |
 | 9 | Nine Months of Love | 7:31.3 |
 | 10 | Hello, World! | 8:50.0 |
+
+## Version 2 upgrades
+* **Resolution:** the pixel engine now draws natively at 1920×1080. Earlier it drew at 640×360 and
+  scaled each pixel up 3×. The art, layout and animation are unchanged, but outlines, faces, curves,
+  shading and the ordered-dither texture are now three times finer. The dither cell is 2 px, so
+  surfaces keep a light hand-made pixel texture.
+* **Subtitles:** each sentence appears on one line. Long sentences continue on a new single line,
+  timed to the spoken words, and only one line is on screen at a time. Each line pops in (fade, a
+  small scale overshoot and a slight rise) on a soft rounded dark pill, then fades out. Character
+  dialogue is tinted warm gold to set it apart from the narrator.
+* **Quality:** the HQ versions use about 6 Mb/s (two-pass) and are delivered directly, not stored
+  in git, because files in the repository are capped at 100 MB. A CRF 16 archive encode (about
+  870 MB) can be rebuilt with `assemble.py hq`. GitHub releases could not be created from this
+  session.
 
 ## Runtime conflict and how it was resolved
 The three narration files add up to **600.607 s**, which is over the 10:00 limit before any
@@ -96,8 +112,8 @@ light, then the family.
    they can be replaced.
 4. Characters use simple **amplitude-driven** lip-sync (mouth opens with the narration
    envelope during that character's lines). There are no phoneme visemes.
-5. The final MP4 uses about 1.1 Mb/s video (two-pass) so it stays under GitHub's 100 MB file
-   limit. Fine dithering softens slightly in fast, busy scenes (for example the mucus maze). A lossless
-   640×360 master can be rebuilt with `render.py`.
+5. The **compact copy in the repository** uses about 1.1 Mb/s video so it stays under GitHub's
+   100 MB file limit, so fine texture softens in fast, busy scenes. Watch the **HQ file**
+   for the full picture quality.
 6. Lossless intermediates and WAV files are not committed (they are too large). Every stem is
    delivered as FLAC.

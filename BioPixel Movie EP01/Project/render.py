@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bp.core import Canvas, W, H, FPS, smooth, clamp
+from bp.core import Canvas, W, H, PW, PH, FPS, smooth, clamp
 from bp.film import Timeline, Shot, brand, chapter_card, caption_lower, ROOT
 
 CHAPTER_MODULES = ['ch01', 'ch02', 'ch03', 'ch04', 'ch05', 'ch06', 'ch07', 'ch08', 'ch09', 'ch10']
@@ -78,13 +78,13 @@ def frame(n):
         brand(cv)
     if T < 0.5:
         cv.fade((0, 0, 0), 1 - T / 0.5)
-    return cv.a
+    return cv.p
 
 
 def render_range(args):
     a, b, out = args
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
-                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264rgb', '-qp', '0', '-preset', 'ultrafast', out],
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{PW}x{PH}',
+                          '-r', str(FPS), '-i', '-', '-c:v', 'libx264rgb', '-crf', '6', '-preset', 'veryfast', out],
                          stdin=subprocess.PIPE)
     for n in range(a, b):
         p.stdin.write(frame(n).tobytes())
@@ -109,7 +109,7 @@ def main():
     if a.stills:
         od = os.path.join(ROOT, 'Render', 'stills'); os.makedirs(od, exist_ok=True)
         for T in a.stills:
-            img = Image.fromarray(frame(int(round(T * FPS)))).resize((1920, 1080), Image.NEAREST)
+            img = Image.fromarray(np.asarray(frame(int(round(T * FPS))))).resize((1920, 1080), Image.NEAREST)
             img.save(os.path.join(od, f'still_{T:07.2f}.png'))
         return
     chosen = list(range(1, 11)) if a.all else (a.chapters or [])

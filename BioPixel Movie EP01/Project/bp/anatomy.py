@@ -2,7 +2,7 @@
 schematic route maps.  Non-sexualised, textbook-diagram style."""
 import math
 import numpy as np
-from .core import Canvas, C, hexc, lerpc, clamp, W, H, BAYER, XX, YY, vgradient, radial, smooth
+from .core import text_width, Canvas, C, hexc, lerpc, clamp, W, H, BAYER, XX, YY, vgradient, radial, smooth
 
 HUD_BG = C('#0c1a2a', '#10243a', '#14304a')
 LINE = hexc('#63CFEB'); LINE_D = hexc('#2a6a8a'); HL = hexc('#FFD07B'); TXT = hexc('#E6F4FC')
@@ -66,6 +66,12 @@ def label(cv, text, tx, ty, lx, ly, col=TXT, line=HL, show=1.0, scale=1):
     n = int(clamp(show) * 10)
     if n < 1:
         return
+    # keep the whole label on screen
+    tw_ = text_width(text, scale)
+    if lx >= tx and lx + 3 + tw_ > W - 6:
+        lx = W - 9 - tw_
+    elif lx < tx and lx - 3 - tw_ < 6:
+        lx = 9 + tw_
     ex = tx + (lx - tx) * clamp(show * 1.5); ey = ty + (ly - ty) * clamp(show * 1.5)
     cv.line(tx, ty, ex, ey, line)
     cv.disc(tx, ty, 2, line)

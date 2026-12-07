@@ -50,20 +50,81 @@ def pulse(t, f=1.0):
 def rng(seed):
     return np.random.default_rng(seed)
 
+# ---------------------------------------------------------------- resolution
+# All drawing code works in a LOGICAL 640x360 space. Pixels are rasterised at S x that
+# (BP_SCALE, default 3 -> native 1920x1080), so the art keeps its layout but gains detail.
+import os as _os
+S = float(_os.environ.get('BP_SCALE', '3'))
+PW, PH = int(round(W * S)), int(round(H * S))
+# size (physical px) of one ordered-dither cell and of outlines
+DC = max(1, int(round(float(_os.environ.get('BP_DITHER', str(max(1.0, S * 0.67)))))))
+OL = max(1, int(round(S * 0.7)))
+
+
+def _sc(v):
+    if v is None:
+        return None
+    return int(math.floor(v * S + 1e-6))
+
+
+class LA(np.ndarray):
+    """Physical-resolution image array indexed with LOGICAL coordinates on axes 0/1
+    (so legacy code like cv.a[y0:y1, x0:x1] = ... keeps working at any resolution)."""
+
+    @staticmethod
+    def _idx(idx, setting):
+        t = idx if isinstance(idx, tuple) else (idx,)
+        for k in t:
+            if isinstance(k, np.ndarray) or isinstance(k, list) or k is Ellipsis:
+                return idx  # masks / fancy indexing are physical already
+        out = []
+        for ax, k in enumerate(t):
+            if ax < 2 and isinstance(k, slice):
+                out.append(slice(_sc(k.start), _sc(k.stop), k.step))
+            elif ax < 2 and isinstance(k, (int, np.integer)):
+                if setting:
+                    a = _sc(int(k)); b = max(a + 1, _sc(int(k) + 1))
+                    out.append(slice(a, b) if k >= 0 else slice(a, b if b < 0 else None))
+                else:
+                    out.append(_sc(int(k)))
+            else:
+                out.append(k)
+        return tuple(out)
+
+    def __getitem__(self, idx):
+        r = super().__getitem__(LA._idx(idx, False))
+        if isinstance(r, np.ndarray) and r.ndim != 3:
+            r = r.view(np.ndarray)
+        return r
+
+    def __setitem__(self, idx, val):
+        if isinstance(val, LA):
+            val = val.view(np.ndarray)
+        self.view(np.ndarray)[LA._idx(idx, True)] = val
+
+
+def _la(a):
+    return a.view(LA)
+
+
 # ---------------------------------------------------------------- dithering
 _B4 = np.array([[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]], np.float32)
-BAYER = (np.tile(_B4, (H // 4 + 1, W // 4 + 1))[:H, :W] + 0.5) / 16.0
-YY, XX = np.mgrid[0:H, 0:W].astype(np.float32)
+_B4 = np.kron(_B4, np.ones((DC, DC), np.float32))
+BAYER = (np.tile(_B4, (PH // _B4.shape[0] + 1, PW // _B4.shape[1] + 1))[:PH, :PW] + 0.5) / 16.0
+# physical pixel-centre grids expressed in logical units (XX + .5 = centre)
+YY, XX = np.mgrid[0:PH, 0:PW].astype(np.float32)
+XX = (XX + 0.5) / S - 0.5
+YY = (YY + 0.5) / S - 0.5
 
 def palette_map(tmap, cols, bayer=None):
     """Map a 0..1 float field to a dithered band of palette colours."""
     cols = np.array(cols, np.float32)
     n = len(cols)
     b = BAYER if bayer is None else bayer
-    x = np.clip(tmap, 0, 1) * (n - 1)
+    x = np.clip(np.asarray(tmap), 0, 1) * (n - 1)
     i = np.floor(x).astype(np.int32)
     f = x - i
-    i = np.where(f > b[:tmap.shape[0], :tmap.shape[1]], np.minimum(i + 1, n - 1), i)
+    i = np.where(f > b[:x.shape[0], :x.shape[1]], np.minimum(i + 1, n - 1), i)
     return cols[i].astype(np.uint8)
 
 # ---------------------------------------------------------------- value noise
@@ -86,9 +147,12 @@ NOISE = [_make_noise(256, s) for s in (1, 2, 3)]
 
 def noise_field(k, ox, oy, sx=1.0, sy=1.0, h=H, w=W):
     n = NOISE[k % 3]
-    yi = ((np.arange(h)[:, None] * sy + oy).astype(np.int64)) % 256
-    xi = ((np.arange(w)[None, :] * sx + ox).astype(np.int64)) % 256
-    return n[yi, xi]
+    ys = np.arange(int(round(h * S)))[:, None] / S * sy + oy
+    xs = np.arange(int(round(w * S)))[None, :] / S * sx + ox
+    y0 = np.floor(ys).astype(np.int64); x0 = np.floor(xs).astype(np.int64)
+    fy = (ys - y0).astype(np.float32); fx = (xs - x0).astype(np.float32)
+    y0 %= 256; x0 %= 256; y1 = (y0 + 1) % 256; x1 = (x0 + 1) % 256
+    return ((n[y0, x0] * (1 - fx) + n[y0, x1] * fx) * (1 - fy) + (n[y1, x0] * (1 - fx) + n[y1, x1] * fx) * fy)
 
 # ---------------------------------------------------------------- bitmap font 5x7
 _FONT = {
@@ -139,37 +203,78 @@ def text_width(s, scale=1, spacing=1):
     return sum((GLYPH.get(ch, GLYPH['?']).shape[1] + spacing) * scale for ch in s) - spacing * scale
 
 # ---------------------------------------------------------------- canvas
+def _pb(x0, y0, x1, y1):
+    """logical float box -> clamped physical int box"""
+    X0 = max(0, int(math.floor(x0 * S))); X1 = min(PW, int(math.ceil(x1 * S)))
+    Y0 = max(0, int(math.floor(y0 * S))); Y1 = min(PH, int(math.ceil(y1 * S)))
+    return X0, Y0, X1, Y1
+
+
+def _erode(m, k):
+    e = m.copy()
+    for _ in range(k):
+        f = e.copy()
+        f[1:, :] &= e[:-1, :]; f[:-1, :] &= e[1:, :]; f[:, 1:] &= e[:, :-1]; f[:, :-1] &= e[:, 1:]
+        e = f
+    return e
+
+
+_GLYPH_CACHE = {}
+
+
+def _glyph(ch, bs):
+    key = (ch, bs)
+    g = _GLYPH_CACHE.get(key)
+    if g is None:
+        g0 = GLYPH.get(ch, GLYPH['?'])
+        h, w = g0.shape
+        H2, W2 = max(1, int(round(h * bs))), max(1, int(round(w * bs)))
+        yi = np.minimum((np.arange(H2) / bs).astype(int), h - 1)
+        xi = np.minimum((np.arange(W2) / bs).astype(int), w - 1)
+        g = g0[yi][:, xi]
+        _GLYPH_CACHE[key] = g
+    return g
+
+
 class Canvas:
     def __init__(self, arr=None):
-        self.a = np.zeros((H, W, 3), np.uint8) if arr is None else arr
+        if arr is None:
+            self.p = np.zeros((PH, PW, 3), np.uint8)
+        else:
+            self.p = np.ascontiguousarray(np.asarray(arr).view(np.ndarray))
+            if self.p.shape[:2] != (PH, PW):
+                raise ValueError('canvas array must be physical size')
+
+    @property
+    def a(self):
+        return self.p.view(LA)
 
     def copy(self):
-        return Canvas(self.a.copy())
+        return Canvas(self.p.copy())
 
     # --- basic fills
     def fill(self, c):
-        self.a[:] = c
+        self.p[:] = c
 
     def rect(self, x0, y0, x1, y1, c, alpha=None):
-        x0, y0, x1, y1 = int(round(x0)), int(round(y0)), int(round(x1)), int(round(y1))
-        x0, x1 = max(0, min(x0, x1)), min(W, max(x0, x1))
-        y0, y1 = max(0, min(y0, y1)), min(H, max(y0, y1))
-        if x1 > x0 and y1 > y0:
+        X0 = int(round(min(x0, x1) * S)); X1 = int(round(max(x0, x1) * S))
+        Y0 = int(round(min(y0, y1) * S)); Y1 = int(round(max(y0, y1) * S))
+        X0, Y0 = max(0, X0), max(0, Y0); X1, Y1 = min(PW, X1), min(PH, Y1)
+        if X1 > X0 and Y1 > Y0:
             if alpha is None:
-                self.a[y0:y1, x0:x1] = c
+                self.p[Y0:Y1, X0:X1] = c
             else:
-                m = BAYER[y0:y1, x0:x1] < alpha
-                self.a[y0:y1, x0:x1][m] = c
+                m = BAYER[Y0:Y1, X0:X1] < alpha
+                self.p[Y0:Y1, X0:X1][m] = c
 
     def _bbox(self, cx, cy, rx, ry):
-        x0 = max(0, int(math.floor(cx - rx)) - 1); x1 = min(W, int(math.ceil(cx + rx)) + 2)
-        y0 = max(0, int(math.floor(cy - ry)) - 1); y1 = min(H, int(math.ceil(cy + ry)) + 2)
-        return x0, y0, x1, y1
+        return _pb(cx - rx - 1, cy - ry - 1, cx + rx + 2, cy + ry + 2)
 
     def mask_apply(self, x0, y0, m, c, alpha=None):
+        """x0,y0 are PHYSICAL offsets (as returned by ellipse_mask)."""
         if m is None or not m.any():
             return
-        reg = self.a[y0:y0 + m.shape[0], x0:x0 + m.shape[1]]
+        reg = self.p[y0:y0 + m.shape[0], x0:x0 + m.shape[1]]
         if alpha is None:
             reg[m] = c
         else:
@@ -203,8 +308,7 @@ class Canvas:
         self.mask_apply(x0, y0, (d <= r + w / 2) & (d >= r - w / 2), c, alpha)
 
     def capsule(self, xa, ya, xb, yb, r, c, alpha=None):
-        x0 = max(0, int(min(xa, xb) - r) - 1); x1 = min(W, int(max(xa, xb) + r) + 2)
-        y0 = max(0, int(min(ya, yb) - r) - 1); y1 = min(H, int(max(ya, yb) + r) + 2)
+        x0, y0, x1, y1 = _pb(min(xa, xb) - r - 1, min(ya, yb) - r - 1, max(xa, xb) + r + 2, max(ya, yb) + r + 2)
         if x1 <= x0 or y1 <= y0:
             return
         px = XX[y0:y1, x0:x1] + .5 - xa; py = YY[y0:y1, x0:x1] + .5 - ya
@@ -216,10 +320,15 @@ class Canvas:
     def line(self, xa, ya, xb, yb, c, w=1):
         if w > 1.2:
             self.capsule(xa, ya, xb, yb, w / 2, c); return
-        n = int(max(abs(xb - xa), abs(yb - ya))) + 1
-        xs = np.round(np.linspace(xa, xb, n)).astype(int); ys = np.round(np.linspace(ya, yb, n)).astype(int)
-        ok = (xs >= 0) & (xs < W) & (ys >= 0) & (ys < H)
-        self.a[ys[ok], xs[ok]] = c
+        t = max(1, int(round(w * S * 0.7)))
+        n = int(max(abs(xb - xa), abs(yb - ya)) * S) + 1
+        xs = np.floor(np.linspace(xa + .5, xb + .5, n) * S - t / 2 + .5).astype(int)
+        ys = np.floor(np.linspace(ya + .5, yb + .5, n) * S - t / 2 + .5).astype(int)
+        for oy in range(t):
+            for ox in range(t):
+                X = xs + ox; Y = ys + oy
+                ok = (X >= 0) & (X < PW) & (Y >= 0) & (Y < PH)
+                self.p[Y[ok], X[ok]] = c
 
     def polyline(self, pts, c, w=1):
         for (xa, ya), (xb, yb) in zip(pts[:-1], pts[1:]):
@@ -227,22 +336,22 @@ class Canvas:
 
     def poly(self, pts, c, alpha=None, outline=None):
         xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
-        x0 = max(0, int(min(xs)) - 1); x1 = min(W, int(max(xs)) + 2)
-        y0 = max(0, int(min(ys)) - 1); y1 = min(H, int(max(ys)) + 2)
+        x0, y0, x1, y1 = _pb(min(xs) - 1, min(ys) - 1, max(xs) + 2, max(ys) + 2)
         if x1 <= x0 or y1 <= y0:
             return
         im = Image.new('L', (x1 - x0, y1 - y0), 0)
-        ImageDraw.Draw(im).polygon([(x - x0, y - y0) for x, y in pts], fill=255,
-                                   outline=None)
+        ImageDraw.Draw(im).polygon([(x * S - x0, y * S - y0) for x, y in pts], fill=255, outline=None)
         m = np.asarray(im) > 0
         self.mask_apply(x0, y0, m, c, alpha)
         if outline is not None:
             self.polyline(list(pts) + [pts[0]], outline)
 
     def px(self, x, y, c):
-        x, y = int(x), int(y)
-        if 0 <= x < W and 0 <= y < H:
-            self.a[y, x] = c
+        """one LOGICAL pixel (an S x S block)"""
+        X0, Y0 = int(math.floor(int(x) * S)), int(math.floor(int(y) * S))
+        X1, Y1 = max(X0 + 1, int(math.floor((int(x) + 1) * S))), max(Y0 + 1, int(math.floor((int(y) + 1) * S)))
+        if 0 <= X0 < PW and 0 <= Y0 < PH:
+            self.p[Y0:min(Y1, PH), X0:min(X1, PW)] = c
 
     # --- shaded volumes
     def shaded_ellipse(self, cx, cy, rx, ry, cols, ang=0.0, light=(-0.55, -0.65), outline=None,
@@ -279,22 +388,21 @@ class Canvas:
 
     def _shade_apply(self, x0, y0, m, lam, cols, outline, rim, alpha):
         h, w = m.shape
-        reg = self.a[y0:y0 + h, x0:x0 + w]
+        reg = self.p[y0:y0 + h, x0:x0 + w]
         col = palette_map(lam, cols, BAYER[y0:y0 + h, x0:x0 + w])
         mm = m
         if alpha is not None:
             mm = m & (BAYER[y0:y0 + h, x0:x0 + w] < alpha)
         reg[mm] = col[mm]
         if rim is not None or outline is not None:
-            e = m.copy()
-            e[1:, :] &= m[:-1, :]; e[:-1, :] &= m[1:, :]; e[:, 1:] &= m[:, :-1]; e[:, :-1] &= m[:, 1:]
+            e = _erode(m, OL)
             edge = m & ~e
             if alpha is not None:
                 edge &= BAYER[y0:y0 + h, x0:x0 + w] < alpha
             if outline is not None:
                 reg[edge] = outline
             if rim is not None:
-                e2 = e.copy(); e2[1:, :] &= e[:-1, :]; e2[:, 1:] &= e[:, :-1]
+                e2 = _erode(e, OL)
                 rimm = e & ~e2 & (lam < 0.35)
                 reg[rimm] = rim
 
@@ -307,8 +415,8 @@ class Canvas:
         a = np.clip(1 - d, 0, 1) ** 1.6 * strength
         a = np.floor(a * steps + BAYER[y0:y1, x0:x1]) / steps
         a = np.clip(a, 0, 1)[..., None]
-        reg = self.a[y0:y1, x0:x1].astype(np.float32)
-        self.a[y0:y1, x0:x1] = (reg + (np.array(c, np.float32) - reg) * a * 0.85).astype(np.uint8)
+        reg = self.p[y0:y1, x0:x1].astype(np.float32)
+        self.p[y0:y1, x0:x1] = (reg + (np.array(c, np.float32) - reg) * a * 0.85).astype(np.uint8)
 
     def add_light(self, cx, cy, r, c, strength=0.5):
         """Additive warm light (posterised)."""
@@ -318,40 +426,40 @@ class Canvas:
         d = np.hypot(XX[y0:y1, x0:x1] + .5 - cx, YY[y0:y1, x0:x1] + .5 - cy) / r
         a = np.clip(1 - d, 0, 1) ** 2 * strength
         a = (np.floor(a * 6 + BAYER[y0:y1, x0:x1]) / 6)[..., None]
-        reg = self.a[y0:y1, x0:x1].astype(np.float32)
-        self.a[y0:y1, x0:x1] = np.clip(reg + np.array(c, np.float32) * a, 0, 255).astype(np.uint8)
+        reg = self.p[y0:y1, x0:x1].astype(np.float32)
+        self.p[y0:y1, x0:x1] = np.clip(reg + np.array(c, np.float32) * a, 0, 255).astype(np.uint8)
 
     def tint(self, c, amount):
         if amount <= 0:
             return
         a = np.floor(amount * 8 + BAYER * 0.999)[..., None] / 8
         a = np.clip(a, 0, 1)
-        f = self.a.astype(np.float32)
-        self.a[:] = (f + (np.array(c, np.float32) - f) * a).astype(np.uint8)
+        f = self.p.astype(np.float32)
+        self.p[:] = (f + (np.array(c, np.float32) - f) * a).astype(np.uint8)
 
     def fade(self, c, amount):
         """Dithered fade to colour (pixel dissolve look)."""
         if amount <= 0:
             return
         if amount >= 1:
-            self.a[:] = c; return
+            self.p[:] = c; return
         m = BAYER < amount
-        self.a[m] = c
+        self.p[m] = c
 
     def mul(self, k):
-        self.a[:] = np.clip(self.a.astype(np.float32) * k, 0, 255).astype(np.uint8)
+        self.p[:] = np.clip(self.p.astype(np.float32) * k, 0, 255).astype(np.uint8)
 
     def grade(self, mult=(1, 1, 1), add=(0, 0, 0)):
-        f = self.a.astype(np.float32) * np.array(mult, np.float32) + np.array(add, np.float32)
-        self.a[:] = np.clip(f, 0, 255).astype(np.uint8)
+        f = self.p.astype(np.float32) * np.array(mult, np.float32) + np.array(add, np.float32)
+        self.p[:] = np.clip(f, 0, 255).astype(np.uint8)
 
     def vignette(self, strength=0.35):
-        self.a[:] = (self.a.astype(np.float32) * (1 - strength * VIG)[..., None]).astype(np.uint8)
+        self.p[:] = (self.p.astype(np.float32) * (1 - strength * VIG)[..., None]).astype(np.uint8)
 
     def dissolve(self, other, amount):
         """Pixel dissolve from self toward other canvas."""
         m = BAYER < amount
-        self.a[m] = other.a[m]
+        self.p[m] = other.p[m]
 
     # --- text
     def text(self, s, x, y, c=(255, 255, 255), scale=1, shadow=(0, 0, 0), spacing=1, align='left',
@@ -362,27 +470,31 @@ class Canvas:
             x -= tw / 2
         elif align == 'right':
             x -= tw
-        x = int(round(x)); y = int(round(y))
+        X = int(round(x * S)); Y = int(round(y * S))
+        o = max(1, int(round(S * 0.7)))
         if outline is not None:
             for ox, oy in ((-1, 0), (1, 0), (0, -1), (0, 1), (-1, -1), (1, 1), (-1, 1), (1, -1)):
-                self._text_raw(s, x + ox, y + oy, outline, scale, spacing, alpha)
+                self._text_raw(s, X + ox * o, Y + oy * o, outline, scale, spacing, alpha)
         elif shadow is not None:
-            self._text_raw(s, x + max(1, scale // 2), y + max(1, scale // 2), shadow, scale, spacing, alpha)
-        self._text_raw(s, x, y, c, scale, spacing, alpha)
+            d = max(1, int(round(max(1, scale // 2) * S * 0.8)))
+            self._text_raw(s, X + d, Y + d, shadow, scale, spacing, alpha)
+        self._text_raw(s, X, Y, c, scale, spacing, alpha)
         return tw
 
-    def _text_raw(self, s, x, y, c, scale, spacing, alpha):
+    def _text_raw(self, s, X, Y, c, scale, spacing, alpha):
+        bs = scale * S
+        x = float(X)
         for ch in s:
-            g = GLYPH.get(ch, GLYPH['?'])
-            if scale > 1:
-                g = np.kron(g, np.ones((scale, scale), bool))
+            g = _glyph(ch, bs)
+            w0 = GLYPH.get(ch, GLYPH['?']).shape[1]
             h, w = g.shape
-            xa, ya = max(0, x), max(0, y)
-            xb, yb = min(W, x + w), min(H, y + h)
+            xi = int(round(x))
+            xa, ya = max(0, xi), max(0, Y)
+            xb, yb = min(PW, xi + w), min(PH, Y + h)
             if xb > xa and yb > ya:
-                sub = g[ya - y:yb - y, xa - x:xb - x]
+                sub = g[ya - Y:yb - Y, xa - xi:xb - xi]
                 self.mask_apply(xa, ya, sub, c, alpha)
-            x += w + spacing * scale
+            x += (w0 + spacing) * bs
 
 
 VIG = (np.hypot((XX - W / 2) / (W / 2), (YY - H / 2) / (H / 2)) / 1.41) ** 2.2
@@ -393,17 +505,17 @@ def vgradient(cols, y0=0, y1=H, noise=0.0, nk=0, ox=0):
     t = np.clip((YY - y0) / max(1, (y1 - y0)), 0, 1)
     if noise:
         t = t + (noise_field(nk, ox, 0) - 0.5) * noise
-    return palette_map(t, cols)
+    return _la(palette_map(t, cols))
 
 def radial(cols, cx, cy, r, noise=0.0, nk=0, ox=0, oy=0):
     t = np.clip(np.hypot(XX - cx, YY - cy) / r, 0, 1)
     if noise:
         t = t + (noise_field(nk, ox, oy) - 0.5) * noise
-    return palette_map(t, cols)
+    return _la(palette_map(t, cols))
 
 # ---------------------------------------------------------------- camera
 def shake(T, events, fps=FPS):
-    """events: list of (t0, frames, amp). Returns integer (dx,dy)."""
+    """events: list of (t0, frames, amp). Returns (dx,dy) in logical px."""
     dx = dy = 0.0
     for t0, frames, amp in events:
         d = frames / fps
@@ -417,4 +529,8 @@ def shake(T, events, fps=FPS):
 
 def apply_shake(cv, dx, dy):
     if dx or dy:
-        cv.a[:] = np.roll(np.roll(cv.a, dy, 0), dx, 1)
+        cv.p[:] = np.roll(np.roll(cv.p, int(round(dy * S)), 0), int(round(dx * S)), 1)
+
+def roll_x(cv, dx):
+    """horizontal pan by dx logical px"""
+    cv.p[:] = np.roll(cv.p, int(round(dx * S)), 1)

@@ -4,3 +4,5 @@ BioPixel Movie EP01/Render/stills/
 BioPixel Movie EP01/**/*.wav
 __pycache__/
 *.pyc
+BioPixel Movie EP01/Final/*_HQ.mp4
+BioPixel Movie EP01/Render/x264pass*

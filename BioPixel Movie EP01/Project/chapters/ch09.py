@@ -25,8 +25,8 @@ def cutaway(cv, x, y, r, show, painter):
     painter(sub)
     x0, y0, m, _, _ = cv.ellipse_mask(x, y, rr, rr)
     if m is not None:
-        reg = cv.a[y0:y0 + m.shape[0], x0:x0 + m.shape[1]]
-        src = sub.a[y0:y0 + m.shape[0], x0:x0 + m.shape[1]]
+        reg = cv.p[y0:y0 + m.shape[0], x0:x0 + m.shape[1]]
+        src = sub.p[y0:y0 + m.shape[0], x0:x0 + m.shape[1]]
         reg[m] = src[m]
     cv.ring(x, y, rr, 2, (255, 241, 221))
 

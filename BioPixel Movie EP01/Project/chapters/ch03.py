@@ -23,7 +23,7 @@ def shots(TL):
         env.bedroom_evening(cv, t)
         sub = Canvas(cv.a.copy())
         if pan:
-            cv.a[:] = np.roll(cv.a, -int(pan), 1)
+            roll_x(cv, -int(pan))
             env.window(cv, 380 - int(pan), 60, 560 - int(pan), 210, 'night', t)
             env.window(cv, 600 - int(pan) + 240, 60, 780 - int(pan) + 240, 210, 'night', t)
         cx = 250 - pan
