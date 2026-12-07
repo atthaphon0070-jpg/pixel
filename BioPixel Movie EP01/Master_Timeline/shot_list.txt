@@ -1,0 +1,169 @@
+    0.00   3.59 ch01 street establishing
+    3.59   3.65 ch01 approach
+    7.24   1.22 ch01 chance encounter
+    8.46   1.40 ch01 simple smile
+    9.86   3.04 ch01 cafe conversation
+   12.90   1.59 ch01 park sunset
+   14.49   1.63 ch01 autumn walk
+   16.12   1.60 ch01 rain umbrella
+   17.72   1.40 ch01 dinner dreams
+   19.12   2.45 ch01 sunset in love
+   21.57   4.12 ch02 match cut to anatomy
+   25.69   6.08 ch02 zoom tubules
+   31.77   3.58 ch02 factory meiosis
+   35.35   3.68 ch02 the unusual one
+   39.03   2.07 ch02 head forms
+   41.10   1.46 ch02 tail grows
+   42.56   2.28 ch02 perfect
+   44.84   1.73 ch02 tries to move
+   46.57   2.40 ch02 whoa
+   48.97   4.11 ch02 bump
+   53.08   2.13 ch02 intentional
+   55.21   3.18 ch02 weeks pass
+   58.39   4.00 ch02 chromosomes
+   62.39   5.22 ch02 mitochondria
+   67.61   3.35 ch02 route epididymis
+   70.96   3.62 ch02 epididymis crowd
+   74.58   2.33 ch02 waiting
+   76.91   2.59 ch02 is this seriously
+   79.50   4.03 ch03 intimate evening (tasteful)
+   83.53   2.05 ch03 contractions map
+   85.58   3.47 ch03 walls contract
+   89.05   3.73 ch03 swept away
+   92.78   2.56 ch03 nobody told me
+   95.34   1.80 ch03 vas deferens map
+   97.14   1.47 ch03 tumbling
+   98.61   3.78 ch03 glands semen
+  102.39   2.61 ch03 stronger
+  105.00   2.50 ch03 formation
+  107.50   1.82 ch03 except him
+  109.32   1.42 ch03 map?
+  110.74   5.60 ch03 route to new world
+  116.34   2.00 ch03 millions
+  118.34   2.05 ch03 uncertain destination
+  120.39   3.01 ch03 confused adventurer
+  123.40   3.19 ch03 journey begun
+  126.59   2.52 ch04 opens eyes
+  129.11   1.50 ch04 something different
+  130.61   2.05 ch04 world disappeared
+  132.66   2.85 ch04 map vagina
+  135.51   2.32 ch04 millions in tract
+  137.83   4.18 ch04 desert reveal
+  142.01   2.87 ch04 not home
+  144.88   6.05 ch04 acidity
+  150.93   5.84 ch04 buffer
+  156.77   3.58 ch04 losing motility
+  160.35   2.38 ch04 search route
+  162.73   5.13 ch04 bacterium appears
+  167.86   6.38 ch04 bacterium dialogue
+  174.24   2.41 ch04 bacterium laughs
+  176.65   1.25 ch04 good luck - leaves
+  177.90   3.17 ch04 storm
+  181.07   5.00 ch04 storm action
+  186.07   2.12 ch04 worst vacation
+  188.19   4.73 ch05 map cervix
+  192.92   2.06 ch05 entrance
+  194.98   4.95 ch05 mucus network
+  199.93   2.55 ch05 living maze
+  202.48   2.31 ch05 meet companion
+  204.79   2.73 ch05 follow me
+  207.52   3.64 ch05 lost montage
+  211.16   2.23 ch05 three times
+  213.39   2.33 ch05 shortcuts
+  215.72   4.77 ch05 mucus changes
+  220.49   4.76 ch05 some pass
+  225.25   2.40 ch05 passage found
+  227.65   3.39 ch05 companion gone
+  231.04   3.03 ch05 alone
+  234.07   1.26 ch05 kept moving
+  235.33   2.45 ch06 map uterus
+  237.78   1.79 ch06 uterus vast
+  239.57   2.66 ch06 this place is huge
+  242.23   4.43 ch06 transport
+  246.66   2.49 ch06 shadow
+  249.15   3.09 ch06 immune reveal
+  252.24   3.57 ch06 stare + friendly?
+  255.81   3.39 ch06 clearance
+  259.20   2.23 ch06 not friendly
+  261.43   5.02 ch06 chase
+  266.45   9.55 ch06 cleared counter
+  276.00   2.14 ch06 exhausted
+  278.14   1.73 ch06 tail beating
+  279.87   3.36 ch06 impossibly far
+  283.23   4.01 ch06 two paths map
+  287.24   4.46 ch06 decision
+  291.70   5.83 ch06 follow the fluid
+  297.53   3.06 ch07 ovulation
+  300.59   2.74 ch07 egg in tube
+  303.33   6.26 ch07 capacitation
+  309.59   3.74 ch07 prepare
+  313.33   1.91 ch07 did not understand
+  315.24   2.81 ch07 extraordinary waiting
+  318.05   2.88 ch07 saw it
+  320.93   4.22 ch07 egg reveal
+  325.15   2.74 ch07 golden light
+  327.89   5.17 ch07 amazement + wait
+  333.06   2.01 ch07 others approach
+  335.07   4.21 ch07 protective layers
+  339.28   3.34 ch07 not just speed
+  342.62   4.26 ch07 through corona
+  346.88   5.30 ch07 acrosome reaction
+  352.18   4.56 ch07 right time
+  356.74   3.78 ch07 membrane fusion
+  360.52  11.27 ch07 imaginary conversation
+  371.79   4.40 ch07 polyspermy block
+  376.19   2.31 ch07 journey over
+  378.50   2.60 ch07 not simply a victory
+  381.10  10.00 ch07 genetics 23+23=46
+  391.10   2.62 ch07 shape disappears
+  393.72   2.50 ch07 adventure ended
+  396.22  10.68 ch07 zygote
+  406.90   8.98 ch08 cell division
+  415.88   4.26 ch08 travel to uterus
+  420.14   4.14 ch08 blastocyst
+  424.28   6.37 ch08 implantation
+  430.65   4.68 ch08 ordinary lives
+  435.33   2.51 ch08 something changed
+  437.84   2.14 ch08 calendar late
+  439.98   4.89 ch08 pregnancy test
+  444.87   2.50 ch08 speechless
+  447.37   3.97 ch08 smiles laughter tears
+  451.34   2.57 ch09 into the womb
+  453.91   6.47 ch09 organ foundations
+  460.38   2.95 ch09 heartbeat
+  463.33   3.35 ch09 week 8
+  466.68   2.82 ch09 fetal stage
+  469.50   6.88 ch09 placenta
+  476.38   3.02 ch09 outside world
+  479.40   2.40 ch09 body changes
+  481.80   1.53 ch09 difficult mornings
+  483.33   2.03 ch09 exhausting days
+  485.36   3.06 ch09 appointment
+  488.42   5.85 ch09 ultrasound
+  494.27   3.70 ch09 see together
+  497.97   1.13 ch09 months passed
+  499.10   2.59 ch09 limbs
+  501.69   2.15 ch09 fingers
+  503.84   3.09 ch09 first feeling
+  506.93   4.15 ch09 hand on belly
+  511.08   1.83 ch09 kick cutaway
+  512.91   2.37 ch09 did you feel that
+  515.28   1.64 ch09 month 7
+  516.92   1.22 ch09 month 8
+  518.14   5.50 ch09 organs mature
+  523.64   6.36 ch09 nursery
+  530.00   3.55 ch10 week 40
+  533.55   1.51 ch10 contractions
+  535.06   2.73 ch10 hospital
+  537.79   1.41 ch10 hours passed
+  539.20   5.26 ch10 a cry
+  544.46   1.60 ch10 baby arrived
+  546.06   2.22 ch10 hold close
+  548.28   2.36 ch10 father tears
+  550.64   2.99 ch10 finger grasp
+  553.63   4.04 ch10 confused baby
+  557.67   1.96 ch10 familiar
+  559.63  12.10 ch10 recap
+  571.73   7.08 ch10 genes
+  578.81  17.35 ch10 family sunrise
+168 shots

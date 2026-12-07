@@ -1,0 +1,6 @@
+# BioPixel EP01: large intermediates (regenerable from Project/ scripts)
+BioPixel Movie EP01/Render/*.mkv
+BioPixel Movie EP01/Render/stills/
+BioPixel Movie EP01/**/*.wav
+__pycache__/
+*.pyc

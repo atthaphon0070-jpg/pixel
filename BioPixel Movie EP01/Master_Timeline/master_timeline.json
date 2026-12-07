@@ -1,0 +1,9819 @@
+{
+ "fps": 30,
+ "duration": 596.157,
+ "source_durations": {
+  "A": 128.679,
+  "B": 287.399,
+  "C": 184.529
+ },
+ "source_total": 600.607,
+ "sentences": [
+  {
+   "id": "A00",
+   "part": "A",
+   "text": "Every extraordinary journey begins somewhere.",
+   "speaker": "narrator",
+   "orig_start": 0.0,
+   "orig_end": 2.68,
+   "start": 0.8,
+   "end": 3.48,
+   "words": [
+    [
+     "every",
+     0.8,
+     1.22
+    ],
+    [
+     "extraordinary",
+     1.22,
+     2.04
+    ],
+    [
+     "journey",
+     2.04,
+     2.47
+    ],
+    [
+     "begins",
+     2.47,
+     2.88
+    ],
+    [
+     "somewhere",
+     2.88,
+     3.48
+    ]
+   ]
+  },
+  {
+   "id": "A01",
+   "part": "A",
+   "text": "For these two people, it began on an ordinary afternoon.",
+   "speaker": "narrator",
+   "orig_start": 3.13,
+   "orig_end": 6.42,
+   "start": 3.79,
+   "end": 7.08,
+   "words": [
+    [
+     "for",
+     3.79,
+     3.89
+    ],
+    [
+     "these",
+     3.89,
+     4.15
+    ],
+    [
+     "two",
+     4.15,
+     4.3
+    ],
+    [
+     "people",
+     4.3,
+     4.77
+    ],
+    [
+     "it",
+     5.01,
+     5.08
+    ],
+    [
+     "began",
+     5.08,
+     5.56
+    ],
+    [
+     "on",
+     5.56,
+     5.69
+    ],
+    [
+     "an",
+     5.69,
+     5.8
+    ],
+    [
+     "ordinary",
+     5.8,
+     6.39
+    ],
+    [
+     "afternoon",
+     6.39,
+     7.08
+    ]
+   ]
+  },
+  {
+   "id": "A02",
+   "part": "A",
+   "text": "A chance encounter.",
+   "speaker": "narrator",
+   "orig_start": 6.92,
+   "orig_end": 7.96,
+   "start": 7.44,
+   "end": 8.48,
+   "words": [
+    [
+     "a",
+     7.44,
+     7.48
+    ],
+    [
+     "chance",
+     7.48,
+     7.85
+    ],
+    [
+     "encounter",
+     7.85,
+     8.48
+    ]
+   ]
+  },
+  {
+   "id": "A03",
+   "part": "A",
+   "text": "A simple smile.",
+   "speaker": "narrator",
+   "orig_start": 8.35,
+   "orig_end": 9.33,
+   "start": 8.76,
+   "end": 9.74,
+   "words": [
+    [
+     "a",
+     8.76,
+     8.79
+    ],
+    [
+     "simple",
+     8.79,
+     9.18
+    ],
+    [
+     "smile",
+     9.18,
+     9.74
+    ]
+   ]
+  },
+  {
+   "id": "A04",
+   "part": "A",
+   "text": "A conversation neither of them wanted to end.",
+   "speaker": "narrator",
+   "orig_start": 9.84,
+   "orig_end": 12.36,
+   "start": 10.11,
+   "end": 12.63,
+   "words": [
+    [
+     "a",
+     10.11,
+     10.18
+    ],
+    [
+     "conversation",
+     10.18,
+     10.96
+    ],
+    [
+     "neither",
+     11.14,
+     11.55
+    ],
+    [
+     "of",
+     11.55,
+     11.61
+    ],
+    [
+     "them",
+     11.61,
+     11.86
+    ],
+    [
+     "wanted",
+     11.86,
+     12.11
+    ],
+    [
+     "to",
+     12.11,
+     12.23
+    ],
+    [
+     "end",
+     12.23,
+     12.63
+    ]
+   ]
+  },
+  {
+   "id": "A05",
+   "part": "A",
+   "text": "Days became weeks.",
+   "speaker": "narrator",
+   "orig_start": 12.89,
+   "orig_end": 14.23,
+   "start": 13.02,
+   "end": 14.36,
+   "words": [
+    [
+     "days",
+     13.02,
+     13.42
+    ],
+    [
+     "became",
+     13.42,
+     13.78
+    ],
+    [
+     "weeks",
+     13.78,
+     14.36
+    ]
+   ]
+  },
+  {
+   "id": "A06",
+   "part": "A",
+   "text": "Weeks became months.",
+   "speaker": "narrator",
+   "orig_start": 14.53,
+   "orig_end": 15.91,
+   "start": 14.64,
+   "end": 16.02,
+   "words": [
+    [
+     "weeks",
+     14.64,
+     15.13
+    ],
+    [
+     "became",
+     15.13,
+     15.52
+    ],
+    [
+     "months",
+     15.52,
+     16.02
+    ]
+   ]
+  },
+  {
+   "id": "A07",
+   "part": "A",
+   "text": "They shared laughter, discovered each other's dreams, and slowly fell in love.",
+   "speaker": "narrator",
+   "orig_start": 16.4,
+   "orig_end": 20.78,
+   "start": 16.37,
+   "end": 20.75,
+   "words": [
+    [
+     "they",
+     16.37,
+     16.47
+    ],
+    [
+     "shared",
+     16.47,
+     16.77
+    ],
+    [
+     "laughter",
+     16.77,
+     17.42
+    ],
+    [
+     "discovered",
+     17.61,
+     18.09
+    ],
+    [
+     "each",
+     18.09,
+     18.27
+    ],
+    [
+     "other's",
+     18.27,
+     18.55
+    ],
+    [
+     "dreams",
+     18.55,
+     19.08
+    ],
+    [
+     "and",
+     19.38,
+     19.48
+    ],
+    [
+     "slowly",
+     19.48,
+     20.1
+    ],
+    [
+     "fell",
+     20.1,
+     20.43
+    ],
+    [
+     "in",
+     20.43,
+     20.58
+    ],
+    [
+     "love",
+     20.58,
+     20.75
+    ]
+   ]
+  },
+  {
+   "id": "A08",
+   "part": "A",
+   "text": "Deep inside the man's body, another story was already beginning.",
+   "speaker": "narrator",
+   "orig_start": 21.74,
+   "orig_end": 25.35,
+   "start": 21.97,
+   "end": 25.58,
+   "words": [
+    [
+     "deep",
+     21.97,
+     22.18
+    ],
+    [
+     "inside",
+     22.18,
+     22.61
+    ],
+    [
+     "the",
+     22.61,
+     22.68
+    ],
+    [
+     "man's",
+     22.68,
+     22.99
+    ],
+    [
+     "body",
+     22.99,
+     23.4
+    ],
+    [
+     "another",
+     23.64,
+     24.04
+    ],
+    [
+     "story",
+     24.04,
+     24.42
+    ],
+    [
+     "was",
+     24.42,
+     24.61
+    ],
+    [
+     "already",
+     24.61,
+     25.08
+    ],
+    [
+     "beginning",
+     25.08,
+     25.58
+    ]
+   ]
+  },
+  {
+   "id": "A09",
+   "part": "A",
+   "text": "Inside thousands of tiny winding tubes, an incredible biological process was taking place.",
+   "speaker": "narrator",
+   "orig_start": 25.85,
+   "orig_end": 31.6,
+   "start": 25.94,
+   "end": 31.69,
+   "words": [
+    [
+     "inside",
+     25.94,
+     26.34
+    ],
+    [
+     "thousands",
+     26.34,
+     26.97
+    ],
+    [
+     "of",
+     26.97,
+     27.08
+    ],
+    [
+     "tiny",
+     27.08,
+     27.6
+    ],
+    [
+     "winding",
+     27.6,
+     28.15
+    ],
+    [
+     "tubes",
+     28.15,
+     28.65
+    ],
+    [
+     "an",
+     28.86,
+     28.97
+    ],
+    [
+     "incredible",
+     28.97,
+     29.6
+    ],
+    [
+     "biological",
+     29.6,
+     30.22
+    ],
+    [
+     "process",
+     30.22,
+     30.75
+    ],
+    [
+     "was",
+     30.75,
+     30.89
+    ],
+    [
+     "taking",
+     30.89,
+     31.22
+    ],
+    [
+     "place",
+     31.22,
+     31.69
+    ]
+   ]
+  },
+  {
+   "id": "A10",
+   "part": "A",
+   "text": "Millions of developing cells were transforming into sperm.",
+   "speaker": "narrator",
+   "orig_start": 31.99,
+   "orig_end": 35.21,
+   "start": 31.97,
+   "end": 35.19,
+   "words": [
+    [
+     "millions",
+     31.97,
+     32.51
+    ],
+    [
+     "of",
+     32.51,
+     32.57
+    ],
+    [
+     "developing",
+     32.57,
+     33.09
+    ],
+    [
+     "cells",
+     33.09,
+     33.55
+    ],
+    [
+     "were",
+     33.55,
+     33.65
+    ],
+    [
+     "transforming",
+     33.65,
+     34.46
+    ],
+    [
+     "into",
+     34.46,
+     34.66
+    ],
+    [
+     "sperm",
+     34.66,
+     35.19
+    ]
+   ]
+  },
+  {
+   "id": "A11",
+   "part": "A",
+   "text": "Among them was one particularly unusual little swimmer.",
+   "speaker": "narrator",
+   "orig_start": 35.76,
+   "orig_end": 39.0,
+   "start": 35.6,
+   "end": 38.84,
+   "words": [
+    [
+     "among",
+     35.6,
+     35.9
+    ],
+    [
+     "them",
+     35.9,
+     36.17
+    ],
+    [
+     "was",
+     36.34,
+     36.49
+    ],
+    [
+     "one",
+     36.49,
+     36.69
+    ],
+    [
+     "particularly",
+     36.69,
+     37.5
+    ],
+    [
+     "unusual",
+     37.5,
+     38.16
+    ],
+    [
+     "little",
+     38.16,
+     38.36
+    ],
+    [
+     "swimmer",
+     38.36,
+     38.84
+    ]
+   ]
+  },
+  {
+   "id": "A12",
+   "part": "A",
+   "text": "His head was finally taking shape.",
+   "speaker": "narrator",
+   "orig_start": 39.43,
+   "orig_end": 41.22,
+   "start": 39.13,
+   "end": 40.92,
+   "words": [
+    [
+     "his",
+     39.13,
+     39.29
+    ],
+    [
+     "head",
+     39.29,
+     39.54
+    ],
+    [
+     "was",
+     39.54,
+     39.75
+    ],
+    [
+     "finally",
+     39.75,
+     40.23
+    ],
+    [
+     "taking",
+     40.23,
+     40.55
+    ],
+    [
+     "shape",
+     40.55,
+     40.92
+    ]
+   ]
+  },
+  {
+   "id": "A13",
+   "part": "A",
+   "text": "His tail was developing.",
+   "speaker": "narrator",
+   "orig_start": 41.59,
+   "orig_end": 42.82,
+   "start": 41.2,
+   "end": 42.43,
+   "words": [
+    [
+     "his",
+     41.2,
+     41.36
+    ],
+    [
+     "tail",
+     41.36,
+     41.72
+    ],
+    [
+     "was",
+     41.72,
+     41.88
+    ],
+    [
+     "developing",
+     41.88,
+     42.43
+    ]
+   ]
+  },
+  {
+   "id": "A14",
+   "part": "A",
+   "text": "Everything seemed to be going perfectly...",
+   "speaker": "narrator",
+   "orig_start": 43.23,
+   "orig_end": 45.16,
+   "start": 42.71,
+   "end": 44.64,
+   "words": [
+    [
+     "everything",
+     42.71,
+     43.16
+    ],
+    [
+     "seemed",
+     43.16,
+     43.46
+    ],
+    [
+     "to",
+     43.46,
+     43.54
+    ],
+    [
+     "be",
+     43.54,
+     43.64
+    ],
+    [
+     "going",
+     43.64,
+     43.97
+    ],
+    [
+     "perfectly",
+     43.97,
+     44.64
+    ]
+   ]
+  },
+  {
+   "id": "A15",
+   "part": "A",
+   "text": "until he tried to move.",
+   "speaker": "narrator",
+   "orig_start": 45.7,
+   "orig_end": 47.09,
+   "start": 45.04,
+   "end": 46.43,
+   "words": [
+    [
+     "until",
+     45.04,
+     45.65
+    ],
+    [
+     "he",
+     45.65,
+     45.83
+    ],
+    [
+     "tried",
+     45.83,
+     46.13
+    ],
+    [
+     "to",
+     46.13,
+     46.19
+    ],
+    [
+     "move",
+     46.19,
+     46.43
+    ]
+   ]
+  },
+  {
+   "id": "A16",
+   "part": "A",
+   "text": "Whoa! How do you control this thing?",
+   "speaker": "hero",
+   "orig_start": 47.62,
+   "orig_end": 49.64,
+   "start": 46.82,
+   "end": 48.84,
+   "words": [
+    [
+     "whoa",
+     46.82,
+     47.34
+    ],
+    [
+     "how",
+     47.6,
+     47.71
+    ],
+    [
+     "do",
+     47.71,
+     47.77
+    ],
+    [
+     "you",
+     47.77,
+     47.87
+    ],
+    [
+     "control",
+     47.87,
+     48.3
+    ],
+    [
+     "this",
+     48.3,
+     48.5
+    ],
+    [
+     "thing",
+     48.5,
+     48.84
+    ]
+   ]
+  },
+  {
+   "id": "A17",
+   "part": "A",
+   "text": "He spun around, bumped into another cell, and pretended nothing happened.",
+   "speaker": "narrator",
+   "orig_start": 49.99,
+   "orig_end": 53.82,
+   "start": 49.12,
+   "end": 52.95,
+   "words": [
+    [
+     "he",
+     49.12,
+     49.22
+    ],
+    [
+     "spun",
+     49.22,
+     49.52
+    ],
+    [
+     "around",
+     49.52,
+     50.01
+    ],
+    [
+     "bumped",
+     50.2,
+     50.46
+    ],
+    [
+     "into",
+     50.46,
+     50.69
+    ],
+    [
+     "another",
+     50.69,
+     50.94
+    ],
+    [
+     "cell",
+     50.94,
+     51.41
+    ],
+    [
+     "and",
+     51.53,
+     51.64
+    ],
+    [
+     "pretended",
+     51.64,
+     52.08
+    ],
+    [
+     "nothing",
+     52.08,
+     52.52
+    ],
+    [
+     "happened",
+     52.52,
+     52.95
+    ]
+   ]
+  },
+  {
+   "id": "A18",
+   "part": "A",
+   "text": "Yep. Completely intentional.",
+   "speaker": "hero",
+   "orig_start": 54.19,
+   "orig_end": 56.03,
+   "start": 53.23,
+   "end": 55.07,
+   "words": [
+    [
+     "yep",
+     53.23,
+     53.39
+    ],
+    [
+     "completely",
+     53.81,
+     54.42
+    ],
+    [
+     "intentional",
+     54.42,
+     55.07
+    ]
+   ]
+  },
+  {
+   "id": "A19",
+   "part": "A",
+   "text": "Over the following weeks, his body continued developing.",
+   "speaker": "narrator",
+   "orig_start": 56.51,
+   "orig_end": 59.36,
+   "start": 55.41,
+   "end": 58.26,
+   "words": [
+    [
+     "over",
+     55.41,
+     55.58
+    ],
+    [
+     "the",
+     55.58,
+     55.66
+    ],
+    [
+     "following",
+     55.66,
+     56.08
+    ],
+    [
+     "weeks",
+     56.08,
+     56.51
+    ],
+    [
+     "his",
+     56.65,
+     56.79
+    ],
+    [
+     "body",
+     56.79,
+     57.09
+    ],
+    [
+     "continued",
+     57.09,
+     57.66
+    ],
+    [
+     "developing",
+     57.66,
+     58.26
+    ]
+   ]
+  },
+  {
+   "id": "A20",
+   "part": "A",
+   "text": "He received twenty three chromosomes carrying genetic information from the father.",
+   "speaker": "narrator",
+   "orig_start": 59.76,
+   "orig_end": 63.48,
+   "start": 58.54,
+   "end": 62.26,
+   "words": [
+    [
+     "he",
+     58.54,
+     58.64
+    ],
+    [
+     "received",
+     58.64,
+     59.04
+    ],
+    [
+     "twenty",
+     59.04,
+     59.34
+    ],
+    [
+     "three",
+     59.34,
+     59.57
+    ],
+    [
+     "chromosomes",
+     59.57,
+     60.25
+    ],
+    [
+     "carrying",
+     60.25,
+     60.59
+    ],
+    [
+     "genetic",
+     60.59,
+     61.0
+    ],
+    [
+     "information",
+     61.0,
+     61.56
+    ],
+    [
+     "from",
+     61.56,
+     61.73
+    ],
+    [
+     "the",
+     61.73,
+     61.79
+    ],
+    [
+     "father",
+     61.79,
+     62.26
+    ]
+   ]
+  },
+  {
+   "id": "A21",
+   "part": "A",
+   "text": "His tiny midpiece became packed with mitochondria, helping supply the energy needed for movement.",
+   "speaker": "narrator",
+   "orig_start": 63.84,
+   "orig_end": 68.78,
+   "start": 62.54,
+   "end": 67.48,
+   "words": [
+    [
+     "his",
+     62.54,
+     62.71
+    ],
+    [
+     "tiny",
+     62.71,
+     63.06
+    ],
+    [
+     "midpiece",
+     63.06,
+     63.56
+    ],
+    [
+     "became",
+     63.56,
+     63.9
+    ],
+    [
+     "packed",
+     63.9,
+     64.31
+    ],
+    [
+     "with",
+     64.31,
+     64.42
+    ],
+    [
+     "mitochondria",
+     64.42,
+     65.14
+    ],
+    [
+     "helping",
+     65.41,
+     65.68
+    ],
+    [
+     "supply",
+     65.68,
+     66.05
+    ],
+    [
+     "the",
+     66.05,
+     66.19
+    ],
+    [
+     "energy",
+     66.19,
+     66.58
+    ],
+    [
+     "needed",
+     66.58,
+     66.87
+    ],
+    [
+     "for",
+     66.87,
+     67.0
+    ],
+    [
+     "movement",
+     67.0,
+     67.48
+    ]
+   ]
+  },
+  {
+   "id": "A22",
+   "part": "A",
+   "text": "Eventually, he was transported into the epididymis, where he continued to mature, surrounded by millions of other swimmers.",
+   "speaker": "narrator",
+   "orig_start": 69.19,
+   "orig_end": 75.96,
+   "start": 67.76,
+   "end": 74.53,
+   "words": [
+    [
+     "eventually",
+     67.76,
+     68.37
+    ],
+    [
+     "he",
+     68.54,
+     68.63
+    ],
+    [
+     "was",
+     68.63,
+     68.77
+    ],
+    [
+     "transported",
+     68.77,
+     69.42
+    ],
+    [
+     "into",
+     69.42,
+     69.65
+    ],
+    [
+     "the",
+     69.65,
+     69.78
+    ],
+    [
+     "epididymis",
+     69.78,
+     70.56
+    ],
+    [
+     "where",
+     70.72,
+     70.83
+    ],
+    [
+     "he",
+     70.83,
+     70.93
+    ],
+    [
+     "continued",
+     70.93,
+     71.5
+    ],
+    [
+     "to",
+     71.5,
+     71.59
+    ],
+    [
+     "mature",
+     71.59,
+     72.13
+    ],
+    [
+     "surrounded",
+     72.52,
+     73.01
+    ],
+    [
+     "by",
+     73.01,
+     73.15
+    ],
+    [
+     "millions",
+     73.15,
+     73.71
+    ],
+    [
+     "of",
+     73.71,
+     73.78
+    ],
+    [
+     "other",
+     73.78,
+     73.96
+    ],
+    [
+     "swimmers",
+     73.96,
+     74.53
+    ]
+   ]
+  },
+  {
+   "id": "A23",
+   "part": "A",
+   "text": "He waited for something exciting to happen.",
+   "speaker": "narrator",
+   "orig_start": 76.13,
+   "orig_end": 78.12,
+   "start": 74.7,
+   "end": 76.69,
+   "words": [
+    [
+     "he",
+     74.7,
+     74.84
+    ],
+    [
+     "waited",
+     74.84,
+     75.21
+    ],
+    [
+     "for",
+     75.21,
+     75.35
+    ],
+    [
+     "something",
+     75.35,
+     75.66
+    ],
+    [
+     "exciting",
+     75.66,
+     76.21
+    ],
+    [
+     "to",
+     76.21,
+     76.3
+    ],
+    [
+     "happen",
+     76.3,
+     76.69
+    ]
+   ]
+  },
+  {
+   "id": "A24",
+   "part": "A",
+   "text": "Is this seriously all we do around here?",
+   "speaker": "hero",
+   "orig_start": 78.63,
+   "orig_end": 80.8,
+   "start": 77.06,
+   "end": 79.23,
+   "words": [
+    [
+     "is",
+     77.06,
+     77.18
+    ],
+    [
+     "this",
+     77.18,
+     77.37
+    ],
+    [
+     "seriously",
+     77.37,
+     78.01
+    ],
+    [
+     "all",
+     78.01,
+     78.28
+    ],
+    [
+     "we",
+     78.28,
+     78.39
+    ],
+    [
+     "do",
+     78.39,
+     78.6
+    ],
+    [
+     "around",
+     78.6,
+     78.89
+    ],
+    [
+     "here",
+     78.89,
+     79.23
+    ]
+   ]
+  },
+  {
+   "id": "A25",
+   "part": "A",
+   "text": "Then one evening, the two people shared an intimate moment.",
+   "speaker": "narrator",
+   "orig_start": 81.26,
+   "orig_end": 84.96,
+   "start": 79.8,
+   "end": 83.5,
+   "words": [
+    [
+     "then",
+     79.8,
+     80.23
+    ],
+    [
+     "one",
+     80.4,
+     80.6
+    ],
+    [
+     "evening",
+     80.6,
+     81.06
+    ],
+    [
+     "the",
+     81.27,
+     81.34
+    ],
+    [
+     "two",
+     81.34,
+     81.57
+    ],
+    [
+     "people",
+     81.57,
+     81.93
+    ],
+    [
+     "shared",
+     81.93,
+     82.41
+    ],
+    [
+     "an",
+     82.41,
+     82.49
+    ],
+    [
+     "intimate",
+     82.49,
+     83.01
+    ],
+    [
+     "moment",
+     83.01,
+     83.5
+    ]
+   ]
+  },
+  {
+   "id": "A26",
+   "part": "A",
+   "text": "Deep inside the man's reproductive system, muscular contractions began moving the swimmers forward.",
+   "speaker": "narrator",
+   "orig_start": 85.33,
+   "orig_end": 90.47,
+   "start": 83.78,
+   "end": 88.92,
+   "words": [
+    [
+     "deep",
+     83.78,
+     84.03
+    ],
+    [
+     "inside",
+     84.03,
+     84.47
+    ],
+    [
+     "the",
+     84.47,
+     84.53
+    ],
+    [
+     "man's",
+     84.53,
+     84.87
+    ],
+    [
+     "reproductive",
+     84.87,
+     85.41
+    ],
+    [
+     "system",
+     85.41,
+     85.87
+    ],
+    [
+     "muscular",
+     86.08,
+     86.55
+    ],
+    [
+     "contractions",
+     86.55,
+     87.26
+    ],
+    [
+     "began",
+     87.26,
+     87.56
+    ],
+    [
+     "moving",
+     87.56,
+     87.93
+    ],
+    [
+     "the",
+     87.93,
+     88.0
+    ],
+    [
+     "swimmers",
+     88.0,
+     88.43
+    ],
+    [
+     "forward",
+     88.43,
+     88.92
+    ]
+   ]
+  },
+  {
+   "id": "A27",
+   "part": "A",
+   "text": "The little hero suddenly found himself caught in an enormous current.",
+   "speaker": "narrator",
+   "orig_start": 90.85,
+   "orig_end": 94.35,
+   "start": 89.2,
+   "end": 92.7,
+   "words": [
+    [
+     "the",
+     89.2,
+     89.28
+    ],
+    [
+     "little",
+     89.28,
+     89.5
+    ],
+    [
+     "hero",
+     89.5,
+     89.91
+    ],
+    [
+     "suddenly",
+     89.91,
+     90.35
+    ],
+    [
+     "found",
+     90.35,
+     90.63
+    ],
+    [
+     "himself",
+     90.63,
+     91.01
+    ],
+    [
+     "caught",
+     91.01,
+     91.4
+    ],
+    [
+     "in",
+     91.4,
+     91.51
+    ],
+    [
+     "an",
+     91.51,
+     91.62
+    ],
+    [
+     "enormous",
+     91.62,
+     92.23
+    ],
+    [
+     "current",
+     92.23,
+     92.7
+    ]
+   ]
+  },
+  {
+   "id": "A28",
+   "part": "A",
+   "text": "Wait! Nobody told me we were leaving today!",
+   "speaker": "hero",
+   "orig_start": 94.7,
+   "orig_end": 96.98,
+   "start": 92.98,
+   "end": 95.26,
+   "words": [
+    [
+     "wait",
+     92.98,
+     93.37
+    ],
+    [
+     "nobody",
+     93.58,
+     93.88
+    ],
+    [
+     "told",
+     93.88,
+     94.11
+    ],
+    [
+     "me",
+     94.11,
+     94.19
+    ],
+    [
+     "we",
+     94.19,
+     94.31
+    ],
+    [
+     "were",
+     94.31,
+     94.41
+    ],
+    [
+     "leaving",
+     94.41,
+     94.8
+    ],
+    [
+     "today",
+     94.8,
+     95.26
+    ]
+   ]
+  },
+  {
+   "id": "A29",
+   "part": "A",
+   "text": "He tumbled through a long passage called the vas deferens.",
+   "speaker": "narrator",
+   "orig_start": 97.37,
+   "orig_end": 100.36,
+   "start": 95.54,
+   "end": 98.53,
+   "words": [
+    [
+     "he",
+     95.54,
+     95.64
+    ],
+    [
+     "tumbled",
+     95.64,
+     96.09
+    ],
+    [
+     "through",
+     96.09,
+     96.29
+    ],
+    [
+     "a",
+     96.29,
+     96.32
+    ],
+    [
+     "long",
+     96.32,
+     96.72
+    ],
+    [
+     "passage",
+     96.72,
+     97.24
+    ],
+    [
+     "called",
+     97.24,
+     97.48
+    ],
+    [
+     "the",
+     97.48,
+     97.55
+    ],
+    [
+     "vas",
+     97.55,
+     97.92
+    ],
+    [
+     "deferens",
+     97.92,
+     98.53
+    ]
+   ]
+  },
+  {
+   "id": "A30",
+   "part": "A",
+   "text": "Fluids from reproductive glands joined the journey, creating semen.",
+   "speaker": "narrator",
+   "orig_start": 100.7,
+   "orig_end": 104.2,
+   "start": 98.81,
+   "end": 102.31,
+   "words": [
+    [
+     "fluids",
+     98.81,
+     99.28
+    ],
+    [
+     "from",
+     99.28,
+     99.42
+    ],
+    [
+     "reproductive",
+     99.42,
+     99.99
+    ],
+    [
+     "glands",
+     99.99,
+     100.38
+    ],
+    [
+     "joined",
+     100.38,
+     100.69
+    ],
+    [
+     "the",
+     100.69,
+     100.75
+    ],
+    [
+     "journey",
+     100.75,
+     101.19
+    ],
+    [
+     "creating",
+     101.31,
+     101.75
+    ],
+    [
+     "semen",
+     101.75,
+     102.31
+    ]
+   ]
+  },
+  {
+   "id": "A31",
+   "part": "A",
+   "text": "The current became stronger and stronger.",
+   "speaker": "narrator",
+   "orig_start": 104.59,
+   "orig_end": 106.92,
+   "start": 102.59,
+   "end": 104.92,
+   "words": [
+    [
+     "the",
+     102.59,
+     102.66
+    ],
+    [
+     "current",
+     102.66,
+     103.06
+    ],
+    [
+     "became",
+     103.06,
+     103.36
+    ],
+    [
+     "stronger",
+     103.36,
+     104.08
+    ],
+    [
+     "and",
+     104.08,
+     104.24
+    ],
+    [
+     "stronger",
+     104.24,
+     104.92
+    ]
+   ]
+  },
+  {
+   "id": "A32",
+   "part": "A",
+   "text": "Everyone seemed to know exactly where they were going.",
+   "speaker": "narrator",
+   "orig_start": 107.23,
+   "orig_end": 109.47,
+   "start": 105.2,
+   "end": 107.44,
+   "words": [
+    [
+     "everyone",
+     105.2,
+     105.62
+    ],
+    [
+     "seemed",
+     105.62,
+     105.86
+    ],
+    [
+     "to",
+     105.86,
+     105.94
+    ],
+    [
+     "know",
+     105.94,
+     106.11
+    ],
+    [
+     "exactly",
+     106.11,
+     106.62
+    ],
+    [
+     "where",
+     106.62,
+     106.79
+    ],
+    [
+     "they",
+     106.79,
+     106.89
+    ],
+    [
+     "were",
+     106.89,
+     107.01
+    ],
+    [
+     "going",
+     107.01,
+     107.44
+    ]
+   ]
+  },
+  {
+   "id": "A33",
+   "part": "A",
+   "text": "Everyone except him.",
+   "speaker": "narrator",
+   "orig_start": 109.92,
+   "orig_end": 111.41,
+   "start": 107.75,
+   "end": 109.24,
+   "words": [
+    [
+     "everyone",
+     107.75,
+     108.32
+    ],
+    [
+     "except",
+     108.49,
+     108.86
+    ],
+    [
+     "him",
+     108.86,
+     109.24
+    ]
+   ]
+  },
+  {
+   "id": "A34",
+   "part": "A",
+   "text": "Does anybody have a map?",
+   "speaker": "hero",
+   "orig_start": 111.76,
+   "orig_end": 112.9,
+   "start": 109.52,
+   "end": 110.66,
+   "words": [
+    [
+     "does",
+     109.52,
+     109.7
+    ],
+    [
+     "anybody",
+     109.7,
+     110.02
+    ],
+    [
+     "have",
+     110.02,
+     110.16
+    ],
+    [
+     "a",
+     110.16,
+     110.21
+    ],
+    [
+     "map",
+     110.21,
+     110.66
+    ]
+   ]
+  },
+  {
+   "id": "A35",
+   "part": "A",
+   "text": "Before anyone could answer, the entire group was carried toward a completely different biological world.",
+   "speaker": "narrator",
+   "orig_start": 113.31,
+   "orig_end": 118.68,
+   "start": 110.94,
+   "end": 116.31,
+   "words": [
+    [
+     "before",
+     110.94,
+     111.28
+    ],
+    [
+     "anyone",
+     111.28,
+     111.61
+    ],
+    [
+     "could",
+     111.61,
+     111.73
+    ],
+    [
+     "answer",
+     111.73,
+     112.19
+    ],
+    [
+     "the",
+     112.33,
+     112.44
+    ],
+    [
+     "entire",
+     112.44,
+     112.92
+    ],
+    [
+     "group",
+     112.92,
+     113.25
+    ],
+    [
+     "was",
+     113.25,
+     113.39
+    ],
+    [
+     "carried",
+     113.39,
+     113.81
+    ],
+    [
+     "toward",
+     113.81,
+     114.02
+    ],
+    [
+     "a",
+     114.02,
+     114.05
+    ],
+    [
+     "completely",
+     114.05,
+     114.74
+    ],
+    [
+     "different",
+     114.74,
+     115.2
+    ],
+    [
+     "biological",
+     115.2,
+     115.85
+    ],
+    [
+     "world",
+     115.85,
+     116.31
+    ]
+   ]
+  },
+  {
+   "id": "A36",
+   "part": "A",
+   "text": "Millions of tiny swimmers.",
+   "speaker": "narrator",
+   "orig_start": 119.05,
+   "orig_end": 120.74,
+   "start": 116.59,
+   "end": 118.28,
+   "words": [
+    [
+     "millions",
+     116.59,
+     117.14
+    ],
+    [
+     "of",
+     117.14,
+     117.24
+    ],
+    [
+     "tiny",
+     117.24,
+     117.66
+    ],
+    [
+     "swimmers",
+     117.66,
+     118.28
+    ]
+   ]
+  },
+  {
+   "id": "A37",
+   "part": "A",
+   "text": "One uncertain destination.",
+   "speaker": "narrator",
+   "orig_start": 121.0,
+   "orig_end": 122.72,
+   "start": 118.54,
+   "end": 120.26,
+   "words": [
+    [
+     "one",
+     118.54,
+     118.84
+    ],
+    [
+     "uncertain",
+     118.96,
+     119.5
+    ],
+    [
+     "destination",
+     119.5,
+     120.26
+    ]
+   ]
+  },
+  {
+   "id": "A38",
+   "part": "A",
+   "text": "And one extremely confused little adventurer.",
+   "speaker": "narrator",
+   "orig_start": 123.02,
+   "orig_end": 125.8,
+   "start": 120.54,
+   "end": 123.32,
+   "words": [
+    [
+     "and",
+     120.54,
+     120.67
+    ],
+    [
+     "one",
+     120.67,
+     120.99
+    ],
+    [
+     "extremely",
+     120.99,
+     121.83
+    ],
+    [
+     "confused",
+     121.83,
+     122.44
+    ],
+    [
+     "little",
+     122.44,
+     122.69
+    ],
+    [
+     "adventurer",
+     122.69,
+     123.32
+    ]
+   ]
+  },
+  {
+   "id": "A39",
+   "part": "A",
+   "text": "His greatest journey had officially begun.",
+   "speaker": "narrator",
+   "orig_start": 126.19,
+   "orig_end": 128.59,
+   "start": 123.6,
+   "end": 126.0,
+   "words": [
+    [
+     "his",
+     123.6,
+     123.78
+    ],
+    [
+     "greatest",
+     123.78,
+     124.24
+    ],
+    [
+     "journey",
+     124.24,
+     124.69
+    ],
+    [
+     "had",
+     124.8,
+     124.92
+    ],
+    [
+     "officially",
+     124.92,
+     125.48
+    ],
+    [
+     "begun",
+     125.48,
+     126.0
+    ]
+   ]
+  },
+  {
+   "id": "B00",
+   "part": "B",
+   "text": "The little swimmer opened his eyes.",
+   "speaker": "narrator",
+   "orig_start": 0.0,
+   "orig_end": 1.84,
+   "start": 127.189,
+   "end": 129.029,
+   "words": [
+    [
+     "the",
+     127.189,
+     127.359
+    ],
+    [
+     "little",
+     127.359,
+     127.609
+    ],
+    [
+     "swimmer",
+     127.609,
+     128.079
+    ],
+    [
+     "opened",
+     128.079,
+     128.379
+    ],
+    [
+     "his",
+     128.379,
+     128.549
+    ],
+    [
+     "eyes",
+     128.549,
+     129.029
+    ]
+   ]
+  },
+  {
+   "id": "B01",
+   "part": "B",
+   "text": "Something was different.",
+   "speaker": "narrator",
+   "orig_start": 2.26,
+   "orig_end": 3.48,
+   "start": 129.309,
+   "end": 130.529,
+   "words": [
+    [
+     "something",
+     129.309,
+     129.729
+    ],
+    [
+     "was",
+     129.729,
+     129.939
+    ],
+    [
+     "different",
+     129.939,
+     130.529
+    ]
+   ]
+  },
+  {
+   "id": "B02",
+   "part": "B",
+   "text": "The familiar world had disappeared.",
+   "speaker": "narrator",
+   "orig_start": 3.88,
+   "orig_end": 5.66,
+   "start": 130.809,
+   "end": 132.589,
+   "words": [
+    [
+     "the",
+     130.809,
+     130.879
+    ],
+    [
+     "familiar",
+     130.879,
+     131.339
+    ],
+    [
+     "world",
+     131.339,
+     131.769
+    ],
+    [
+     "had",
+     131.769,
+     131.889
+    ],
+    [
+     "disappeared",
+     131.889,
+     132.589
+    ]
+   ]
+  },
+  {
+   "id": "B03",
+   "part": "B",
+   "text": "He was now inside the female reproductive tract, surrounded by millions of other swimmers.",
+   "speaker": "narrator",
+   "orig_start": 6.12,
+   "orig_end": 11.0,
+   "start": 132.909,
+   "end": 137.789,
+   "words": [
+    [
+     "he",
+     132.909,
+     133.019
+    ],
+    [
+     "was",
+     133.019,
+     133.189
+    ],
+    [
+     "now",
+     133.189,
+     133.479
+    ],
+    [
+     "inside",
+     133.479,
+     133.899
+    ],
+    [
+     "the",
+     133.899,
+     133.969
+    ],
+    [
+     "female",
+     133.969,
+     134.439
+    ],
+    [
+     "reproductive",
+     134.439,
+     135.059
+    ],
+    [
+     "tract",
+     135.059,
+     135.349
+    ],
+    [
+     "surrounded",
+     135.679,
+     136.129
+    ],
+    [
+     "by",
+     136.129,
+     136.269
+    ],
+    [
+     "millions",
+     136.269,
+     136.919
+    ],
+    [
+     "of",
+     136.919,
+     137.009
+    ],
+    [
+     "other",
+     137.009,
+     137.209
+    ],
+    [
+     "swimmers",
+     137.209,
+     137.789
+    ]
+   ]
+  },
+  {
+   "id": "B04",
+   "part": "B",
+   "text": "In the darkness, it looked like an enormous, unfamiliar desert.",
+   "speaker": "narrator",
+   "orig_start": 11.43,
+   "orig_end": 15.16,
+   "start": 138.079,
+   "end": 141.809,
+   "words": [
+    [
+     "in",
+     138.079,
+     138.139
+    ],
+    [
+     "the",
+     138.139,
+     138.279
+    ],
+    [
+     "darkness",
+     138.279,
+     138.799
+    ],
+    [
+     "it",
+     138.989,
+     139.159
+    ],
+    [
+     "looked",
+     139.159,
+     139.399
+    ],
+    [
+     "like",
+     139.399,
+     139.569
+    ],
+    [
+     "an",
+     139.569,
+     139.649
+    ],
+    [
+     "enormous",
+     139.649,
+     140.409
+    ],
+    [
+     "unfamiliar",
+     140.559,
+     141.249
+    ],
+    [
+     "desert",
+     141.249,
+     141.809
+    ]
+   ]
+  },
+  {
+   "id": "B05",
+   "part": "B",
+   "text": "Okay... definitely not home.",
+   "speaker": "hero",
+   "orig_start": 15.7,
+   "orig_end": 18.13,
+   "start": 142.209,
+   "end": 144.639,
+   "words": [
+    [
+     "okay",
+     142.209,
+     142.999
+    ],
+    [
+     "definitely",
+     143.459,
+     143.979
+    ],
+    [
+     "not",
+     143.979,
+     144.229
+    ],
+    [
+     "home",
+     144.229,
+     144.639
+    ]
+   ]
+  },
+  {
+   "id": "B06",
+   "part": "B",
+   "text": "The vagina naturally has an acidic environment, which helps protect the body against harmful microorganisms.",
+   "speaker": "narrator",
+   "orig_start": 18.71,
+   "orig_end": 24.48,
+   "start": 145.079,
+   "end": 150.849,
+   "words": [
+    [
+     "the",
+     145.079,
+     145.149
+    ],
+    [
+     "vagina",
+     145.149,
+     145.589
+    ],
+    [
+     "naturally",
+     145.589,
+     146.139
+    ],
+    [
+     "has",
+     146.139,
+     146.409
+    ],
+    [
+     "an",
+     146.409,
+     146.479
+    ],
+    [
+     "acidic",
+     146.479,
+     146.919
+    ],
+    [
+     "environment",
+     146.919,
+     147.529
+    ],
+    [
+     "which",
+     147.709,
+     147.859
+    ],
+    [
+     "helps",
+     147.859,
+     148.079
+    ],
+    [
+     "protect",
+     148.079,
+     148.429
+    ],
+    [
+     "the",
+     148.429,
+     148.489
+    ],
+    [
+     "body",
+     148.489,
+     148.839
+    ],
+    [
+     "against",
+     148.839,
+     149.209
+    ],
+    [
+     "harmful",
+     149.209,
+     149.829
+    ],
+    [
+     "microorganisms",
+     149.829,
+     150.849
+    ]
+   ]
+  },
+  {
+   "id": "B07",
+   "part": "B",
+   "text": "Seminal fluid can temporarily buffer some of that acidity, but many sperm still struggle to survive.",
+   "speaker": "narrator",
+   "orig_start": 24.84,
+   "orig_end": 30.37,
+   "start": 151.129,
+   "end": 156.659,
+   "words": [
+    [
+     "seminal",
+     151.129,
+     151.519
+    ],
+    [
+     "fluid",
+     151.519,
+     151.889
+    ],
+    [
+     "can",
+     151.889,
+     152.069
+    ],
+    [
+     "temporarily",
+     152.069,
+     152.759
+    ],
+    [
+     "buffer",
+     152.759,
+     153.189
+    ],
+    [
+     "some",
+     153.189,
+     153.399
+    ],
+    [
+     "of",
+     153.399,
+     153.479
+    ],
+    [
+     "that",
+     153.479,
+     153.639
+    ],
+    [
+     "acidity",
+     153.639,
+     154.169
+    ],
+    [
+     "but",
+     154.349,
+     154.479
+    ],
+    [
+     "many",
+     154.479,
+     154.769
+    ],
+    [
+     "sperm",
+     154.769,
+     155.169
+    ],
+    [
+     "still",
+     155.169,
+     155.539
+    ],
+    [
+     "struggle",
+     155.539,
+     155.919
+    ],
+    [
+     "to",
+     155.919,
+     156.029
+    ],
+    [
+     "survive",
+     156.029,
+     156.659
+    ]
+   ]
+  },
+  {
+   "id": "B08",
+   "part": "B",
+   "text": "Around him, countless swimmers were losing their ability to move.",
+   "speaker": "narrator",
+   "orig_start": 30.82,
+   "orig_end": 34.12,
+   "start": 156.969,
+   "end": 160.269,
+   "words": [
+    [
+     "around",
+     156.969,
+     157.329
+    ],
+    [
+     "him",
+     157.329,
+     157.559
+    ],
+    [
+     "countless",
+     157.729,
+     158.159
+    ],
+    [
+     "swimmers",
+     158.159,
+     158.619
+    ],
+    [
+     "were",
+     158.619,
+     158.719
+    ],
+    [
+     "losing",
+     158.719,
+     159.149
+    ],
+    [
+     "their",
+     159.149,
+     159.309
+    ],
+    [
+     "ability",
+     159.309,
+     159.669
+    ],
+    [
+     "to",
+     159.669,
+     159.799
+    ],
+    [
+     "move",
+     159.799,
+     160.269
+    ]
+   ]
+  },
+  {
+   "id": "B09",
+   "part": "B",
+   "text": "He desperately searched for a safer route.",
+   "speaker": "narrator",
+   "orig_start": 34.46,
+   "orig_end": 36.56,
+   "start": 160.549,
+   "end": 162.649,
+   "words": [
+    [
+     "he",
+     160.549,
+     160.689
+    ],
+    [
+     "desperately",
+     160.689,
+     161.279
+    ],
+    [
+     "searched",
+     161.279,
+     161.699
+    ],
+    [
+     "for",
+     161.699,
+     161.829
+    ],
+    [
+     "a",
+     161.829,
+     161.859
+    ],
+    [
+     "safer",
+     161.859,
+     162.259
+    ],
+    [
+     "route",
+     162.259,
+     162.649
+    ]
+   ]
+  },
+  {
+   "id": "B10",
+   "part": "B",
+   "text": "Then, from behind a giant cellular structure, a strange green bacterium appeared.",
+   "speaker": "narrator",
+   "orig_start": 36.94,
+   "orig_end": 41.84,
+   "start": 162.929,
+   "end": 167.829,
+   "words": [
+    [
+     "then",
+     162.929,
+     163.279
+    ],
+    [
+     "from",
+     163.499,
+     163.629
+    ],
+    [
+     "behind",
+     163.629,
+     163.979
+    ],
+    [
+     "a",
+     163.979,
+     164.029
+    ],
+    [
+     "giant",
+     164.029,
+     164.489
+    ],
+    [
+     "cellular",
+     164.489,
+     164.939
+    ],
+    [
+     "structure",
+     164.939,
+     165.529
+    ],
+    [
+     "a",
+     165.709,
+     165.769
+    ],
+    [
+     "strange",
+     165.769,
+     166.369
+    ],
+    [
+     "green",
+     166.369,
+     166.679
+    ],
+    [
+     "bacterium",
+     166.679,
+     167.349
+    ],
+    [
+     "appeared",
+     167.349,
+     167.829
+    ]
+   ]
+  },
+  {
+   "id": "B11",
+   "part": "B",
+   "text": "You're not from around here, are you?",
+   "speaker": "bacterium",
+   "orig_start": 42.31,
+   "orig_end": 43.9,
+   "start": 168.159,
+   "end": 169.749,
+   "words": [
+    [
+     "you're",
+     168.159,
+     168.329
+    ],
+    [
+     "not",
+     168.329,
+     168.539
+    ],
+    [
+     "from",
+     168.539,
+     168.709
+    ],
+    [
+     "around",
+     168.709,
+     169.099
+    ],
+    [
+     "here",
+     169.099,
+     169.339
+    ],
+    [
+     "are",
+     169.339,
+     169.529
+    ],
+    [
+     "you",
+     169.529,
+     169.749
+    ]
+   ]
+  },
+  {
+   "id": "B12",
+   "part": "B",
+   "text": "The little swimmer looked around.",
+   "speaker": "narrator",
+   "orig_start": 44.36,
+   "orig_end": 45.76,
+   "start": 170.069,
+   "end": 171.469,
+   "words": [
+    [
+     "the",
+     170.069,
+     170.149
+    ],
+    [
+     "little",
+     170.149,
+     170.349
+    ],
+    [
+     "swimmer",
+     170.349,
+     170.719
+    ],
+    [
+     "looked",
+     170.719,
+     170.979
+    ],
+    [
+     "around",
+     170.979,
+     171.469
+    ]
+   ]
+  },
+  {
+   "id": "B13",
+   "part": "B",
+   "text": "Honestly, I don't even know where I came from.",
+   "speaker": "hero",
+   "orig_start": 46.24,
+   "orig_end": 48.49,
+   "start": 171.809,
+   "end": 174.059,
+   "words": [
+    [
+     "honestly",
+     171.809,
+     172.309
+    ],
+    [
+     "i",
+     172.559,
+     172.679
+    ],
+    [
+     "don't",
+     172.679,
+     172.809
+    ],
+    [
+     "even",
+     172.809,
+     172.989
+    ],
+    [
+     "know",
+     172.989,
+     173.119
+    ],
+    [
+     "where",
+     173.119,
+     173.269
+    ],
+    [
+     "i",
+     173.269,
+     173.359
+    ],
+    [
+     "came",
+     173.359,
+     173.699
+    ],
+    [
+     "from",
+     173.699,
+     174.059
+    ]
+   ]
+  },
+  {
+   "id": "B14",
+   "part": "B",
+   "text": "The bacterium laughed.",
+   "speaker": "narrator",
+   "orig_start": 48.88,
+   "orig_end": 50.01,
+   "start": 174.339,
+   "end": 175.469,
+   "words": [
+    [
+     "the",
+     174.339,
+     174.399
+    ],
+    [
+     "bacterium",
+     174.399,
+     174.989
+    ],
+    [
+     "laughed",
+     174.989,
+     175.469
+    ]
+   ]
+  },
+  {
+   "id": "B15",
+   "part": "B",
+   "text": "Ha! Good luck. You'll need it!",
+   "speaker": "bacterium",
+   "orig_start": 50.29,
+   "orig_end": 52.36,
+   "start": 175.749,
+   "end": 177.819,
+   "words": [
+    [
+     "ha",
+     175.749,
+     176.159
+    ],
+    [
+     "good",
+     176.369,
+     176.559
+    ],
+    [
+     "luck",
+     176.559,
+     177.019
+    ],
+    [
+     "you'll",
+     177.209,
+     177.359
+    ],
+    [
+     "need",
+     177.359,
+     177.529
+    ],
+    [
+     "it",
+     177.529,
+     177.819
+    ]
+   ]
+  },
+  {
+   "id": "B16",
+   "part": "B",
+   "text": "Suddenly, powerful currents swept through the area.",
+   "speaker": "narrator",
+   "orig_start": 52.75,
+   "orig_end": 55.57,
+   "start": 178.099,
+   "end": 180.919,
+   "words": [
+    [
+     "suddenly",
+     178.099,
+     178.669
+    ],
+    [
+     "powerful",
+     178.969,
+     179.469
+    ],
+    [
+     "currents",
+     179.469,
+     179.899
+    ],
+    [
+     "swept",
+     179.899,
+     180.249
+    ],
+    [
+     "through",
+     180.249,
+     180.449
+    ],
+    [
+     "the",
+     180.449,
+     180.589
+    ],
+    [
+     "area",
+     180.589,
+     180.919
+    ]
+   ]
+  },
+  {
+   "id": "B17",
+   "part": "B",
+   "text": "The little swimmer was thrown forward, spinning wildly between enormous cellular structures.",
+   "speaker": "narrator",
+   "orig_start": 56.01,
+   "orig_end": 60.78,
+   "start": 181.219,
+   "end": 185.989,
+   "words": [
+    [
+     "the",
+     181.219,
+     181.299
+    ],
+    [
+     "little",
+     181.299,
+     181.499
+    ],
+    [
+     "swimmer",
+     181.499,
+     181.829
+    ],
+    [
+     "was",
+     181.829,
+     182.049
+    ],
+    [
+     "thrown",
+     182.049,
+     182.369
+    ],
+    [
+     "forward",
+     182.369,
+     182.879
+    ],
+    [
+     "spinning",
+     182.999,
+     183.529
+    ],
+    [
+     "wildly",
+     183.529,
+     184.009
+    ],
+    [
+     "between",
+     184.009,
+     184.329
+    ],
+    [
+     "enormous",
+     184.329,
+     184.899
+    ],
+    [
+     "cellular",
+     184.899,
+     185.319
+    ],
+    [
+     "structures",
+     185.319,
+     185.989
+    ]
+   ]
+  },
+  {
+   "id": "B18",
+   "part": "B",
+   "text": "Worst vacation ever!",
+   "speaker": "hero",
+   "orig_start": 61.13,
+   "orig_end": 62.92,
+   "start": 186.269,
+   "end": 188.059,
+   "words": [
+    [
+     "worst",
+     186.269,
+     186.669
+    ],
+    [
+     "vacation",
+     186.669,
+     187.319
+    ],
+    [
+     "ever",
+     187.319,
+     188.059
+    ]
+   ]
+  },
+  {
+   "id": "B19",
+   "part": "B",
+   "text": "He narrowly escaped the turbulence and discovered a passage into the cervix.",
+   "speaker": "narrator",
+   "orig_start": 63.29,
+   "orig_end": 67.75,
+   "start": 188.339,
+   "end": 192.799,
+   "words": [
+    [
+     "he",
+     188.339,
+     188.449
+    ],
+    [
+     "narrowly",
+     188.449,
+     188.919
+    ],
+    [
+     "escaped",
+     188.919,
+     189.319
+    ],
+    [
+     "the",
+     189.319,
+     189.379
+    ],
+    [
+     "turbulence",
+     189.379,
+     190.009
+    ],
+    [
+     "and",
+     190.009,
+     190.149
+    ],
+    [
+     "discovered",
+     190.149,
+     190.599
+    ],
+    [
+     "a",
+     190.599,
+     190.639
+    ],
+    [
+     "passage",
+     190.639,
+     191.119
+    ],
+    [
+     "into",
+     191.119,
+     191.379
+    ],
+    [
+     "the",
+     191.929,
+     192.009
+    ],
+    [
+     "cervix",
+     192.009,
+     192.799
+    ]
+   ]
+  },
+  {
+   "id": "B20",
+   "part": "B",
+   "text": "Entering it wasn't going to be easy.",
+   "speaker": "narrator",
+   "orig_start": 68.21,
+   "orig_end": 70.04,
+   "start": 193.119,
+   "end": 194.949,
+   "words": [
+    [
+     "entering",
+     193.119,
+     193.539
+    ],
+    [
+     "it",
+     193.539,
+     193.669
+    ],
+    [
+     "wasn't",
+     193.669,
+     194.069
+    ],
+    [
+     "going",
+     194.069,
+     194.279
+    ],
+    [
+     "to",
+     194.279,
+     194.339
+    ],
+    [
+     "be",
+     194.339,
+     194.509
+    ],
+    [
+     "easy",
+     194.509,
+     194.949
+    ]
+   ]
+  },
+  {
+   "id": "B21",
+   "part": "B",
+   "text": "A complicated network of cervical mucus stood between him and the next stage of his journey.",
+   "speaker": "narrator",
+   "orig_start": 70.42,
+   "orig_end": 75.04,
+   "start": 195.229,
+   "end": 199.849,
+   "words": [
+    [
+     "a",
+     195.229,
+     195.269
+    ],
+    [
+     "complicated",
+     195.269,
+     195.949
+    ],
+    [
+     "network",
+     195.949,
+     196.359
+    ],
+    [
+     "of",
+     196.359,
+     196.429
+    ],
+    [
+     "cervical",
+     196.429,
+     196.909
+    ],
+    [
+     "mucus",
+     196.909,
+     197.379
+    ],
+    [
+     "stood",
+     197.379,
+     197.639
+    ],
+    [
+     "between",
+     197.639,
+     197.989
+    ],
+    [
+     "him",
+     197.989,
+     198.369
+    ],
+    [
+     "and",
+     198.369,
+     198.539
+    ],
+    [
+     "the",
+     198.539,
+     198.599
+    ],
+    [
+     "next",
+     198.599,
+     198.909
+    ],
+    [
+     "stage",
+     198.909,
+     199.209
+    ],
+    [
+     "of",
+     199.209,
+     199.269
+    ],
+    [
+     "his",
+     199.269,
+     199.429
+    ],
+    [
+     "journey",
+     199.429,
+     199.849
+    ]
+   ]
+  },
+  {
+   "id": "B22",
+   "part": "B",
+   "text": "It looked like an enormous living maze.",
+   "speaker": "narrator",
+   "orig_start": 75.41,
+   "orig_end": 77.68,
+   "start": 200.129,
+   "end": 202.399,
+   "words": [
+    [
+     "it",
+     200.129,
+     200.209
+    ],
+    [
+     "looked",
+     200.209,
+     200.459
+    ],
+    [
+     "like",
+     200.459,
+     200.619
+    ],
+    [
+     "an",
+     200.619,
+     200.699
+    ],
+    [
+     "enormous",
+     200.699,
+     201.349
+    ],
+    [
+     "living",
+     201.349,
+     201.779
+    ],
+    [
+     "maze",
+     201.779,
+     202.399
+    ]
+   ]
+  },
+  {
+   "id": "B23",
+   "part": "B",
+   "text": "He confidently turned toward another swimmer.",
+   "speaker": "narrator",
+   "orig_start": 78.04,
+   "orig_end": 80.07,
+   "start": 202.679,
+   "end": 204.709,
+   "words": [
+    [
+     "he",
+     202.679,
+     202.819
+    ],
+    [
+     "confidently",
+     202.819,
+     203.409
+    ],
+    [
+     "turned",
+     203.409,
+     203.749
+    ],
+    [
+     "toward",
+     203.749,
+     203.969
+    ],
+    [
+     "another",
+     203.969,
+     204.249
+    ],
+    [
+     "swimmer",
+     204.249,
+     204.709
+    ]
+   ]
+  },
+  {
+   "id": "B24",
+   "part": "B",
+   "text": "Follow me. I have an excellent sense of direction.",
+   "speaker": "hero",
+   "orig_start": 80.41,
+   "orig_end": 82.86,
+   "start": 204.989,
+   "end": 207.439,
+   "words": [
+    [
+     "follow",
+     204.989,
+     205.239
+    ],
+    [
+     "me",
+     205.239,
+     205.559
+    ],
+    [
+     "i",
+     205.769,
+     205.869
+    ],
+    [
+     "have",
+     205.869,
+     206.009
+    ],
+    [
+     "an",
+     206.009,
+     206.089
+    ],
+    [
+     "excellent",
+     206.239,
+     206.659
+    ],
+    [
+     "sense",
+     206.659,
+     206.899
+    ],
+    [
+     "of",
+     206.899,
+     206.959
+    ],
+    [
+     "direction",
+     206.959,
+     207.439
+    ]
+   ]
+  },
+  {
+   "id": "B25",
+   "part": "B",
+   "text": "Several moments later, they were back in exactly the same place.",
+   "speaker": "narrator",
+   "orig_start": 83.33,
+   "orig_end": 86.64,
+   "start": 207.769,
+   "end": 211.079,
+   "words": [
+    [
+     "several",
+     207.769,
+     208.129
+    ],
+    [
+     "moments",
+     208.129,
+     208.469
+    ],
+    [
+     "later",
+     208.469,
+     208.909
+    ],
+    [
+     "they",
+     209.039,
+     209.099
+    ],
+    [
+     "were",
+     209.099,
+     209.219
+    ],
+    [
+     "back",
+     209.219,
+     209.539
+    ],
+    [
+     "in",
+     209.539,
+     209.659
+    ],
+    [
+     "exactly",
+     209.659,
+     210.269
+    ],
+    [
+     "the",
+     210.269,
+     210.339
+    ],
+    [
+     "same",
+     210.339,
+     210.609
+    ],
+    [
+     "place",
+     210.609,
+     211.079
+    ]
+   ]
+  },
+  {
+   "id": "B26",
+   "part": "B",
+   "text": "We've passed this spot three times!",
+   "speaker": "companion",
+   "orig_start": 87.03,
+   "orig_end": 88.98,
+   "start": 211.359,
+   "end": 213.309,
+   "words": [
+    [
+     "we've",
+     211.359,
+     211.539
+    ],
+    [
+     "passed",
+     211.539,
+     211.879
+    ],
+    [
+     "this",
+     211.879,
+     212.049
+    ],
+    [
+     "spot",
+     212.049,
+     212.399
+    ],
+    [
+     "three",
+     212.399,
+     212.659
+    ],
+    [
+     "times",
+     212.659,
+     213.309
+    ]
+   ]
+  },
+  {
+   "id": "B27",
+   "part": "B",
+   "text": "Exactly. I'm checking for shortcuts.",
+   "speaker": "hero",
+   "orig_start": 89.32,
+   "orig_end": 91.35,
+   "start": 213.589,
+   "end": 215.619,
+   "words": [
+    [
+     "exactly",
+     213.589,
+     214.229
+    ],
+    [
+     "i'm",
+     214.439,
+     214.559
+    ],
+    [
+     "checking",
+     214.559,
+     214.849
+    ],
+    [
+     "for",
+     214.849,
+     214.969
+    ],
+    [
+     "shortcuts",
+     214.969,
+     215.619
+    ]
+   ]
+  },
+  {
+   "id": "B28",
+   "part": "B",
+   "text": "Around the time of ovulation, cervical mucus becomes more favorable for sperm movement.",
+   "speaker": "narrator",
+   "orig_start": 91.79,
+   "orig_end": 96.28,
+   "start": 215.919,
+   "end": 220.409,
+   "words": [
+    [
+     "around",
+     215.919,
+     216.179
+    ],
+    [
+     "the",
+     216.179,
+     216.239
+    ],
+    [
+     "time",
+     216.239,
+     216.519
+    ],
+    [
+     "of",
+     216.519,
+     216.609
+    ],
+    [
+     "ovulation",
+     216.609,
+     217.299
+    ],
+    [
+     "cervical",
+     217.449,
+     217.889
+    ],
+    [
+     "mucus",
+     217.889,
+     218.289
+    ],
+    [
+     "becomes",
+     218.289,
+     218.669
+    ],
+    [
+     "more",
+     218.669,
+     218.869
+    ],
+    [
+     "favorable",
+     218.869,
+     219.449
+    ],
+    [
+     "for",
+     219.449,
+     219.609
+    ],
+    [
+     "sperm",
+     219.609,
+     219.959
+    ],
+    [
+     "movement",
+     219.959,
+     220.409
+    ]
+   ]
+  },
+  {
+   "id": "B29",
+   "part": "B",
+   "text": "Some swimmers manage to pass through, while many others never make it beyond this area.",
+   "speaker": "narrator",
+   "orig_start": 96.66,
+   "orig_end": 100.95,
+   "start": 220.689,
+   "end": 224.979,
+   "words": [
+    [
+     "some",
+     220.689,
+     220.949
+    ],
+    [
+     "swimmers",
+     220.949,
+     221.369
+    ],
+    [
+     "manage",
+     221.369,
+     221.659
+    ],
+    [
+     "to",
+     221.659,
+     221.729
+    ],
+    [
+     "pass",
+     221.729,
+     222.049
+    ],
+    [
+     "through",
+     222.049,
+     222.369
+    ],
+    [
+     "while",
+     222.599,
+     222.739
+    ],
+    [
+     "many",
+     222.739,
+     223.069
+    ],
+    [
+     "others",
+     223.069,
+     223.429
+    ],
+    [
+     "never",
+     223.429,
+     223.759
+    ],
+    [
+     "make",
+     223.759,
+     223.999
+    ],
+    [
+     "it",
+     223.999,
+     224.109
+    ],
+    [
+     "beyond",
+     224.109,
+     224.429
+    ],
+    [
+     "this",
+     224.429,
+     224.579
+    ],
+    [
+     "area",
+     224.659,
+     224.979
+    ]
+   ]
+  },
+  {
+   "id": "B30",
+   "part": "B",
+   "text": "The little hero finally found a passage.",
+   "speaker": "narrator",
+   "orig_start": 101.56,
+   "orig_end": 103.68,
+   "start": 225.449,
+   "end": 227.569,
+   "words": [
+    [
+     "the",
+     225.449,
+     225.509
+    ],
+    [
+     "little",
+     225.509,
+     225.749
+    ],
+    [
+     "hero",
+     225.749,
+     226.119
+    ],
+    [
+     "finally",
+     226.119,
+     226.649
+    ],
+    [
+     "found",
+     226.649,
+     226.909
+    ],
+    [
+     "a",
+     226.909,
+     226.949
+    ],
+    [
+     "passage",
+     226.949,
+     227.569
+    ]
+   ]
+  },
+  {
+   "id": "B31",
+   "part": "B",
+   "text": "Unfortunately, his companion had disappeared into the crowd.",
+   "speaker": "narrator",
+   "orig_start": 104.07,
+   "orig_end": 107.18,
+   "start": 227.849,
+   "end": 230.959,
+   "words": [
+    [
+     "unfortunately",
+     227.849,
+     228.599
+    ],
+    [
+     "his",
+     228.809,
+     228.939
+    ],
+    [
+     "companion",
+     228.939,
+     229.489
+    ],
+    [
+     "had",
+     229.489,
+     229.619
+    ],
+    [
+     "disappeared",
+     229.619,
+     230.199
+    ],
+    [
+     "into",
+     230.199,
+     230.359
+    ],
+    [
+     "the",
+     230.359,
+     230.449
+    ],
+    [
+     "crowd",
+     230.449,
+     230.959
+    ]
+   ]
+  },
+  {
+   "id": "B32",
+   "part": "B",
+   "text": "For the first time, he felt completely alone.",
+   "speaker": "narrator",
+   "orig_start": 107.59,
+   "orig_end": 110.28,
+   "start": 231.239,
+   "end": 233.929,
+   "words": [
+    [
+     "for",
+     231.239,
+     231.329
+    ],
+    [
+     "the",
+     231.329,
+     231.399
+    ],
+    [
+     "first",
+     231.399,
+     231.799
+    ],
+    [
+     "time",
+     231.799,
+     232.199
+    ],
+    [
+     "he",
+     232.379,
+     232.479
+    ],
+    [
+     "felt",
+     232.479,
+     232.739
+    ],
+    [
+     "completely",
+     232.739,
+     233.459
+    ],
+    [
+     "alone",
+     233.459,
+     233.929
+    ]
+   ]
+  },
+  {
+   "id": "B33",
+   "part": "B",
+   "text": "But he kept moving.",
+   "speaker": "narrator",
+   "orig_start": 110.71,
+   "orig_end": 111.69,
+   "start": 234.219,
+   "end": 235.199,
+   "words": [
+    [
+     "but",
+     234.219,
+     234.329
+    ],
+    [
+     "he",
+     234.329,
+     234.409
+    ],
+    [
+     "kept",
+     234.409,
+     234.769
+    ],
+    [
+     "moving",
+     234.769,
+     235.199
+    ]
+   ]
+  },
+  {
+   "id": "B34",
+   "part": "B",
+   "text": "Beyond the cervix was an enormous new world: the uterus.",
+   "speaker": "narrator",
+   "orig_start": 112.11,
+   "orig_end": 115.98,
+   "start": 235.479,
+   "end": 239.349,
+   "words": [
+    [
+     "beyond",
+     235.479,
+     235.799
+    ],
+    [
+     "the",
+     235.799,
+     235.859
+    ],
+    [
+     "cervix",
+     235.859,
+     236.349
+    ],
+    [
+     "was",
+     236.349,
+     236.529
+    ],
+    [
+     "an",
+     236.529,
+     236.609
+    ],
+    [
+     "enormous",
+     236.609,
+     237.299
+    ],
+    [
+     "new",
+     237.299,
+     237.579
+    ],
+    [
+     "world",
+     237.579,
+     238.169
+    ],
+    [
+     "the",
+     238.519,
+     238.609
+    ],
+    [
+     "uterus",
+     238.609,
+     239.349
+    ]
+   ]
+  },
+  {
+   "id": "B35",
+   "part": "B",
+   "text": "Wow... this place is huge!",
+   "speaker": "hero",
+   "orig_start": 116.54,
+   "orig_end": 118.92,
+   "start": 239.769,
+   "end": 242.149,
+   "words": [
+    [
+     "wow",
+     239.769,
+     240.259
+    ],
+    [
+     "this",
+     240.629,
+     240.799
+    ],
+    [
+     "place",
+     240.799,
+     241.129
+    ],
+    [
+     "is",
+     241.129,
+     241.509
+    ],
+    [
+     "huge",
+     241.509,
+     242.149
+    ]
+   ]
+  },
+  {
+   "id": "B36",
+   "part": "B",
+   "text": "Muscular contractions and fluid movement helped transport some of the remaining swimmers.",
+   "speaker": "narrator",
+   "orig_start": 119.32,
+   "orig_end": 123.47,
+   "start": 242.429,
+   "end": 246.579,
+   "words": [
+    [
+     "muscular",
+     242.429,
+     242.869
+    ],
+    [
+     "contractions",
+     242.869,
+     243.579
+    ],
+    [
+     "and",
+     243.579,
+     243.689
+    ],
+    [
+     "fluid",
+     243.689,
+     244.049
+    ],
+    [
+     "movement",
+     244.049,
+     244.459
+    ],
+    [
+     "helped",
+     244.459,
+     244.729
+    ],
+    [
+     "transport",
+     244.729,
+     245.289
+    ],
+    [
+     "some",
+     245.289,
+     245.479
+    ],
+    [
+     "of",
+     245.479,
+     245.569
+    ],
+    [
+     "the",
+     245.569,
+     245.639
+    ],
+    [
+     "remaining",
+     245.639,
+     246.029
+    ],
+    [
+     "swimmers",
+     246.029,
+     246.579
+    ]
+   ]
+  },
+  {
+   "id": "B37",
+   "part": "B",
+   "text": "But another unexpected obstacle appeared.",
+   "speaker": "narrator",
+   "orig_start": 123.83,
+   "orig_end": 126.04,
+   "start": 246.859,
+   "end": 249.069,
+   "words": [
+    [
+     "but",
+     246.859,
+     246.969
+    ],
+    [
+     "another",
+     246.969,
+     247.389
+    ],
+    [
+     "unexpected",
+     247.489,
+     248.079
+    ],
+    [
+     "obstacle",
+     248.079,
+     248.559
+    ],
+    [
+     "appeared",
+     248.559,
+     249.069
+    ]
+   ]
+  },
+  {
+   "id": "B38",
+   "part": "B",
+   "text": "A giant immune cell moved across the environment.",
+   "speaker": "narrator",
+   "orig_start": 126.39,
+   "orig_end": 129.2,
+   "start": 249.349,
+   "end": 252.159,
+   "words": [
+    [
+     "a",
+     249.349,
+     249.429
+    ],
+    [
+     "giant",
+     249.429,
+     249.979
+    ],
+    [
+     "immune",
+     249.979,
+     250.389
+    ],
+    [
+     "cell",
+     250.389,
+     250.699
+    ],
+    [
+     "moved",
+     250.699,
+     251.089
+    ],
+    [
+     "across",
+     251.089,
+     251.429
+    ],
+    [
+     "the",
+     251.429,
+     251.519
+    ],
+    [
+     "environment",
+     251.519,
+     252.159
+    ]
+   ]
+  },
+  {
+   "id": "B39",
+   "part": "B",
+   "text": "The little swimmer stared at it.",
+   "speaker": "narrator",
+   "orig_start": 129.59,
+   "orig_end": 131.0,
+   "start": 252.439,
+   "end": 253.849,
+   "words": [
+    [
+     "the",
+     252.439,
+     252.519
+    ],
+    [
+     "little",
+     252.519,
+     252.719
+    ],
+    [
+     "swimmer",
+     252.719,
+     253.119
+    ],
+    [
+     "stared",
+     253.119,
+     253.519
+    ],
+    [
+     "at",
+     253.519,
+     253.709
+    ],
+    [
+     "it",
+     253.709,
+     253.849
+    ]
+   ]
+  },
+  {
+   "id": "B40",
+   "part": "B",
+   "text": "Please tell me you're friendly.",
+   "speaker": "hero",
+   "orig_start": 131.36,
+   "orig_end": 132.96,
+   "start": 254.129,
+   "end": 255.729,
+   "words": [
+    [
+     "please",
+     254.129,
+     254.659
+    ],
+    [
+     "tell",
+     254.659,
+     254.849
+    ],
+    [
+     "me",
+     254.849,
+     254.979
+    ],
+    [
+     "you're",
+     254.979,
+     255.089
+    ],
+    [
+     "friendly",
+     255.089,
+     255.729
+    ]
+   ]
+  },
+  {
+   "id": "B41",
+   "part": "B",
+   "text": "The enormous cell continued moving toward the surrounding sperm.",
+   "speaker": "narrator",
+   "orig_start": 133.32,
+   "orig_end": 136.43,
+   "start": 256.009,
+   "end": 259.119,
+   "words": [
+    [
+     "the",
+     256.009,
+     256.119
+    ],
+    [
+     "enormous",
+     256.119,
+     256.649
+    ],
+    [
+     "cell",
+     256.649,
+     256.889
+    ],
+    [
+     "continued",
+     256.889,
+     257.429
+    ],
+    [
+     "moving",
+     257.429,
+     257.799
+    ],
+    [
+     "toward",
+     257.799,
+     258.059
+    ],
+    [
+     "the",
+     258.059,
+     258.129
+    ],
+    [
+     "surrounding",
+     258.129,
+     258.619
+    ],
+    [
+     "sperm",
+     258.619,
+     259.119
+    ]
+   ]
+  },
+  {
+   "id": "B42",
+   "part": "B",
+   "text": "Okay. Definitely not friendly!",
+   "speaker": "hero",
+   "orig_start": 136.85,
+   "orig_end": 138.79,
+   "start": 259.399,
+   "end": 261.339,
+   "words": [
+    [
+     "okay",
+     259.399,
+     259.919
+    ],
+    [
+     "definitely",
+     260.139,
+     260.679
+    ],
+    [
+     "not",
+     260.679,
+     260.889
+    ],
+    [
+     "friendly",
+     260.889,
+     261.339
+    ]
+   ]
+  },
+  {
+   "id": "B43",
+   "part": "B",
+   "text": "He turned sharply, dodging between cellular structures and disappearing into a narrow passage.",
+   "speaker": "narrator",
+   "orig_start": 139.27,
+   "orig_end": 143.96,
+   "start": 261.679,
+   "end": 266.369,
+   "words": [
+    [
+     "he",
+     261.679,
+     261.779
+    ],
+    [
+     "turned",
+     261.779,
+     262.079
+    ],
+    [
+     "sharply",
+     262.079,
+     262.579
+    ],
+    [
+     "dodging",
+     262.739,
+     263.139
+    ],
+    [
+     "between",
+     263.139,
+     263.439
+    ],
+    [
+     "cellular",
+     263.439,
+     263.869
+    ],
+    [
+     "structures",
+     263.869,
+     264.449
+    ],
+    [
+     "and",
+     264.449,
+     264.589
+    ],
+    [
+     "disappearing",
+     264.589,
+     265.219
+    ],
+    [
+     "into",
+     265.219,
+     265.419
+    ],
+    [
+     "a",
+     265.419,
+     265.459
+    ],
+    [
+     "narrow",
+     265.459,
+     265.789
+    ],
+    [
+     "passage",
+     265.789,
+     266.369
+    ]
+   ]
+  },
+  {
+   "id": "B44",
+   "part": "B",
+   "text": "The journey was becoming more difficult.",
+   "speaker": "narrator",
+   "orig_start": 144.3,
+   "orig_end": 146.25,
+   "start": 266.649,
+   "end": 268.599,
+   "words": [
+    [
+     "the",
+     266.649,
+     266.739
+    ],
+    [
+     "journey",
+     266.739,
+     267.129
+    ],
+    [
+     "was",
+     267.129,
+     267.309
+    ],
+    [
+     "becoming",
+     267.309,
+     267.719
+    ],
+    [
+     "more",
+     267.719,
+     267.979
+    ],
+    [
+     "difficult",
+     267.979,
+     268.599
+    ]
+   ]
+  },
+  {
+   "id": "B45",
+   "part": "B",
+   "text": "Many swimmers had already been cleared by the body's natural processes.",
+   "speaker": "narrator",
+   "orig_start": 146.37,
+   "orig_end": 150.23,
+   "start": 268.719,
+   "end": 272.579,
+   "words": [
+    [
+     "many",
+     268.719,
+     268.999
+    ],
+    [
+     "swimmers",
+     268.999,
+     269.509
+    ],
+    [
+     "had",
+     269.509,
+     269.699
+    ],
+    [
+     "already",
+     269.699,
+     270.129
+    ],
+    [
+     "been",
+     270.129,
+     270.329
+    ],
+    [
+     "cleared",
+     270.329,
+     270.729
+    ],
+    [
+     "by",
+     270.729,
+     270.859
+    ],
+    [
+     "the",
+     270.859,
+     270.939
+    ],
+    [
+     "body's",
+     270.939,
+     271.329
+    ],
+    [
+     "natural",
+     271.329,
+     271.759
+    ],
+    [
+     "processes",
+     271.759,
+     272.579
+    ]
+   ]
+  },
+  {
+   "id": "B46",
+   "part": "B",
+   "text": "Only a small fraction would ever reach the fallopian tubes.",
+   "speaker": "narrator",
+   "orig_start": 150.63,
+   "orig_end": 153.68,
+   "start": 272.859,
+   "end": 275.909,
+   "words": [
+    [
+     "only",
+     272.859,
+     273.089
+    ],
+    [
+     "a",
+     273.089,
+     273.129
+    ],
+    [
+     "small",
+     273.129,
+     273.569
+    ],
+    [
+     "fraction",
+     273.569,
+     274.049
+    ],
+    [
+     "would",
+     274.049,
+     274.209
+    ],
+    [
+     "ever",
+     274.339,
+     274.569
+    ],
+    [
+     "reach",
+     274.569,
+     274.829
+    ],
+    [
+     "the",
+     274.829,
+     274.899
+    ],
+    [
+     "fallopian",
+     274.899,
+     275.409
+    ],
+    [
+     "tubes",
+     275.409,
+     275.909
+    ]
+   ]
+  },
+  {
+   "id": "B47",
+   "part": "B",
+   "text": "The little hero was exhausted.",
+   "speaker": "narrator",
+   "orig_start": 154.16,
+   "orig_end": 155.97,
+   "start": 276.249,
+   "end": 278.059,
+   "words": [
+    [
+     "the",
+     276.249,
+     276.329
+    ],
+    [
+     "little",
+     276.329,
+     276.589
+    ],
+    [
+     "hero",
+     276.589,
+     277.039
+    ],
+    [
+     "was",
+     277.039,
+     277.259
+    ],
+    [
+     "exhausted",
+     277.259,
+     278.059
+    ]
+   ]
+  },
+  {
+   "id": "B48",
+   "part": "B",
+   "text": "His tail continued beating.",
+   "speaker": "narrator",
+   "orig_start": 156.33,
+   "orig_end": 157.78,
+   "start": 278.339,
+   "end": 279.789,
+   "words": [
+    [
+     "his",
+     278.339,
+     278.519
+    ],
+    [
+     "tail",
+     278.519,
+     278.829
+    ],
+    [
+     "continued",
+     278.829,
+     279.339
+    ],
+    [
+     "beating",
+     279.339,
+     279.789
+    ]
+   ]
+  },
+  {
+   "id": "B49",
+   "part": "B",
+   "text": "The destination still seemed impossibly far away.",
+   "speaker": "narrator",
+   "orig_start": 158.09,
+   "orig_end": 161.05,
+   "start": 280.069,
+   "end": 283.029,
+   "words": [
+    [
+     "the",
+     280.069,
+     280.139
+    ],
+    [
+     "destination",
+     280.139,
+     280.839
+    ],
+    [
+     "still",
+     280.839,
+     281.249
+    ],
+    [
+     "seemed",
+     281.249,
+     281.609
+    ],
+    [
+     "impossibly",
+     281.609,
+     282.389
+    ],
+    [
+     "far",
+     282.389,
+     282.689
+    ],
+    [
+     "away",
+     282.689,
+     283.029
+    ]
+   ]
+  },
+  {
+   "id": "B50",
+   "part": "B",
+   "text": "Then, ahead of him, the passage divided into two directions.",
+   "speaker": "narrator",
+   "orig_start": 161.59,
+   "orig_end": 165.28,
+   "start": 283.429,
+   "end": 287.119,
+   "words": [
+    [
+     "then",
+     283.429,
+     283.849
+    ],
+    [
+     "ahead",
+     284.069,
+     284.299
+    ],
+    [
+     "of",
+     284.299,
+     284.409
+    ],
+    [
+     "him",
+     284.409,
+     284.689
+    ],
+    [
+     "the",
+     284.869,
+     284.939
+    ],
+    [
+     "passage",
+     284.939,
+     285.419
+    ],
+    [
+     "divided",
+     285.419,
+     285.899
+    ],
+    [
+     "into",
+     285.899,
+     286.139
+    ],
+    [
+     "two",
+     286.139,
+     286.409
+    ],
+    [
+     "directions",
+     286.409,
+     287.119
+    ]
+   ]
+  },
+  {
+   "id": "B51",
+   "part": "B",
+   "text": "Great. Another decision.",
+   "speaker": "hero",
+   "orig_start": 165.74,
+   "orig_end": 167.69,
+   "start": 287.439,
+   "end": 289.389,
+   "words": [
+    [
+     "great",
+     287.439,
+     287.929
+    ],
+    [
+     "another",
+     288.349,
+     288.729
+    ],
+    [
+     "decision",
+     288.729,
+     289.389
+    ]
+   ]
+  },
+  {
+   "id": "B52",
+   "part": "B",
+   "text": "He looked left. He looked right.",
+   "speaker": "narrator",
+   "orig_start": 168.15,
+   "orig_end": 170.06,
+   "start": 289.709,
+   "end": 291.619,
+   "words": [
+    [
+     "he",
+     289.709,
+     289.809
+    ],
+    [
+     "looked",
+     289.809,
+     290.059
+    ],
+    [
+     "left",
+     290.059,
+     290.519
+    ],
+    [
+     "he",
+     290.889,
+     290.989
+    ],
+    [
+     "looked",
+     290.989,
+     291.229
+    ],
+    [
+     "right",
+     291.229,
+     291.619
+    ]
+   ]
+  },
+  {
+   "id": "B53",
+   "part": "B",
+   "text": "He turned left, changed his mind, and followed the movement of the surrounding fluid toward the other passage.",
+   "speaker": "narrator",
+   "orig_start": 170.46,
+   "orig_end": 175.93,
+   "start": 291.899,
+   "end": 297.369,
+   "words": [
+    [
+     "he",
+     291.899,
+     292.039
+    ],
+    [
+     "turned",
+     292.039,
+     292.329
+    ],
+    [
+     "left",
+     292.329,
+     292.769
+    ],
+    [
+     "changed",
+     293.009,
+     293.329
+    ],
+    [
+     "his",
+     293.329,
+     293.469
+    ],
+    [
+     "mind",
+     293.469,
+     293.889
+    ],
+    [
+     "and",
+     294.139,
+     294.239
+    ],
+    [
+     "followed",
+     294.239,
+     294.649
+    ],
+    [
+     "the",
+     294.649,
+     294.709
+    ],
+    [
+     "movement",
+     294.709,
+     295.099
+    ],
+    [
+     "of",
+     295.099,
+     295.179
+    ],
+    [
+     "the",
+     295.179,
+     295.259
+    ],
+    [
+     "surrounding",
+     295.259,
+     295.769
+    ],
+    [
+     "fluid",
+     295.769,
+     296.179
+    ],
+    [
+     "toward",
+     296.179,
+     296.419
+    ],
+    [
+     "the",
+     296.419,
+     296.579
+    ],
+    [
+     "other",
+     296.579,
+     296.789
+    ],
+    [
+     "passage",
+     296.789,
+     297.369
+    ]
+   ]
+  },
+  {
+   "id": "B54",
+   "part": "B",
+   "text": "Somewhere nearby, an ovary had released an egg.",
+   "speaker": "narrator",
+   "orig_start": 176.38,
+   "orig_end": 179.21,
+   "start": 297.679,
+   "end": 300.509,
+   "words": [
+    [
+     "somewhere",
+     297.679,
+     298.069
+    ],
+    [
+     "nearby",
+     298.069,
+     298.689
+    ],
+    [
+     "an",
+     298.889,
+     298.999
+    ],
+    [
+     "ovary",
+     298.999,
+     299.479
+    ],
+    [
+     "had",
+     299.479,
+     299.659
+    ],
+    [
+     "released",
+     299.659,
+     300.029
+    ],
+    [
+     "an",
+     300.029,
+     300.119
+    ],
+    [
+     "egg",
+     300.119,
+     300.509
+    ]
+   ]
+  },
+  {
+   "id": "B55",
+   "part": "B",
+   "text": "The egg was now waiting in a fallopian tube.",
+   "speaker": "narrator",
+   "orig_start": 179.59,
+   "orig_end": 181.91,
+   "start": 300.789,
+   "end": 303.109,
+   "words": [
+    [
+     "the",
+     300.789,
+     300.949
+    ],
+    [
+     "egg",
+     300.949,
+     301.209
+    ],
+    [
+     "was",
+     301.209,
+     301.399
+    ],
+    [
+     "now",
+     301.399,
+     301.699
+    ],
+    [
+     "waiting",
+     301.699,
+     302.009
+    ],
+    [
+     "in",
+     302.009,
+     302.139
+    ],
+    [
+     "a",
+     302.139,
+     302.219
+    ],
+    [
+     "fallopian",
+     302.219,
+     302.789
+    ],
+    [
+     "tube",
+     302.789,
+     303.109
+    ]
+   ]
+  },
+  {
+   "id": "B56",
+   "part": "B",
+   "text": "Along his journey, the little swimmer had also undergone important biochemical changes known as capacitation.",
+   "speaker": "narrator",
+   "orig_start": 182.47,
+   "orig_end": 188.45,
+   "start": 303.529,
+   "end": 309.509,
+   "words": [
+    [
+     "along",
+     303.529,
+     303.809
+    ],
+    [
+     "his",
+     303.809,
+     304.009
+    ],
+    [
+     "journey",
+     304.009,
+     304.469
+    ],
+    [
+     "the",
+     304.639,
+     304.709
+    ],
+    [
+     "little",
+     304.709,
+     304.939
+    ],
+    [
+     "swimmer",
+     304.939,
+     305.289
+    ],
+    [
+     "had",
+     305.289,
+     305.439
+    ],
+    [
+     "also",
+     305.439,
+     305.879
+    ],
+    [
+     "undergone",
+     305.879,
+     306.339
+    ],
+    [
+     "important",
+     306.339,
+     306.909
+    ],
+    [
+     "biochemical",
+     306.909,
+     307.529
+    ],
+    [
+     "changes",
+     307.529,
+     308.059
+    ],
+    [
+     "known",
+     308.059,
+     308.359
+    ],
+    [
+     "as",
+     308.359,
+     308.539
+    ],
+    [
+     "capacitation",
+     308.539,
+     309.509
+    ]
+   ]
+  },
+  {
+   "id": "B57",
+   "part": "B",
+   "text": "These changes helped prepare him for the possibility of fertilization.",
+   "speaker": "narrator",
+   "orig_start": 188.87,
+   "orig_end": 192.26,
+   "start": 309.789,
+   "end": 313.179,
+   "words": [
+    [
+     "these",
+     309.789,
+     310.009
+    ],
+    [
+     "changes",
+     310.009,
+     310.439
+    ],
+    [
+     "helped",
+     310.439,
+     310.719
+    ],
+    [
+     "prepare",
+     310.719,
+     311.119
+    ],
+    [
+     "him",
+     311.119,
+     311.329
+    ],
+    [
+     "for",
+     311.329,
+     311.429
+    ],
+    [
+     "the",
+     311.429,
+     311.499
+    ],
+    [
+     "possibility",
+     311.499,
+     312.259
+    ],
+    [
+     "of",
+     312.259,
+     312.349
+    ],
+    [
+     "fertilization",
+     312.349,
+     313.179
+    ]
+   ]
+  },
+  {
+   "id": "B58",
+   "part": "B",
+   "text": "He didn't understand any of that.",
+   "speaker": "narrator",
+   "orig_start": 192.75,
+   "orig_end": 194.38,
+   "start": 313.529,
+   "end": 315.159,
+   "words": [
+    [
+     "he",
+     313.529,
+     313.689
+    ],
+    [
+     "didn't",
+     313.689,
+     313.869
+    ],
+    [
+     "understand",
+     313.869,
+     314.419
+    ],
+    [
+     "any",
+     314.419,
+     314.709
+    ],
+    [
+     "of",
+     314.709,
+     314.799
+    ],
+    [
+     "that",
+     314.799,
+     315.159
+    ]
+   ]
+  },
+  {
+   "id": "B59",
+   "part": "B",
+   "text": "He just knew that something extraordinary was waiting.",
+   "speaker": "narrator",
+   "orig_start": 194.66,
+   "orig_end": 197.27,
+   "start": 315.439,
+   "end": 318.049,
+   "words": [
+    [
+     "he",
+     315.439,
+     315.629
+    ],
+    [
+     "just",
+     315.629,
+     315.869
+    ],
+    [
+     "knew",
+     315.869,
+     316.079
+    ],
+    [
+     "that",
+     316.079,
+     316.219
+    ],
+    [
+     "something",
+     316.219,
+     316.659
+    ],
+    [
+     "extraordinary",
+     316.659,
+     317.549
+    ],
+    [
+     "was",
+     317.549,
+     317.729
+    ],
+    [
+     "waiting",
+     317.729,
+     318.049
+    ]
+   ]
+  },
+  {
+   "id": "B60",
+   "part": "B",
+   "text": "And then he saw it.",
+   "speaker": "narrator",
+   "orig_start": 197.27,
+   "orig_end": 199.47,
+   "start": 318.649,
+   "end": 320.849,
+   "words": [
+    [
+     "and",
+     318.649,
+     319.069
+    ],
+    [
+     "then",
+     319.539,
+     319.939
+    ],
+    [
+     "he",
+     320.089,
+     320.219
+    ],
+    [
+     "saw",
+     320.219,
+     320.599
+    ],
+    [
+     "it",
+     320.599,
+     320.849
+    ]
+   ]
+  },
+  {
+   "id": "B61",
+   "part": "B",
+   "text": "An enormous, beautiful sphere surrounded by layers of cells.",
+   "speaker": "narrator",
+   "orig_start": 199.81,
+   "orig_end": 203.75,
+   "start": 321.129,
+   "end": 325.069,
+   "words": [
+    [
+     "an",
+     321.129,
+     321.219
+    ],
+    [
+     "enormous",
+     321.219,
+     321.969
+    ],
+    [
+     "beautiful",
+     322.089,
+     322.629
+    ],
+    [
+     "sphere",
+     322.629,
+     323.139
+    ],
+    [
+     "surrounded",
+     323.139,
+     323.749
+    ],
+    [
+     "by",
+     323.749,
+     323.909
+    ],
+    [
+     "layers",
+     323.909,
+     324.409
+    ],
+    [
+     "of",
+     324.409,
+     324.469
+    ],
+    [
+     "cells",
+     324.469,
+     325.069
+    ]
+   ]
+  },
+  {
+   "id": "B62",
+   "part": "B",
+   "text": "Golden light filled the microscopic world.",
+   "speaker": "narrator",
+   "orig_start": 204.14,
+   "orig_end": 206.6,
+   "start": 325.349,
+   "end": 327.809,
+   "words": [
+    [
+     "golden",
+     325.349,
+     325.739
+    ],
+    [
+     "light",
+     325.739,
+     326.079
+    ],
+    [
+     "filled",
+     326.079,
+     326.549
+    ],
+    [
+     "the",
+     326.549,
+     326.609
+    ],
+    [
+     "microscopic",
+     326.609,
+     327.369
+    ],
+    [
+     "world",
+     327.369,
+     327.809
+    ]
+   ]
+  },
+  {
+   "id": "B63",
+   "part": "B",
+   "text": "The little swimmer stopped in amazement.",
+   "speaker": "narrator",
+   "orig_start": 206.96,
+   "orig_end": 208.96,
+   "start": 328.089,
+   "end": 330.089,
+   "words": [
+    [
+     "the",
+     328.089,
+     328.149
+    ],
+    [
+     "little",
+     328.149,
+     328.389
+    ],
+    [
+     "swimmer",
+     328.389,
+     328.799
+    ],
+    [
+     "stopped",
+     328.799,
+     329.349
+    ],
+    [
+     "in",
+     329.349,
+     329.449
+    ],
+    [
+     "amazement",
+     329.449,
+     330.089
+    ]
+   ]
+  },
+  {
+   "id": "B64",
+   "part": "B",
+   "text": "Wait... that's what we've been looking for?",
+   "speaker": "hero",
+   "orig_start": 209.46,
+   "orig_end": 211.89,
+   "start": 330.449,
+   "end": 332.879,
+   "words": [
+    [
+     "wait",
+     330.449,
+     330.789
+    ],
+    [
+     "that's",
+     331.309,
+     331.669
+    ],
+    [
+     "what",
+     331.669,
+     331.829
+    ],
+    [
+     "we've",
+     331.829,
+     331.959
+    ],
+    [
+     "been",
+     331.959,
+     332.159
+    ],
+    [
+     "looking",
+     332.159,
+     332.459
+    ],
+    [
+     "for",
+     332.459,
+     332.879
+    ]
+   ]
+  },
+  {
+   "id": "B65",
+   "part": "B",
+   "text": "Other swimmers were already approaching.",
+   "speaker": "narrator",
+   "orig_start": 212.41,
+   "orig_end": 214.14,
+   "start": 333.259,
+   "end": 334.989,
+   "words": [
+    [
+     "other",
+     333.259,
+     333.439
+    ],
+    [
+     "swimmers",
+     333.439,
+     333.869
+    ],
+    [
+     "were",
+     333.869,
+     334.029
+    ],
+    [
+     "already",
+     334.029,
+     334.419
+    ],
+    [
+     "approaching",
+     334.419,
+     334.989
+    ]
+   ]
+  },
+  {
+   "id": "B66",
+   "part": "B",
+   "text": "He hurried forward, but the egg was surrounded by protective structures.",
+   "speaker": "narrator",
+   "orig_start": 214.47,
+   "orig_end": 218.4,
+   "start": 335.269,
+   "end": 339.199,
+   "words": [
+    [
+     "he",
+     335.269,
+     335.379
+    ],
+    [
+     "hurried",
+     335.379,
+     335.749
+    ],
+    [
+     "forward",
+     335.749,
+     336.279
+    ],
+    [
+     "but",
+     336.669,
+     336.789
+    ],
+    [
+     "the",
+     336.789,
+     336.949
+    ],
+    [
+     "egg",
+     336.949,
+     337.189
+    ],
+    [
+     "was",
+     337.189,
+     337.299
+    ],
+    [
+     "surrounded",
+     337.299,
+     337.869
+    ],
+    [
+     "by",
+     337.869,
+     337.989
+    ],
+    [
+     "protective",
+     337.989,
+     338.479
+    ],
+    [
+     "structures",
+     338.479,
+     339.199
+    ]
+   ]
+  },
+  {
+   "id": "B67",
+   "part": "B",
+   "text": "Reaching its surface required more than simply swimming fast.",
+   "speaker": "narrator",
+   "orig_start": 218.71,
+   "orig_end": 221.77,
+   "start": 339.479,
+   "end": 342.539,
+   "words": [
+    [
+     "reaching",
+     339.479,
+     339.789
+    ],
+    [
+     "its",
+     339.789,
+     339.919
+    ],
+    [
+     "surface",
+     339.919,
+     340.349
+    ],
+    [
+     "required",
+     340.349,
+     340.829
+    ],
+    [
+     "more",
+     340.829,
+     341.149
+    ],
+    [
+     "than",
+     341.149,
+     341.289
+    ],
+    [
+     "simply",
+     341.289,
+     341.619
+    ],
+    [
+     "swimming",
+     341.619,
+     341.989
+    ],
+    [
+     "fast",
+     341.989,
+     342.539
+    ]
+   ]
+  },
+  {
+   "id": "B68",
+   "part": "B",
+   "text": "He moved through the surrounding cells and approached the egg's protective outer layer.",
+   "speaker": "narrator",
+   "orig_start": 222.18,
+   "orig_end": 226.16,
+   "start": 342.819,
+   "end": 346.799,
+   "words": [
+    [
+     "he",
+     342.819,
+     342.959
+    ],
+    [
+     "moved",
+     342.959,
+     343.339
+    ],
+    [
+     "through",
+     343.339,
+     343.509
+    ],
+    [
+     "the",
+     343.509,
+     343.579
+    ],
+    [
+     "surrounding",
+     343.579,
+     344.099
+    ],
+    [
+     "cells",
+     344.099,
+     344.619
+    ],
+    [
+     "and",
+     344.619,
+     344.719
+    ],
+    [
+     "approached",
+     344.719,
+     345.159
+    ],
+    [
+     "the",
+     345.159,
+     345.309
+    ],
+    [
+     "egg's",
+     345.309,
+     345.549
+    ],
+    [
+     "protective",
+     345.549,
+     346.129
+    ],
+    [
+     "outer",
+     346.129,
+     346.389
+    ],
+    [
+     "layer",
+     346.389,
+     346.799
+    ]
+   ]
+  },
+  {
+   "id": "B69",
+   "part": "B",
+   "text": "The acrosome, a specialized structure in the sperm, had played an important role in this interaction.",
+   "speaker": "narrator",
+   "orig_start": 226.52,
+   "orig_end": 231.54,
+   "start": 347.079,
+   "end": 352.099,
+   "words": [
+    [
+     "the",
+     347.079,
+     347.209
+    ],
+    [
+     "acrosome",
+     347.209,
+     347.899
+    ],
+    [
+     "a",
+     348.049,
+     348.109
+    ],
+    [
+     "specialized",
+     348.109,
+     348.699
+    ],
+    [
+     "structure",
+     348.699,
+     349.099
+    ],
+    [
+     "in",
+     349.099,
+     349.189
+    ],
+    [
+     "the",
+     349.189,
+     349.249
+    ],
+    [
+     "sperm",
+     349.249,
+     349.609
+    ],
+    [
+     "had",
+     349.609,
+     349.889
+    ],
+    [
+     "played",
+     350.069,
+     350.259
+    ],
+    [
+     "an",
+     350.259,
+     350.339
+    ],
+    [
+     "important",
+     350.339,
+     350.869
+    ],
+    [
+     "role",
+     350.869,
+     351.189
+    ],
+    [
+     "in",
+     351.189,
+     351.269
+    ],
+    [
+     "this",
+     351.269,
+     351.439
+    ],
+    [
+     "interaction",
+     351.439,
+     352.099
+    ]
+   ]
+  },
+  {
+   "id": "B70",
+   "part": "B",
+   "text": "Everything had happened at the right time, under the right biological conditions.",
+   "speaker": "narrator",
+   "orig_start": 231.92,
+   "orig_end": 236.18,
+   "start": 352.379,
+   "end": 356.639,
+   "words": [
+    [
+     "everything",
+     352.379,
+     352.809
+    ],
+    [
+     "had",
+     352.809,
+     353.049
+    ],
+    [
+     "happened",
+     353.049,
+     353.449
+    ],
+    [
+     "at",
+     353.449,
+     353.579
+    ],
+    [
+     "the",
+     353.579,
+     353.659
+    ],
+    [
+     "right",
+     353.659,
+     353.969
+    ],
+    [
+     "time",
+     353.969,
+     354.429
+    ],
+    [
+     "under",
+     354.689,
+     354.859
+    ],
+    [
+     "the",
+     354.859,
+     354.969
+    ],
+    [
+     "right",
+     354.969,
+     355.329
+    ],
+    [
+     "biological",
+     355.329,
+     355.959
+    ],
+    [
+     "conditions",
+     355.959,
+     356.639
+    ]
+   ]
+  },
+  {
+   "id": "B71",
+   "part": "B",
+   "text": "At last, his cell membrane fused with the membrane of the egg.",
+   "speaker": "narrator",
+   "orig_start": 236.62,
+   "orig_end": 240.12,
+   "start": 356.939,
+   "end": 360.439,
+   "words": [
+    [
+     "at",
+     356.939,
+     357.049
+    ],
+    [
+     "last",
+     357.049,
+     357.569
+    ],
+    [
+     "his",
+     357.739,
+     357.879
+    ],
+    [
+     "cell",
+     357.879,
+     358.199
+    ],
+    [
+     "membrane",
+     358.199,
+     358.669
+    ],
+    [
+     "fused",
+     358.669,
+     359.219
+    ],
+    [
+     "with",
+     359.219,
+     359.359
+    ],
+    [
+     "the",
+     359.359,
+     359.419
+    ],
+    [
+     "membrane",
+     359.419,
+     359.879
+    ],
+    [
+     "of",
+     359.879,
+     359.969
+    ],
+    [
+     "the",
+     359.969,
+     360.109
+    ],
+    [
+     "egg",
+     360.109,
+     360.439
+    ]
+   ]
+  },
+  {
+   "id": "B72",
+   "part": "B",
+   "text": "For one brief, imaginary moment, the little hero looked at his destination.",
+   "speaker": "narrator",
+   "orig_start": 240.48,
+   "orig_end": 244.95,
+   "start": 360.719,
+   "end": 365.189,
+   "words": [
+    [
+     "for",
+     360.719,
+     360.849
+    ],
+    [
+     "one",
+     360.849,
+     361.219
+    ],
+    [
+     "brief",
+     361.219,
+     361.759
+    ],
+    [
+     "imaginary",
+     361.909,
+     362.569
+    ],
+    [
+     "moment",
+     362.569,
+     363.059
+    ],
+    [
+     "the",
+     363.249,
+     363.319
+    ],
+    [
+     "little",
+     363.319,
+     363.589
+    ],
+    [
+     "hero",
+     363.589,
+     363.959
+    ],
+    [
+     "looked",
+     363.959,
+     364.279
+    ],
+    [
+     "at",
+     364.279,
+     364.359
+    ],
+    [
+     "his",
+     364.359,
+     364.509
+    ],
+    [
+     "destination",
+     364.509,
+     365.189
+    ]
+   ]
+  },
+  {
+   "id": "B73",
+   "part": "B",
+   "text": "So... I came all this way for you?",
+   "speaker": "hero",
+   "orig_start": 245.51,
+   "orig_end": 248.25,
+   "start": 365.609,
+   "end": 368.349,
+   "words": [
+    [
+     "so",
+     365.609,
+     366.199
+    ],
+    [
+     "i",
+     366.509,
+     366.629
+    ],
+    [
+     "came",
+     366.629,
+     366.899
+    ],
+    [
+     "all",
+     366.899,
+     367.179
+    ],
+    [
+     "this",
+     367.179,
+     367.379
+    ],
+    [
+     "way",
+     367.379,
+     367.639
+    ],
+    [
+     "for",
+     367.639,
+     367.849
+    ],
+    [
+     "you",
+     367.849,
+     368.349
+    ]
+   ]
+  },
+  {
+   "id": "B74",
+   "part": "B",
+   "text": "What took you so long?",
+   "speaker": "egg",
+   "orig_start": 248.74,
+   "orig_end": 249.78,
+   "start": 368.699,
+   "end": 369.739,
+   "words": [
+    [
+     "what",
+     368.699,
+     368.839
+    ],
+    [
+     "took",
+     368.839,
+     369.079
+    ],
+    [
+     "you",
+     369.079,
+     369.189
+    ],
+    [
+     "so",
+     369.189,
+     369.399
+    ],
+    [
+     "long",
+     369.399,
+     369.739
+    ]
+   ]
+  },
+  {
+   "id": "B75",
+   "part": "B",
+   "text": "You wouldn't believe the traffic.",
+   "speaker": "hero",
+   "orig_start": 250.26,
+   "orig_end": 251.84,
+   "start": 370.079,
+   "end": 371.659,
+   "words": [
+    [
+     "you",
+     370.079,
+     370.219
+    ],
+    [
+     "wouldn't",
+     370.219,
+     370.449
+    ],
+    [
+     "believe",
+     370.449,
+     370.969
+    ],
+    [
+     "the",
+     370.969,
+     371.059
+    ],
+    [
+     "traffic",
+     371.059,
+     371.659
+    ]
+   ]
+  },
+  {
+   "id": "B76",
+   "part": "B",
+   "text": "The egg underwent changes that normally prevent additional sperm from fertilizing it.",
+   "speaker": "narrator",
+   "orig_start": 252.31,
+   "orig_end": 256.43,
+   "start": 371.989,
+   "end": 376.109,
+   "words": [
+    [
+     "the",
+     371.989,
+     372.149
+    ],
+    [
+     "egg",
+     372.149,
+     372.389
+    ],
+    [
+     "underwent",
+     372.389,
+     372.869
+    ],
+    [
+     "changes",
+     372.869,
+     373.339
+    ],
+    [
+     "that",
+     373.339,
+     373.469
+    ],
+    [
+     "normally",
+     373.469,
+     373.889
+    ],
+    [
+     "prevent",
+     373.889,
+     374.359
+    ],
+    [
+     "additional",
+     374.359,
+     374.759
+    ],
+    [
+     "sperm",
+     374.759,
+     375.159
+    ],
+    [
+     "from",
+     375.159,
+     375.329
+    ],
+    [
+     "fertilizing",
+     375.329,
+     375.889
+    ],
+    [
+     "it",
+     375.889,
+     376.109
+    ]
+   ]
+  },
+  {
+   "id": "B77",
+   "part": "B",
+   "text": "The long journey was finally over.",
+   "speaker": "narrator",
+   "orig_start": 256.8,
+   "orig_end": 258.84,
+   "start": 376.389,
+   "end": 378.429,
+   "words": [
+    [
+     "the",
+     376.389,
+     376.459
+    ],
+    [
+     "long",
+     376.459,
+     376.849
+    ],
+    [
+     "journey",
+     376.849,
+     377.239
+    ],
+    [
+     "was",
+     377.239,
+     377.489
+    ],
+    [
+     "finally",
+     377.489,
+     378.029
+    ],
+    [
+     "over",
+     378.029,
+     378.429
+    ]
+   ]
+  },
+  {
+   "id": "B78",
+   "part": "B",
+   "text": "This wasn't simply a victory for the little swimmer.",
+   "speaker": "narrator",
+   "orig_start": 259.3,
+   "orig_end": 261.57,
+   "start": 378.749,
+   "end": 381.019,
+   "words": [
+    [
+     "this",
+     378.749,
+     378.909
+    ],
+    [
+     "wasn't",
+     378.909,
+     379.189
+    ],
+    [
+     "simply",
+     379.189,
+     379.559
+    ],
+    [
+     "a",
+     379.559,
+     379.599
+    ],
+    [
+     "victory",
+     379.599,
+     380.059
+    ],
+    [
+     "for",
+     380.059,
+     380.199
+    ],
+    [
+     "the",
+     380.199,
+     380.289
+    ],
+    [
+     "little",
+     380.289,
+     380.489
+    ],
+    [
+     "swimmer",
+     380.489,
+     381.019
+    ]
+   ]
+  },
+  {
+   "id": "B79",
+   "part": "B",
+   "text": "Genetic information from both parents was coming together.",
+   "speaker": "narrator",
+   "orig_start": 261.89,
+   "orig_end": 264.88,
+   "start": 381.299,
+   "end": 384.289,
+   "words": [
+    [
+     "genetic",
+     381.299,
+     381.739
+    ],
+    [
+     "information",
+     381.739,
+     382.339
+    ],
+    [
+     "from",
+     382.339,
+     382.549
+    ],
+    [
+     "both",
+     382.549,
+     382.889
+    ],
+    [
+     "parents",
+     382.889,
+     383.319
+    ],
+    [
+     "was",
+     383.319,
+     383.479
+    ],
+    [
+     "coming",
+     383.479,
+     383.769
+    ],
+    [
+     "together",
+     383.769,
+     384.289
+    ]
+   ]
+  },
+  {
+   "id": "B80",
+   "part": "B",
+   "text": "Twenty three chromosomes from the father.",
+   "speaker": "narrator",
+   "orig_start": 265.16,
+   "orig_end": 267.03,
+   "start": 384.569,
+   "end": 386.439,
+   "words": [
+    [
+     "twenty",
+     384.569,
+     384.899
+    ],
+    [
+     "three",
+     384.899,
+     385.119
+    ],
+    [
+     "chromosomes",
+     385.119,
+     385.749
+    ],
+    [
+     "from",
+     385.749,
+     385.879
+    ],
+    [
+     "the",
+     385.879,
+     385.949
+    ],
+    [
+     "father",
+     385.949,
+     386.439
+    ]
+   ]
+  },
+  {
+   "id": "B81",
+   "part": "B",
+   "text": "Twenty three from the mother.",
+   "speaker": "narrator",
+   "orig_start": 267.27,
+   "orig_end": 268.56,
+   "start": 386.679,
+   "end": 387.969,
+   "words": [
+    [
+     "twenty",
+     386.679,
+     386.999
+    ],
+    [
+     "three",
+     386.999,
+     387.279
+    ],
+    [
+     "from",
+     387.279,
+     387.479
+    ],
+    [
+     "the",
+     387.479,
+     387.539
+    ],
+    [
+     "mother",
+     387.539,
+     387.969
+    ]
+   ]
+  },
+  {
+   "id": "B82",
+   "part": "B",
+   "text": "A new combination of forty six chromosomes.",
+   "speaker": "narrator",
+   "orig_start": 268.87,
+   "orig_end": 271.64,
+   "start": 388.249,
+   "end": 391.019,
+   "words": [
+    [
+     "a",
+     388.249,
+     388.309
+    ],
+    [
+     "new",
+     388.309,
+     388.579
+    ],
+    [
+     "combination",
+     388.579,
+     389.309
+    ],
+    [
+     "of",
+     389.309,
+     389.449
+    ],
+    [
+     "forty",
+     389.449,
+     389.869
+    ],
+    [
+     "six",
+     389.869,
+     390.229
+    ],
+    [
+     "chromosomes",
+     390.229,
+     391.019
+    ]
+   ]
+  },
+  {
+   "id": "B83",
+   "part": "B",
+   "text": "The little swimmer's familiar shape disappeared.",
+   "speaker": "narrator",
+   "orig_start": 272.06,
+   "orig_end": 274.4,
+   "start": 391.299,
+   "end": 393.639,
+   "words": [
+    [
+     "the",
+     391.299,
+     391.389
+    ],
+    [
+     "little",
+     391.389,
+     391.619
+    ],
+    [
+     "swimmer's",
+     391.619,
+     392.099
+    ],
+    [
+     "familiar",
+     392.099,
+     392.529
+    ],
+    [
+     "shape",
+     392.529,
+     392.929
+    ],
+    [
+     "disappeared",
+     392.929,
+     393.639
+    ]
+   ]
+  },
+  {
+   "id": "B84",
+   "part": "B",
+   "text": "His adventure as a sperm cell had ended.",
+   "speaker": "narrator",
+   "orig_start": 274.7,
+   "orig_end": 276.92,
+   "start": 393.919,
+   "end": 396.139,
+   "words": [
+    [
+     "his",
+     393.919,
+     394.059
+    ],
+    [
+     "adventure",
+     394.059,
+     394.559
+    ],
+    [
+     "as",
+     394.559,
+     394.699
+    ],
+    [
+     "a",
+     394.699,
+     394.729
+    ],
+    [
+     "sperm",
+     394.729,
+     395.129
+    ],
+    [
+     "cell",
+     395.129,
+     395.449
+    ],
+    [
+     "had",
+     395.449,
+     395.689
+    ],
+    [
+     "ended",
+     395.689,
+     396.139
+    ]
+   ]
+  },
+  {
+   "id": "B85",
+   "part": "B",
+   "text": "Something entirely new was beginning.",
+   "speaker": "narrator",
+   "orig_start": 277.22,
+   "orig_end": 279.3,
+   "start": 396.419,
+   "end": 398.499,
+   "words": [
+    [
+     "something",
+     396.419,
+     396.829
+    ],
+    [
+     "entirely",
+     396.829,
+     397.479
+    ],
+    [
+     "new",
+     397.479,
+     397.809
+    ],
+    [
+     "was",
+     397.809,
+     398.009
+    ],
+    [
+     "beginning",
+     398.009,
+     398.499
+    ]
+   ]
+  },
+  {
+   "id": "B86",
+   "part": "B",
+   "text": "A single cell with the potential to develop into a human being.",
+   "speaker": "narrator",
+   "orig_start": 279.68,
+   "orig_end": 283.04,
+   "start": 398.779,
+   "end": 402.139,
+   "words": [
+    [
+     "a",
+     398.779,
+     398.829
+    ],
+    [
+     "single",
+     398.829,
+     399.299
+    ],
+    [
+     "cell",
+     399.299,
+     399.729
+    ],
+    [
+     "with",
+     399.729,
+     399.859
+    ],
+    [
+     "the",
+     399.859,
+     399.929
+    ],
+    [
+     "potential",
+     399.929,
+     400.459
+    ],
+    [
+     "to",
+     400.459,
+     400.569
+    ],
+    [
+     "develop",
+     400.569,
+     401.019
+    ],
+    [
+     "into",
+     401.019,
+     401.289
+    ],
+    [
+     "a",
+     401.289,
+     401.339
+    ],
+    [
+     "human",
+     401.339,
+     401.779
+    ],
+    [
+     "being",
+     401.779,
+     402.139
+    ]
+   ]
+  },
+  {
+   "id": "B87",
+   "part": "B",
+   "text": "It was the beginning of another extraordinary journey.",
+   "speaker": "narrator",
+   "orig_start": 283.04,
+   "orig_end": 287.15,
+   "start": 402.139,
+   "end": 406.249,
+   "words": [
+    [
+     "it",
+     402.139,
+     402.219
+    ],
+    [
+     "was",
+     402.569,
+     402.799
+    ],
+    [
+     "the",
+     403.639,
+     403.729
+    ],
+    [
+     "beginning",
+     403.729,
+     404.269
+    ],
+    [
+     "of",
+     404.269,
+     404.449
+    ],
+    [
+     "another",
+     404.449,
+     405.009
+    ],
+    [
+     "extraordinary",
+     405.009,
+     405.859
+    ],
+    [
+     "journey",
+     405.859,
+     406.249
+    ]
+   ]
+  },
+  {
+   "id": "C00",
+   "part": "C",
+   "text": "The fertilized cell began to divide.",
+   "speaker": "narrator",
+   "orig_start": 0.0,
+   "orig_end": 3.13,
+   "start": 407.798,
+   "end": 410.928,
+   "words": [
+    [
+     "the",
+     407.798,
+     408.148
+    ],
+    [
+     "fertilized",
+     409.108,
+     409.788
+    ],
+    [
+     "cell",
+     409.788,
+     410.168
+    ],
+    [
+     "began",
+     410.168,
+     410.538
+    ],
+    [
+     "to",
+     410.538,
+     410.608
+    ],
+    [
+     "divide",
+     410.608,
+     410.928
+    ]
+   ]
+  },
+  {
+   "id": "C01",
+   "part": "C",
+   "text": "One became two.",
+   "speaker": "narrator",
+   "orig_start": 3.73,
+   "orig_end": 4.86,
+   "start": 411.388,
+   "end": 412.518,
+   "words": [
+    [
+     "one",
+     411.388,
+     411.768
+    ],
+    [
+     "became",
+     411.768,
+     412.148
+    ],
+    [
+     "two",
+     412.148,
+     412.518
+    ]
+   ]
+  },
+  {
+   "id": "C02",
+   "part": "C",
+   "text": "Two became four.",
+   "speaker": "narrator",
+   "orig_start": 5.27,
+   "orig_end": 6.52,
+   "start": 412.798,
+   "end": 414.048,
+   "words": [
+    [
+     "two",
+     412.798,
+     413.168
+    ],
+    [
+     "became",
+     413.168,
+     413.538
+    ],
+    [
+     "four",
+     413.538,
+     414.048
+    ]
+   ]
+  },
+  {
+   "id": "C03",
+   "part": "C",
+   "text": "Four became eight.",
+   "speaker": "narrator",
+   "orig_start": 6.84,
+   "orig_end": 8.24,
+   "start": 414.328,
+   "end": 415.728,
+   "words": [
+    [
+     "four",
+     414.328,
+     414.818
+    ],
+    [
+     "became",
+     414.868,
+     415.208
+    ],
+    [
+     "eight",
+     415.368,
+     415.728
+    ]
+   ]
+  },
+  {
+   "id": "C04",
+   "part": "C",
+   "text": "Continuing to divide, the developing embryo traveled toward the uterus.",
+   "speaker": "narrator",
+   "orig_start": 8.83,
+   "orig_end": 12.71,
+   "start": 416.178,
+   "end": 420.058,
+   "words": [
+    [
+     "continuing",
+     416.178,
+     416.728
+    ],
+    [
+     "to",
+     416.728,
+     416.838
+    ],
+    [
+     "divide",
+     416.838,
+     417.378
+    ],
+    [
+     "the",
+     417.568,
+     417.638
+    ],
+    [
+     "developing",
+     417.638,
+     418.148
+    ],
+    [
+     "embryo",
+     418.148,
+     418.598
+    ],
+    [
+     "traveled",
+     418.598,
+     419.078
+    ],
+    [
+     "toward",
+     419.078,
+     419.358
+    ],
+    [
+     "the",
+     419.358,
+     419.428
+    ],
+    [
+     "uterus",
+     419.428,
+     420.058
+    ]
+   ]
+  },
+  {
+   "id": "C05",
+   "part": "C",
+   "text": "Around day five, it developed into a structure called a blastocyst.",
+   "speaker": "narrator",
+   "orig_start": 13.09,
+   "orig_end": 16.95,
+   "start": 420.338,
+   "end": 424.198,
+   "words": [
+    [
+     "around",
+     420.338,
+     420.598
+    ],
+    [
+     "day",
+     420.598,
+     420.758
+    ],
+    [
+     "five",
+     420.758,
+     421.298
+    ],
+    [
+     "it",
+     421.458,
+     421.668
+    ],
+    [
+     "developed",
+     421.668,
+     422.098
+    ],
+    [
+     "into",
+     422.098,
+     422.298
+    ],
+    [
+     "a",
+     422.298,
+     422.348
+    ],
+    [
+     "structure",
+     422.348,
+     422.818
+    ],
+    [
+     "called",
+     422.818,
+     423.228
+    ],
+    [
+     "a",
+     423.228,
+     423.278
+    ],
+    [
+     "blastocyst",
+     423.278,
+     424.198
+    ]
+   ]
+  },
+  {
+   "id": "C06",
+   "part": "C",
+   "text": "Over the following days, it began attaching to the lining of the uterus.",
+   "speaker": "narrator",
+   "orig_start": 17.32,
+   "orig_end": 20.86,
+   "start": 424.478,
+   "end": 428.018,
+   "words": [
+    [
+     "over",
+     424.478,
+     424.658
+    ],
+    [
+     "the",
+     424.658,
+     424.728
+    ],
+    [
+     "following",
+     424.728,
+     425.178
+    ],
+    [
+     "days",
+     425.178,
+     425.538
+    ],
+    [
+     "it",
+     425.728,
+     425.838
+    ],
+    [
+     "began",
+     425.838,
+     426.158
+    ],
+    [
+     "attaching",
+     426.158,
+     426.658
+    ],
+    [
+     "to",
+     426.658,
+     426.748
+    ],
+    [
+     "the",
+     426.748,
+     426.838
+    ],
+    [
+     "lining",
+     426.838,
+     427.248
+    ],
+    [
+     "of",
+     427.248,
+     427.338
+    ],
+    [
+     "the",
+     427.338,
+     427.438
+    ],
+    [
+     "uterus",
+     427.438,
+     428.018
+    ]
+   ]
+  },
+  {
+   "id": "C07",
+   "part": "C",
+   "text": "This process is called implantation.",
+   "speaker": "narrator",
+   "orig_start": 21.19,
+   "orig_end": 23.34,
+   "start": 428.298,
+   "end": 430.448,
+   "words": [
+    [
+     "this",
+     428.298,
+     428.468
+    ],
+    [
+     "process",
+     428.468,
+     429.018
+    ],
+    [
+     "is",
+     429.018,
+     429.178
+    ],
+    [
+     "called",
+     429.178,
+     429.518
+    ],
+    [
+     "implantation",
+     429.628,
+     430.448
+    ]
+   ]
+  },
+  {
+   "id": "C08",
+   "part": "C",
+   "text": "Outside this microscopic world, the two people continued their ordinary lives.",
+   "speaker": "narrator",
+   "orig_start": 23.98,
+   "orig_end": 28.32,
+   "start": 430.948,
+   "end": 435.288,
+   "words": [
+    [
+     "outside",
+     430.948,
+     431.388
+    ],
+    [
+     "this",
+     431.388,
+     431.558
+    ],
+    [
+     "microscopic",
+     431.558,
+     432.298
+    ],
+    [
+     "world",
+     432.298,
+     432.688
+    ],
+    [
+     "the",
+     432.888,
+     432.958
+    ],
+    [
+     "two",
+     432.958,
+     433.178
+    ],
+    [
+     "people",
+     433.178,
+     433.508
+    ],
+    [
+     "continued",
+     433.508,
+     434.068
+    ],
+    [
+     "their",
+     434.068,
+     434.258
+    ],
+    [
+     "ordinary",
+     434.258,
+     434.748
+    ],
+    [
+     "lives",
+     434.748,
+     435.288
+    ]
+   ]
+  },
+  {
+   "id": "C09",
+   "part": "C",
+   "text": "Until one morning, something changed.",
+   "speaker": "narrator",
+   "orig_start": 28.75,
+   "orig_end": 30.88,
+   "start": 435.578,
+   "end": 437.708,
+   "words": [
+    [
+     "until",
+     435.578,
+     435.848
+    ],
+    [
+     "one",
+     435.848,
+     436.078
+    ],
+    [
+     "morning",
+     436.078,
+     436.508
+    ],
+    [
+     "something",
+     436.738,
+     437.108
+    ],
+    [
+     "changed",
+     437.108,
+     437.708
+    ]
+   ]
+  },
+  {
+   "id": "C10",
+   "part": "C",
+   "text": "The woman noticed that her period was late.",
+   "speaker": "narrator",
+   "orig_start": 31.35,
+   "orig_end": 33.26,
+   "start": 438.038,
+   "end": 439.948,
+   "words": [
+    [
+     "the",
+     438.038,
+     438.098
+    ],
+    [
+     "woman",
+     438.098,
+     438.378
+    ],
+    [
+     "noticed",
+     438.378,
+     438.798
+    ],
+    [
+     "that",
+     438.798,
+     438.928
+    ],
+    [
+     "her",
+     438.928,
+     439.018
+    ],
+    [
+     "period",
+     439.018,
+     439.478
+    ],
+    [
+     "was",
+     439.478,
+     439.638
+    ],
+    [
+     "late",
+     439.638,
+     439.948
+    ]
+   ]
+  },
+  {
+   "id": "C11",
+   "part": "C",
+   "text": "She took a pregnancy test.",
+   "speaker": "narrator",
+   "orig_start": 33.61,
+   "orig_end": 34.94,
+   "start": 440.228,
+   "end": 441.558,
+   "words": [
+    [
+     "she",
+     440.228,
+     440.428
+    ],
+    [
+     "took",
+     440.428,
+     440.578
+    ],
+    [
+     "a",
+     440.578,
+     440.628
+    ],
+    [
+     "pregnancy",
+     440.628,
+     441.128
+    ],
+    [
+     "test",
+     441.128,
+     441.558
+    ]
+   ]
+  },
+  {
+   "id": "C12",
+   "part": "C",
+   "text": "And there it was.",
+   "speaker": "narrator",
+   "orig_start": 35.36,
+   "orig_end": 36.29,
+   "start": 442.338,
+   "end": 443.268,
+   "words": [
+    [
+     "and",
+     442.338,
+     442.518
+    ],
+    [
+     "there",
+     442.518,
+     442.708
+    ],
+    [
+     "it",
+     442.708,
+     442.788
+    ],
+    [
+     "was",
+     442.788,
+     443.268
+    ]
+   ]
+  },
+  {
+   "id": "C13",
+   "part": "C",
+   "text": "A positive result.",
+   "speaker": "narrator",
+   "orig_start": 36.65,
+   "orig_end": 37.81,
+   "start": 443.548,
+   "end": 444.708,
+   "words": [
+    [
+     "a",
+     443.548,
+     443.578
+    ],
+    [
+     "positive",
+     443.578,
+     444.188
+    ],
+    [
+     "result",
+     444.188,
+     444.708
+    ]
+   ]
+  },
+  {
+   "id": "C14",
+   "part": "C",
+   "text": "For a moment, neither of them knew what to say.",
+   "speaker": "narrator",
+   "orig_start": 38.31,
+   "orig_end": 40.57,
+   "start": 445.068,
+   "end": 447.328,
+   "words": [
+    [
+     "for",
+     445.068,
+     445.248
+    ],
+    [
+     "a",
+     445.248,
+     445.278
+    ],
+    [
+     "moment",
+     445.278,
+     445.728
+    ],
+    [
+     "neither",
+     445.898,
+     446.308
+    ],
+    [
+     "of",
+     446.308,
+     446.388
+    ],
+    [
+     "them",
+     446.388,
+     446.498
+    ],
+    [
+     "knew",
+     446.498,
+     446.658
+    ],
+    [
+     "what",
+     446.658,
+     446.788
+    ],
+    [
+     "to",
+     446.788,
+     446.878
+    ],
+    [
+     "say",
+     446.878,
+     447.328
+    ]
+   ]
+  },
+  {
+   "id": "C15",
+   "part": "C",
+   "text": "Then came the smiles, the laughter, and the tears.",
+   "speaker": "narrator",
+   "orig_start": 41.0,
+   "orig_end": 44.49,
+   "start": 447.618,
+   "end": 451.108,
+   "words": [
+    [
+     "then",
+     447.618,
+     447.878
+    ],
+    [
+     "came",
+     447.878,
+     448.108
+    ],
+    [
+     "the",
+     448.108,
+     448.178
+    ],
+    [
+     "smiles",
+     448.178,
+     448.908
+    ],
+    [
+     "the",
+     449.228,
+     449.298
+    ],
+    [
+     "laughter",
+     449.298,
+     449.978
+    ],
+    [
+     "and",
+     450.288,
+     450.428
+    ],
+    [
+     "the",
+     450.428,
+     450.498
+    ],
+    [
+     "tears",
+     450.498,
+     451.108
+    ]
+   ]
+  },
+  {
+   "id": "C16",
+   "part": "C",
+   "text": "Inside her body, development continued.",
+   "speaker": "narrator",
+   "orig_start": 45.06,
+   "orig_end": 47.4,
+   "start": 451.538,
+   "end": 453.878,
+   "words": [
+    [
+     "inside",
+     451.538,
+     451.938
+    ],
+    [
+     "her",
+     451.938,
+     452.058
+    ],
+    [
+     "body",
+     452.058,
+     452.518
+    ],
+    [
+     "development",
+     452.668,
+     453.218
+    ],
+    [
+     "continued",
+     453.218,
+     453.878
+    ]
+   ]
+  },
+  {
+   "id": "C17",
+   "part": "C",
+   "text": "During the early weeks of pregnancy, the foundations of the brain, spinal cord, heart, and other organs began forming.",
+   "speaker": "narrator",
+   "orig_start": 47.82,
+   "orig_end": 54.14,
+   "start": 454.158,
+   "end": 460.478,
+   "words": [
+    [
+     "during",
+     454.158,
+     454.378
+    ],
+    [
+     "the",
+     454.378,
+     454.518
+    ],
+    [
+     "early",
+     454.518,
+     454.758
+    ],
+    [
+     "weeks",
+     454.758,
+     455.038
+    ],
+    [
+     "of",
+     455.038,
+     455.098
+    ],
+    [
+     "pregnancy",
+     455.098,
+     455.698
+    ],
+    [
+     "the",
+     455.908,
+     455.978
+    ],
+    [
+     "foundations",
+     455.978,
+     456.558
+    ],
+    [
+     "of",
+     456.558,
+     456.638
+    ],
+    [
+     "the",
+     456.638,
+     456.728
+    ],
+    [
+     "brain",
+     456.728,
+     457.258
+    ],
+    [
+     "spinal",
+     457.398,
+     457.838
+    ],
+    [
+     "cord",
+     457.838,
+     458.258
+    ],
+    [
+     "heart",
+     458.438,
+     458.768
+    ],
+    [
+     "and",
+     458.858,
+     459.068
+    ],
+    [
+     "other",
+     459.068,
+     459.268
+    ],
+    [
+     "organs",
+     459.268,
+     459.698
+    ],
+    [
+     "began",
+     459.698,
+     460.018
+    ],
+    [
+     "forming",
+     460.018,
+     460.478
+    ]
+   ]
+  },
+  {
+   "id": "C18",
+   "part": "C",
+   "text": "A tiny developing heart started beating.",
+   "speaker": "narrator",
+   "orig_start": 54.14,
+   "orig_end": 56.89,
+   "start": 460.478,
+   "end": 463.228,
+   "words": [
+    [
+     "a",
+     460.478,
+     460.508
+    ],
+    [
+     "tiny",
+     461.068,
+     461.508
+    ],
+    [
+     "developing",
+     461.508,
+     462.058
+    ],
+    [
+     "heart",
+     462.058,
+     462.408
+    ],
+    [
+     "started",
+     462.408,
+     462.798
+    ],
+    [
+     "beating",
+     462.798,
+     463.228
+    ]
+   ]
+  },
+  {
+   "id": "C19",
+   "part": "C",
+   "text": "Week by week, the embryo became more recognizable.",
+   "speaker": "narrator",
+   "orig_start": 57.33,
+   "orig_end": 60.34,
+   "start": 463.528,
+   "end": 466.538,
+   "words": [
+    [
+     "week",
+     463.528,
+     463.778
+    ],
+    [
+     "by",
+     463.778,
+     463.938
+    ],
+    [
+     "week",
+     463.938,
+     464.318
+    ],
+    [
+     "the",
+     464.518,
+     464.658
+    ],
+    [
+     "embryo",
+     464.658,
+     465.048
+    ],
+    [
+     "became",
+     465.048,
+     465.438
+    ],
+    [
+     "more",
+     465.438,
+     465.728
+    ],
+    [
+     "recognizable",
+     465.728,
+     466.538
+    ]
+   ]
+  },
+  {
+   "id": "C20",
+   "part": "C",
+   "text": "After the embryonic stage came the fetal stage.",
+   "speaker": "narrator",
+   "orig_start": 60.82,
+   "orig_end": 63.36,
+   "start": 466.878,
+   "end": 469.418,
+   "words": [
+    [
+     "after",
+     466.878,
+     467.118
+    ],
+    [
+     "the",
+     467.118,
+     467.238
+    ],
+    [
+     "embryonic",
+     467.238,
+     467.738
+    ],
+    [
+     "stage",
+     467.738,
+     468.138
+    ],
+    [
+     "came",
+     468.138,
+     468.438
+    ],
+    [
+     "the",
+     468.438,
+     468.508
+    ],
+    [
+     "fetal",
+     468.508,
+     468.888
+    ],
+    [
+     "stage",
+     468.888,
+     469.418
+    ]
+   ]
+  },
+  {
+   "id": "C21",
+   "part": "C",
+   "text": "The placenta developed to exchange oxygen, nutrients, and waste products between the mother's body and the developing baby.",
+   "speaker": "narrator",
+   "orig_start": 63.7,
+   "orig_end": 70.3,
+   "start": 469.698,
+   "end": 476.298,
+   "words": [
+    [
+     "the",
+     469.698,
+     469.778
+    ],
+    [
+     "placenta",
+     469.778,
+     470.278
+    ],
+    [
+     "developed",
+     470.278,
+     470.808
+    ],
+    [
+     "to",
+     471.128,
+     471.238
+    ],
+    [
+     "exchange",
+     471.238,
+     471.698
+    ],
+    [
+     "oxygen",
+     471.778,
+     472.378
+    ],
+    [
+     "nutrients",
+     472.508,
+     473.088
+    ],
+    [
+     "and",
+     473.088,
+     473.268
+    ],
+    [
+     "waste",
+     473.268,
+     473.608
+    ],
+    [
+     "products",
+     473.608,
+     474.028
+    ],
+    [
+     "between",
+     474.028,
+     474.348
+    ],
+    [
+     "the",
+     474.348,
+     474.408
+    ],
+    [
+     "mother's",
+     474.408,
+     474.768
+    ],
+    [
+     "body",
+     474.768,
+     475.188
+    ],
+    [
+     "and",
+     475.188,
+     475.328
+    ],
+    [
+     "the",
+     475.328,
+     475.388
+    ],
+    [
+     "developing",
+     475.388,
+     475.898
+    ],
+    [
+     "baby",
+     475.898,
+     476.298
+    ]
+   ]
+  },
+  {
+   "id": "C22",
+   "part": "C",
+   "text": "Meanwhile, life outside the womb was changing too.",
+   "speaker": "narrator",
+   "orig_start": 70.72,
+   "orig_end": 73.45,
+   "start": 476.578,
+   "end": 479.308,
+   "words": [
+    [
+     "meanwhile",
+     476.578,
+     477.178
+    ],
+    [
+     "life",
+     477.348,
+     477.598
+    ],
+    [
+     "outside",
+     477.598,
+     478.068
+    ],
+    [
+     "the",
+     478.068,
+     478.148
+    ],
+    [
+     "womb",
+     478.148,
+     478.418
+    ],
+    [
+     "was",
+     478.418,
+     478.568
+    ],
+    [
+     "changing",
+     478.568,
+     478.958
+    ],
+    [
+     "too",
+     478.958,
+     479.308
+    ]
+   ]
+  },
+  {
+   "id": "C23",
+   "part": "C",
+   "text": "The mother experienced changes in her body.",
+   "speaker": "narrator",
+   "orig_start": 73.88,
+   "orig_end": 76.0,
+   "start": 479.598,
+   "end": 481.718,
+   "words": [
+    [
+     "the",
+     479.598,
+     479.688
+    ],
+    [
+     "mother",
+     479.688,
+     480.038
+    ],
+    [
+     "experienced",
+     480.038,
+     480.628
+    ],
+    [
+     "changes",
+     480.628,
+     481.068
+    ],
+    [
+     "in",
+     481.068,
+     481.138
+    ],
+    [
+     "her",
+     481.138,
+     481.248
+    ],
+    [
+     "body",
+     481.248,
+     481.718
+    ]
+   ]
+  },
+  {
+   "id": "C24",
+   "part": "C",
+   "text": "Some mornings were difficult.",
+   "speaker": "narrator",
+   "orig_start": 76.36,
+   "orig_end": 77.68,
+   "start": 481.998,
+   "end": 483.318,
+   "words": [
+    [
+     "some",
+     481.998,
+     482.208
+    ],
+    [
+     "mornings",
+     482.208,
+     482.608
+    ],
+    [
+     "were",
+     482.608,
+     482.698
+    ],
+    [
+     "difficult",
+     482.698,
+     483.318
+    ]
+   ]
+  },
+  {
+   "id": "C25",
+   "part": "C",
+   "text": "Some days were exhausting.",
+   "speaker": "narrator",
+   "orig_start": 77.89,
+   "orig_end": 79.3,
+   "start": 483.528,
+   "end": 484.938,
+   "words": [
+    [
+     "some",
+     483.528,
+     483.818
+    ],
+    [
+     "days",
+     483.818,
+     484.178
+    ],
+    [
+     "were",
+     484.178,
+     484.308
+    ],
+    [
+     "exhausting",
+     484.308,
+     484.938
+    ]
+   ]
+  },
+  {
+   "id": "C26",
+   "part": "C",
+   "text": "Every new appointment brought another moment of discovery.",
+   "speaker": "narrator",
+   "orig_start": 80.06,
+   "orig_end": 82.84,
+   "start": 485.558,
+   "end": 488.338,
+   "words": [
+    [
+     "every",
+     485.558,
+     485.858
+    ],
+    [
+     "new",
+     485.858,
+     486.038
+    ],
+    [
+     "appointment",
+     486.038,
+     486.568
+    ],
+    [
+     "brought",
+     486.568,
+     486.798
+    ],
+    [
+     "another",
+     486.798,
+     487.218
+    ],
+    [
+     "moment",
+     487.218,
+     487.558
+    ],
+    [
+     "of",
+     487.558,
+     487.638
+    ],
+    [
+     "discovery",
+     487.638,
+     488.338
+    ]
+   ]
+  },
+  {
+   "id": "C27",
+   "part": "C",
+   "text": "During an ultrasound examination, the parents saw their developing baby on screen for the first time.",
+   "speaker": "narrator",
+   "orig_start": 83.23,
+   "orig_end": 88.88,
+   "start": 488.618,
+   "end": 494.268,
+   "words": [
+    [
+     "during",
+     488.618,
+     488.868
+    ],
+    [
+     "an",
+     488.868,
+     488.938
+    ],
+    [
+     "ultrasound",
+     488.938,
+     489.498
+    ],
+    [
+     "examination",
+     489.498,
+     490.228
+    ],
+    [
+     "the",
+     490.418,
+     490.488
+    ],
+    [
+     "parents",
+     490.488,
+     490.918
+    ],
+    [
+     "saw",
+     490.918,
+     491.138
+    ],
+    [
+     "their",
+     491.138,
+     491.258
+    ],
+    [
+     "developing",
+     491.258,
+     491.828
+    ],
+    [
+     "baby",
+     491.828,
+     492.178
+    ],
+    [
+     "on",
+     492.178,
+     492.298
+    ],
+    [
+     "screen",
+     492.298,
+     492.888
+    ],
+    [
+     "for",
+     493.258,
+     493.358
+    ],
+    [
+     "the",
+     493.358,
+     493.428
+    ],
+    [
+     "first",
+     493.428,
+     493.868
+    ],
+    [
+     "time",
+     493.868,
+     494.268
+    ]
+   ]
+  },
+  {
+   "id": "C28",
+   "part": "C",
+   "text": "The extraordinary journey became something they could see together.",
+   "speaker": "narrator",
+   "orig_start": 89.08,
+   "orig_end": 92.45,
+   "start": 494.468,
+   "end": 497.838,
+   "words": [
+    [
+     "the",
+     494.468,
+     494.558
+    ],
+    [
+     "extraordinary",
+     494.558,
+     495.378
+    ],
+    [
+     "journey",
+     495.378,
+     495.768
+    ],
+    [
+     "became",
+     495.768,
+     496.088
+    ],
+    [
+     "something",
+     496.088,
+     496.568
+    ],
+    [
+     "they",
+     496.568,
+     496.668
+    ],
+    [
+     "could",
+     496.668,
+     496.838
+    ],
+    [
+     "see",
+     496.838,
+     497.168
+    ],
+    [
+     "together",
+     497.168,
+     497.838
+    ]
+   ]
+  },
+  {
+   "id": "C29",
+   "part": "C",
+   "text": "Months passed.",
+   "speaker": "narrator",
+   "orig_start": 92.86,
+   "orig_end": 93.77,
+   "start": 498.118,
+   "end": 499.028,
+   "words": [
+    [
+     "months",
+     498.118,
+     498.498
+    ],
+    [
+     "passed",
+     498.498,
+     499.028
+    ]
+   ]
+  },
+  {
+   "id": "C30",
+   "part": "C",
+   "text": "The baby's arms and legs became more developed.",
+   "speaker": "narrator",
+   "orig_start": 94.04,
+   "orig_end": 96.35,
+   "start": 499.298,
+   "end": 501.608,
+   "words": [
+    [
+     "the",
+     499.298,
+     499.388
+    ],
+    [
+     "baby's",
+     499.388,
+     499.778
+    ],
+    [
+     "arms",
+     499.778,
+     500.128
+    ],
+    [
+     "and",
+     500.128,
+     500.218
+    ],
+    [
+     "legs",
+     500.218,
+     500.588
+    ],
+    [
+     "became",
+     500.588,
+     500.888
+    ],
+    [
+     "more",
+     500.888,
+     501.068
+    ],
+    [
+     "developed",
+     501.068,
+     501.608
+    ]
+   ]
+  },
+  {
+   "id": "C31",
+   "part": "C",
+   "text": "Tiny fingers and toes appeared.",
+   "speaker": "narrator",
+   "orig_start": 96.65,
+   "orig_end": 98.52,
+   "start": 501.888,
+   "end": 503.758,
+   "words": [
+    [
+     "tiny",
+     501.888,
+     502.238
+    ],
+    [
+     "fingers",
+     502.238,
+     502.758
+    ],
+    [
+     "and",
+     502.758,
+     502.878
+    ],
+    [
+     "toes",
+     502.878,
+     503.278
+    ],
+    [
+     "appeared",
+     503.278,
+     503.758
+    ]
+   ]
+  },
+  {
+   "id": "C32",
+   "part": "C",
+   "text": "The mother eventually began feeling movement inside her belly.",
+   "speaker": "narrator",
+   "orig_start": 98.88,
+   "orig_end": 101.69,
+   "start": 504.038,
+   "end": 506.848,
+   "words": [
+    [
+     "the",
+     504.038,
+     504.098
+    ],
+    [
+     "mother",
+     504.098,
+     504.428
+    ],
+    [
+     "eventually",
+     504.428,
+     504.868
+    ],
+    [
+     "began",
+     504.868,
+     505.188
+    ],
+    [
+     "feeling",
+     505.188,
+     505.478
+    ],
+    [
+     "movement",
+     505.478,
+     505.988
+    ],
+    [
+     "inside",
+     505.988,
+     506.308
+    ],
+    [
+     "her",
+     506.308,
+     506.408
+    ],
+    [
+     "belly",
+     506.408,
+     506.848
+    ]
+   ]
+  },
+  {
+   "id": "C33",
+   "part": "C",
+   "text": "One evening, the father gently placed his hand against her growing abdomen.",
+   "speaker": "narrator",
+   "orig_start": 102.1,
+   "orig_end": 105.8,
+   "start": 507.128,
+   "end": 510.828,
+   "words": [
+    [
+     "one",
+     507.128,
+     507.298
+    ],
+    [
+     "evening",
+     507.298,
+     507.728
+    ],
+    [
+     "the",
+     507.888,
+     507.958
+    ],
+    [
+     "father",
+     507.958,
+     508.338
+    ],
+    [
+     "gently",
+     508.338,
+     508.768
+    ],
+    [
+     "placed",
+     508.768,
+     509.128
+    ],
+    [
+     "his",
+     509.128,
+     509.268
+    ],
+    [
+     "hand",
+     509.268,
+     509.578
+    ],
+    [
+     "against",
+     509.578,
+     509.898
+    ],
+    [
+     "her",
+     509.898,
+     509.978
+    ],
+    [
+     "growing",
+     509.978,
+     510.368
+    ],
+    [
+     "abdomen",
+     510.368,
+     510.828
+    ]
+   ]
+  },
+  {
+   "id": "C34",
+   "part": "C",
+   "text": "A tiny movement surprised them.",
+   "speaker": "narrator",
+   "orig_start": 105.8,
+   "orig_end": 107.9,
+   "start": 510.828,
+   "end": 512.928,
+   "words": [
+    [
+     "a",
+     510.828,
+     510.858
+    ],
+    [
+     "tiny",
+     511.378,
+     511.768
+    ],
+    [
+     "movement",
+     511.768,
+     512.208
+    ],
+    [
+     "surprised",
+     512.208,
+     512.728
+    ],
+    [
+     "them",
+     512.728,
+     512.928
+    ]
+   ]
+  },
+  {
+   "id": "C35",
+   "part": "C",
+   "text": "Did you feel that?",
+   "speaker": "father",
+   "orig_start": 108.3,
+   "orig_end": 108.99,
+   "start": 513.208,
+   "end": 513.898,
+   "words": [
+    [
+     "did",
+     513.208,
+     513.348
+    ],
+    [
+     "you",
+     513.348,
+     513.448
+    ],
+    [
+     "feel",
+     513.448,
+     513.768
+    ],
+    [
+     "that",
+     513.768,
+     513.898
+    ]
+   ]
+  },
+  {
+   "id": "C36",
+   "part": "C",
+   "text": "They both laughed.",
+   "speaker": "narrator",
+   "orig_start": 109.52,
+   "orig_end": 110.43,
+   "start": 514.288,
+   "end": 515.198,
+   "words": [
+    [
+     "they",
+     514.288,
+     514.398
+    ],
+    [
+     "both",
+     514.398,
+     514.718
+    ],
+    [
+     "laughed",
+     514.718,
+     515.198
+    ]
+   ]
+  },
+  {
+   "id": "C37",
+   "part": "C",
+   "text": "The seventh month arrived.",
+   "speaker": "narrator",
+   "orig_start": 110.85,
+   "orig_end": 112.21,
+   "start": 515.478,
+   "end": 516.838,
+   "words": [
+    [
+     "the",
+     515.478,
+     515.548
+    ],
+    [
+     "seventh",
+     515.548,
+     516.018
+    ],
+    [
+     "month",
+     516.018,
+     516.308
+    ],
+    [
+     "arrived",
+     516.308,
+     516.838
+    ]
+   ]
+  },
+  {
+   "id": "C38",
+   "part": "C",
+   "text": "Then the eighth.",
+   "speaker": "narrator",
+   "orig_start": 112.54,
+   "orig_end": 113.48,
+   "start": 517.118,
+   "end": 518.058,
+   "words": [
+    [
+     "then",
+     517.118,
+     517.448
+    ],
+    [
+     "the",
+     517.448,
+     517.638
+    ],
+    [
+     "eighth",
+     517.638,
+     518.058
+    ]
+   ]
+  },
+  {
+   "id": "C39",
+   "part": "C",
+   "text": "The baby continued growing while its organs developed further in preparation for life outside the womb.",
+   "speaker": "narrator",
+   "orig_start": 113.87,
+   "orig_end": 119.08,
+   "start": 518.338,
+   "end": 523.548,
+   "words": [
+    [
+     "the",
+     518.338,
+     518.408
+    ],
+    [
+     "baby",
+     518.408,
+     518.748
+    ],
+    [
+     "continued",
+     518.748,
+     519.308
+    ],
+    [
+     "growing",
+     519.308,
+     519.798
+    ],
+    [
+     "while",
+     519.998,
+     520.158
+    ],
+    [
+     "its",
+     520.158,
+     520.288
+    ],
+    [
+     "organs",
+     520.288,
+     520.718
+    ],
+    [
+     "developed",
+     520.718,
+     521.128
+    ],
+    [
+     "further",
+     521.128,
+     521.558
+    ],
+    [
+     "in",
+     521.558,
+     521.658
+    ],
+    [
+     "preparation",
+     521.658,
+     522.228
+    ],
+    [
+     "for",
+     522.228,
+     522.378
+    ],
+    [
+     "life",
+     522.378,
+     522.688
+    ],
+    [
+     "outside",
+     522.688,
+     523.078
+    ],
+    [
+     "the",
+     523.078,
+     523.158
+    ],
+    [
+     "womb",
+     523.158,
+     523.548
+    ]
+   ]
+  },
+  {
+   "id": "C40",
+   "part": "C",
+   "text": "The parents prepared a little room.",
+   "speaker": "narrator",
+   "orig_start": 119.51,
+   "orig_end": 121.02,
+   "start": 523.838,
+   "end": 525.348,
+   "words": [
+    [
+     "the",
+     523.838,
+     523.898
+    ],
+    [
+     "parents",
+     523.898,
+     524.268
+    ],
+    [
+     "prepared",
+     524.268,
+     524.668
+    ],
+    [
+     "a",
+     524.668,
+     524.708
+    ],
+    [
+     "little",
+     524.708,
+     524.938
+    ],
+    [
+     "room",
+     524.938,
+     525.348
+    ]
+   ]
+  },
+  {
+   "id": "C41",
+   "part": "C",
+   "text": "A tiny bed.",
+   "speaker": "narrator",
+   "orig_start": 121.38,
+   "orig_end": 122.17,
+   "start": 525.628,
+   "end": 526.418,
+   "words": [
+    [
+     "a",
+     525.628,
+     525.658
+    ],
+    [
+     "tiny",
+     525.658,
+     526.048
+    ],
+    [
+     "bed",
+     526.048,
+     526.418
+    ]
+   ]
+  },
+  {
+   "id": "C42",
+   "part": "C",
+   "text": "Tiny clothes.",
+   "speaker": "narrator",
+   "orig_start": 122.49,
+   "orig_end": 123.4,
+   "start": 526.698,
+   "end": 527.608,
+   "words": [
+    [
+     "tiny",
+     526.698,
+     526.988
+    ],
+    [
+     "clothes",
+     526.988,
+     527.608
+    ]
+   ]
+  },
+  {
+   "id": "C43",
+   "part": "C",
+   "text": "And a world full of possibilities.",
+   "speaker": "narrator",
+   "orig_start": 123.63,
+   "orig_end": 125.66,
+   "start": 527.838,
+   "end": 529.868,
+   "words": [
+    [
+     "and",
+     527.838,
+     527.928
+    ],
+    [
+     "a",
+     527.928,
+     527.968
+    ],
+    [
+     "world",
+     527.968,
+     528.438
+    ],
+    [
+     "full",
+     528.438,
+     528.858
+    ],
+    [
+     "of",
+     528.858,
+     528.948
+    ],
+    [
+     "possibilities",
+     528.948,
+     529.868
+    ]
+   ]
+  },
+  {
+   "id": "C44",
+   "part": "C",
+   "text": "Around forty weeks of pregnancy, the moment finally arrived.",
+   "speaker": "narrator",
+   "orig_start": 126.08,
+   "orig_end": 129.4,
+   "start": 530.148,
+   "end": 533.468,
+   "words": [
+    [
+     "around",
+     530.148,
+     530.408
+    ],
+    [
+     "forty",
+     530.408,
+     530.758
+    ],
+    [
+     "weeks",
+     530.758,
+     531.018
+    ],
+    [
+     "of",
+     531.018,
+     531.078
+    ],
+    [
+     "pregnancy",
+     531.078,
+     531.718
+    ],
+    [
+     "the",
+     531.868,
+     531.938
+    ],
+    [
+     "moment",
+     531.938,
+     532.358
+    ],
+    [
+     "finally",
+     532.358,
+     532.908
+    ],
+    [
+     "arrived",
+     532.908,
+     533.468
+    ]
+   ]
+  },
+  {
+   "id": "C45",
+   "part": "C",
+   "text": "Contractions began.",
+   "speaker": "narrator",
+   "orig_start": 129.74,
+   "orig_end": 130.97,
+   "start": 533.748,
+   "end": 534.978,
+   "words": [
+    [
+     "contractions",
+     533.748,
+     534.478
+    ],
+    [
+     "began",
+     534.478,
+     534.978
+    ]
+   ]
+  },
+  {
+   "id": "C46",
+   "part": "C",
+   "text": "At the hospital, excitement mixed with fear.",
+   "speaker": "narrator",
+   "orig_start": 131.38,
+   "orig_end": 133.88,
+   "start": 535.258,
+   "end": 537.758,
+   "words": [
+    [
+     "at",
+     535.258,
+     535.338
+    ],
+    [
+     "the",
+     535.338,
+     535.408
+    ],
+    [
+     "hospital",
+     535.408,
+     535.938
+    ],
+    [
+     "excitement",
+     536.178,
+     536.808
+    ],
+    [
+     "mixed",
+     536.808,
+     537.118
+    ],
+    [
+     "with",
+     537.118,
+     537.238
+    ],
+    [
+     "fear",
+     537.238,
+     537.758
+    ]
+   ]
+  },
+  {
+   "id": "C47",
+   "part": "C",
+   "text": "Hours passed.",
+   "speaker": "narrator",
+   "orig_start": 134.27,
+   "orig_end": 135.16,
+   "start": 538.038,
+   "end": 538.928,
+   "words": [
+    [
+     "hours",
+     538.038,
+     538.388
+    ],
+    [
+     "passed",
+     538.388,
+     538.928
+    ]
+   ]
+  },
+  {
+   "id": "C48",
+   "part": "C",
+   "text": "Then suddenly, a cry filled the room.",
+   "speaker": "narrator",
+   "orig_start": 135.43,
+   "orig_end": 138.41,
+   "start": 540.098,
+   "end": 543.078,
+   "words": [
+    [
+     "then",
+     540.098,
+     540.508
+    ],
+    [
+     "suddenly",
+     540.648,
+     541.188
+    ],
+    [
+     "a",
+     541.188,
+     541.278
+    ],
+    [
+     "cry",
+     541.778,
+     542.268
+    ],
+    [
+     "filled",
+     542.268,
+     542.578
+    ],
+    [
+     "the",
+     542.578,
+     542.668
+    ],
+    [
+     "room",
+     542.668,
+     543.078
+    ]
+   ]
+  },
+  {
+   "id": "C49",
+   "part": "C",
+   "text": "The baby had arrived.",
+   "speaker": "narrator",
+   "orig_start": 138.72,
+   "orig_end": 140.04,
+   "start": 544.658,
+   "end": 545.978,
+   "words": [
+    [
+     "the",
+     544.658,
+     544.738
+    ],
+    [
+     "baby",
+     544.738,
+     545.168
+    ],
+    [
+     "had",
+     545.168,
+     545.298
+    ],
+    [
+     "arrived",
+     545.298,
+     545.978
+    ]
+   ]
+  },
+  {
+   "id": "C50",
+   "part": "C",
+   "text": "The mother held her newborn close.",
+   "speaker": "narrator",
+   "orig_start": 140.46,
+   "orig_end": 142.4,
+   "start": 546.258,
+   "end": 548.198,
+   "words": [
+    [
+     "the",
+     546.258,
+     546.328
+    ],
+    [
+     "mother",
+     546.328,
+     546.708
+    ],
+    [
+     "held",
+     546.708,
+     547.018
+    ],
+    [
+     "her",
+     547.018,
+     547.158
+    ],
+    [
+     "newborn",
+     547.158,
+     547.638
+    ],
+    [
+     "close",
+     547.638,
+     548.198
+    ]
+   ]
+  },
+  {
+   "id": "C51",
+   "part": "C",
+   "text": "The father smiled through tears.",
+   "speaker": "narrator",
+   "orig_start": 142.71,
+   "orig_end": 144.7,
+   "start": 548.478,
+   "end": 550.468,
+   "words": [
+    [
+     "the",
+     548.478,
+     548.548
+    ],
+    [
+     "father",
+     548.548,
+     548.988
+    ],
+    [
+     "smiled",
+     548.988,
+     549.598
+    ],
+    [
+     "through",
+     549.598,
+     549.838
+    ],
+    [
+     "tears",
+     549.838,
+     550.468
+    ]
+   ]
+  },
+  {
+   "id": "C52",
+   "part": "C",
+   "text": "A tiny hand reached out and wrapped around his finger.",
+   "speaker": "narrator",
+   "orig_start": 145.21,
+   "orig_end": 147.92,
+   "start": 550.838,
+   "end": 553.548,
+   "words": [
+    [
+     "a",
+     550.838,
+     550.868
+    ],
+    [
+     "tiny",
+     550.868,
+     551.238
+    ],
+    [
+     "hand",
+     551.238,
+     551.648
+    ],
+    [
+     "reached",
+     551.648,
+     551.958
+    ],
+    [
+     "out",
+     551.958,
+     552.208
+    ],
+    [
+     "and",
+     552.208,
+     552.298
+    ],
+    [
+     "wrapped",
+     552.298,
+     552.678
+    ],
+    [
+     "around",
+     552.678,
+     552.928
+    ],
+    [
+     "his",
+     552.928,
+     553.118
+    ],
+    [
+     "finger",
+     553.118,
+     553.548
+    ]
+   ]
+  },
+  {
+   "id": "C53",
+   "part": "C",
+   "text": "The baby opened its eyes and made a wonderfully confused little expression.",
+   "speaker": "narrator",
+   "orig_start": 148.25,
+   "orig_end": 151.97,
+   "start": 553.828,
+   "end": 557.548,
+   "words": [
+    [
+     "the",
+     553.828,
+     553.898
+    ],
+    [
+     "baby",
+     553.898,
+     554.258
+    ],
+    [
+     "opened",
+     554.258,
+     554.538
+    ],
+    [
+     "its",
+     554.538,
+     554.708
+    ],
+    [
+     "eyes",
+     554.708,
+     555.108
+    ],
+    [
+     "and",
+     555.108,
+     555.218
+    ],
+    [
+     "made",
+     555.218,
+     555.378
+    ],
+    [
+     "a",
+     555.378,
+     555.408
+    ],
+    [
+     "wonderfully",
+     555.408,
+     556.088
+    ],
+    [
+     "confused",
+     556.088,
+     556.758
+    ],
+    [
+     "little",
+     556.758,
+     556.978
+    ],
+    [
+     "expression",
+     556.978,
+     557.548
+    ]
+   ]
+  },
+  {
+   "id": "C54",
+   "part": "C",
+   "text": "Somehow, it looked familiar.",
+   "speaker": "narrator",
+   "orig_start": 152.43,
+   "orig_end": 154.27,
+   "start": 557.868,
+   "end": 559.708,
+   "words": [
+    [
+     "somehow",
+     557.868,
+     558.498
+    ],
+    [
+     "it",
+     558.738,
+     558.818
+    ],
+    [
+     "looked",
+     558.818,
+     559.008
+    ],
+    [
+     "familiar",
+     559.008,
+     559.708
+    ]
+   ]
+  },
+  {
+   "id": "C55",
+   "part": "C",
+   "text": "From millions of microscopic cells, to the incredible process of fertilization, development, pregnancy, and birth, this life was made possible by countless biological events working together.",
+   "speaker": "narrator",
+   "orig_start": 154.39,
+   "orig_end": 166.21,
+   "start": 559.828,
+   "end": 571.648,
+   "words": [
+    [
+     "from",
+     559.828,
+     560.138
+    ],
+    [
+     "millions",
+     560.138,
+     560.608
+    ],
+    [
+     "of",
+     560.608,
+     560.698
+    ],
+    [
+     "microscopic",
+     560.698,
+     561.448
+    ],
+    [
+     "cells",
+     561.448,
+     561.988
+    ],
+    [
+     "to",
+     561.988,
+     562.108
+    ],
+    [
+     "the",
+     562.108,
+     562.258
+    ],
+    [
+     "incredible",
+     562.258,
+     562.918
+    ],
+    [
+     "process",
+     562.918,
+     563.498
+    ],
+    [
+     "of",
+     563.498,
+     563.568
+    ],
+    [
+     "fertilization",
+     563.568,
+     564.578
+    ],
+    [
+     "development",
+     564.748,
+     565.458
+    ],
+    [
+     "pregnancy",
+     565.648,
+     566.368
+    ],
+    [
+     "and",
+     566.458,
+     566.598
+    ],
+    [
+     "birth",
+     566.598,
+     567.088
+    ],
+    [
+     "this",
+     567.498,
+     567.728
+    ],
+    [
+     "life",
+     567.728,
+     568.038
+    ],
+    [
+     "was",
+     568.038,
+     568.188
+    ],
+    [
+     "made",
+     568.188,
+     568.368
+    ],
+    [
+     "possible",
+     568.368,
+     568.948
+    ],
+    [
+     "by",
+     568.948,
+     569.108
+    ],
+    [
+     "countless",
+     569.108,
+     569.748
+    ],
+    [
+     "biological",
+     569.748,
+     570.438
+    ],
+    [
+     "events",
+     570.438,
+     570.768
+    ],
+    [
+     "working",
+     570.768,
+     571.138
+    ],
+    [
+     "together",
+     571.138,
+     571.648
+    ]
+   ]
+  },
+  {
+   "id": "C56",
+   "part": "C",
+   "text": "Not by one little swimmer alone, but by genetic contributions from both parents and months of remarkable development.",
+   "speaker": "narrator",
+   "orig_start": 166.57,
+   "orig_end": 173.32,
+   "start": 571.928,
+   "end": 578.678,
+   "words": [
+    [
+     "not",
+     571.928,
+     572.098
+    ],
+    [
+     "by",
+     572.098,
+     572.228
+    ],
+    [
+     "one",
+     572.228,
+     572.568
+    ],
+    [
+     "little",
+     572.568,
+     572.818
+    ],
+    [
+     "swimmer",
+     572.818,
+     573.248
+    ],
+    [
+     "alone",
+     573.248,
+     573.738
+    ],
+    [
+     "but",
+     573.968,
+     574.088
+    ],
+    [
+     "by",
+     574.088,
+     574.238
+    ],
+    [
+     "genetic",
+     574.238,
+     574.708
+    ],
+    [
+     "contributions",
+     574.708,
+     575.498
+    ],
+    [
+     "from",
+     575.498,
+     575.698
+    ],
+    [
+     "both",
+     575.698,
+     576.008
+    ],
+    [
+     "parents",
+     576.008,
+     576.518
+    ],
+    [
+     "and",
+     576.598,
+     576.738
+    ],
+    [
+     "months",
+     576.738,
+     577.268
+    ],
+    [
+     "of",
+     577.268,
+     577.418
+    ],
+    [
+     "remarkable",
+     577.418,
+     578.058
+    ],
+    [
+     "development",
+     578.058,
+     578.678
+    ]
+   ]
+  },
+  {
+   "id": "C57",
+   "part": "C",
+   "text": "A little adventure had become something greater than anyone could have imagined.",
+   "speaker": "narrator",
+   "orig_start": 173.79,
+   "orig_end": 177.67,
+   "start": 579.008,
+   "end": 582.888,
+   "words": [
+    [
+     "a",
+     579.008,
+     579.058
+    ],
+    [
+     "little",
+     579.058,
+     579.348
+    ],
+    [
+     "adventure",
+     579.348,
+     579.858
+    ],
+    [
+     "had",
+     579.858,
+     580.028
+    ],
+    [
+     "become",
+     580.028,
+     580.338
+    ],
+    [
+     "something",
+     580.338,
+     580.798
+    ],
+    [
+     "greater",
+     580.798,
+     581.248
+    ],
+    [
+     "than",
+     581.248,
+     581.428
+    ],
+    [
+     "anyone",
+     581.548,
+     582.008
+    ],
+    [
+     "could",
+     582.008,
+     582.158
+    ],
+    [
+     "have",
+     582.158,
+     582.268
+    ],
+    [
+     "imagined",
+     582.268,
+     582.888
+    ]
+   ]
+  },
+  {
+   "id": "C58",
+   "part": "C",
+   "text": "A new beginning.",
+   "speaker": "narrator",
+   "orig_start": 178.05,
+   "orig_end": 178.94,
+   "start": 583.168,
+   "end": 584.058,
+   "words": [
+    [
+     "a",
+     583.168,
+     583.218
+    ],
+    [
+     "new",
+     583.218,
+     583.468
+    ],
+    [
+     "beginning",
+     583.468,
+     584.058
+    ]
+   ]
+  },
+  {
+   "id": "C59",
+   "part": "C",
+   "text": "A new heartbeat.",
+   "speaker": "narrator",
+   "orig_start": 179.33,
+   "orig_end": 180.27,
+   "start": 584.338,
+   "end": 585.278,
+   "words": [
+    [
+     "a",
+     584.338,
+     584.388
+    ],
+    [
+     "new",
+     584.388,
+     584.578
+    ],
+    [
+     "heartbeat",
+     584.578,
+     585.278
+    ]
+   ]
+  },
+  {
+   "id": "C60",
+   "part": "C",
+   "text": "A new life.",
+   "speaker": "narrator",
+   "orig_start": 180.67,
+   "orig_end": 181.67,
+   "start": 585.558,
+   "end": 586.558,
+   "words": [
+    [
+     "a",
+     585.558,
+     585.638
+    ],
+    [
+     "new",
+     585.638,
+     585.988
+    ],
+    [
+     "life",
+     585.988,
+     586.558
+    ]
+   ]
+  },
+  {
+   "id": "C61",
+   "part": "C",
+   "text": "Hello, little one.",
+   "speaker": "narrator",
+   "orig_start": 182.17,
+   "orig_end": 182.92,
+   "start": 586.918,
+   "end": 587.668,
+   "words": [
+    [
+     "hello",
+     586.918,
+     587.228
+    ],
+    [
+     "little",
+     587.228,
+     587.468
+    ],
+    [
+     "one",
+     587.468,
+     587.668
+    ]
+   ]
+  },
+  {
+   "id": "C62",
+   "part": "C",
+   "text": "Welcome to the world.",
+   "speaker": "narrator",
+   "orig_start": 183.32,
+   "orig_end": 184.31,
+   "start": 587.948,
+   "end": 588.938,
+   "words": [
+    [
+     "welcome",
+     587.948,
+     588.288
+    ],
+    [
+     "to",
+     588.288,
+     588.388
+    ],
+    [
+     "the",
+     588.388,
+     588.498
+    ],
+    [
+     "world",
+     588.498,
+     588.938
+    ]
+   ]
+  }
+ ]
+}
