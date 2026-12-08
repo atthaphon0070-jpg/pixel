@@ -215,8 +215,28 @@ def blip(f0, f1, d, shape='sine'):
     return s * np.exp(-t / d * 3)
 
 
+def ahh_sigh(d=0.95):
+    """Short cartoon 'ahh~' (satisfied, breathy) - formant synthesis, no recorded voice."""
+    from scipy.signal import lfilter
+    n = int(d * SR); t = np.arange(n) / SR
+    f0 = 150 + 30 * np.sin(np.pi * np.clip(t / 0.35, 0, 1)) - 45 * np.clip((t - 0.35) / (d - 0.35), 0, 1) ** 1.3
+    f0 = f0 * (1 + 0.012 * np.sin(2 * np.pi * 5.5 * t))
+    ph = np.cumsum(f0) / SR
+    src = (2 * (ph % 1.0) - 1) - 0.5 * np.sin(2 * np.pi * ph)     # bright glottal-ish source
+    breath = rng.standard_normal(n)
+    mixw = np.clip((t - 0.45) / (d - 0.45), 0, 1)                   # voice fades into breath ('...hh')
+    exc = src * (1 - 0.75 * mixw) * 0.6 + breath * (0.18 + 0.5 * mixw) * 0.5
+    out = np.zeros(n)
+    for f, bw, g in ((780, 90, 1.0), (1180, 110, 0.6), (2650, 160, 0.25), (3400, 220, 0.12)):
+        r = math.exp(-math.pi * bw / SR); th = 2 * math.pi * f / SR
+        out += g * lfilter([1 - r], [1, -2 * r * math.cos(th), r * r], exc)
+    env = np.clip(t / 0.09, 0, 1) * np.clip((d - t) / 0.3, 0, 1) ** 1.5
+    out = out * env
+    return out / (np.abs(out).max() + 1e-9)
+
+
 def build_sfx():
-    st = {k: np.zeros((N, 2)) for k in ('party_amb', 'micro_amb', 'bubbles', 'yeast', 'liquid', 'glass', 'digestive', 'accents', 'impacts')}
+    st = {k: np.zeros((N, 2)) for k in ('ahh','party_amb', 'micro_amb', 'bubbles', 'yeast', 'liquid', 'glass', 'digestive', 'accents', 'impacts')}
     # party ambience: crowd murmur (filtered noise with slow AM) in human-scale scenes
     for a, b in ((0.0, 8.72), (34.25, 36.02), (38.22, 39.25)):
         d = b - a
@@ -244,8 +264,11 @@ def build_sfx():
             tb = a + rng.uniform(0.2, d - 0.2)
             f = rng.uniform(500, 1400)
             add(st['bubbles'], blip(f, f * 1.8, rng.uniform(0.04, 0.09)), tb, rng.uniform(0.05, 0.12), rng.uniform(-0.7, 0.7))
+    # the launch moment: one short satisfied 'ahh~' (cartoon, ~1 s) - can be muted via the 'ahh' stem
+    if os.environ.get('EP22_NO_AHH') != '1':
+        add(st['ahh'], ahh_sigh(0.95), 2.40, 0.55, 0.15)
     # airborne whoosh + tracking + splash
-    add(st['accents'], whoosh(0.8, 600, 3500), 2.85, 0.5, 0.6)
+    add(st['accents'], whoosh(0.8, 600, 3500), 2.42, 0.5, 0.6)
     add(st['accents'], whoosh(0.9, 2500, 500), 4.75, 0.45, 0.0)
     sp = lp(noise(0.5), 3000) * np.exp(-np.arange(int(0.5 * SR)) / SR * 9)
     add(st['liquid'], sp, 5.62, 0.6)

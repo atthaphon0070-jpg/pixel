@@ -90,7 +90,7 @@ ZK = 1.0 / GS
 
 
 def droplet_pos(t):
-    u = clamp((t - 2.9) / (5.62 - 2.9)) ** 1.12
+    u = clamp((t - 2.45) / (5.62 - 2.45)) ** 1.12
     x = (1 - u) ** 2 * P0[0] + 2 * (1 - u) * u * P1[0] + u * u * P2[0]
     y = (1 - u) ** 2 * P0[1] + 2 * (1 - u) * u * P1[1] + u * u * P2[1]
     return x, y
@@ -102,13 +102,13 @@ def room_cam(t):
         cx, cy, z = keyframes(t, [(0.0, (180.0, 338.0, 1.0)), (2.6, (196.0, 380.0, 1.25)), (4.0, (240.0, 380.0, 2.2)),
                                    (5.55, (P2[0], Y - 1.0, 7.0 * ZK)), (5.75, (P2[0], Y, 8.7 * ZK)), (6.25, (P2[0], Y, 9.6 * ZK)),
                                    (8.25, (P2[0], Y + 0.2, 10.4 * ZK))])
-        if 2.6 < t < 5.62:      # projectile tracking: frame droplet + glass together
-            dx, dy = droplet_pos(max(t, 2.9))
+        if 2.2 < t < 5.62:      # projectile tracking: frame droplet + glass together
+            dx, dy = droplet_pos(max(t, 2.45))
             gx, gy = P2
             span_x = abs(dx - gx) + 30
             fz = min(10.4 * ZK, max(1.25, min(W * 0.8 / span_x, 320 / (abs(dy - gy) + 12))))
             fcx, fcy = (dx + gx) / 2, gy - 80 / fz
-            k = ease(lin(t, 2.6, 3.0)) * (1 - ease(lin(t, 5.45, 5.62)))
+            k = ease(lin(t, 2.2, 2.6)) * (1 - ease(lin(t, 5.45, 5.62)))
             cx, cy = cx + (fcx - cx) * k, cy + (fcy - cy) * k
             z = z * (fz / z) ** k
         return Cam(cx, cy, z)
@@ -138,12 +138,12 @@ def scene_room_open(t):
     def hero_cb(img):
         d = ImageDraw.Draw(img)
         tk = talk(t)
-        if 2.9 <= t < 5.62:
+        if 2.45 <= t < 5.62:
             x, y = droplet_pos(t)
             # pixel trail
             for k in range(1, 14):
                 tx, ty = droplet_pos(t - k * 0.035)
-                if t - k * 0.035 < 2.9:
+                if t - k * 0.035 < 2.45:
                     break
                 sx_, sy_ = cam.p(tx, ty)
                 s = max(1, int(max(2.5, cam.s(1.4 * GS)) * (1 - k / 14)))
@@ -389,7 +389,7 @@ def scene_reveal(t):
     p = keyframes(t, [(34.25, 0.40), (35.3, 0.72), (36.02, 0.92)])
     u = eout(lin(t, 34.25, 35.25))
     # glass centre at drink_p ~ 0.4 (approx, near hold position)
-    (gbx, gby), _ = _pose_from_p(0.4)
+    gbx, gby = drink_pose(0.4)['gpos']
     gx, gy = gbx, gby - 10 * GS
     z = 13 * ZK * (1.35 / (13 * ZK)) ** u
     cx = gx + (232 - gx) * u
@@ -444,7 +444,8 @@ def scene_swallow(t):
         img, st = room_scene(t, cam, drink_p=1.0, beer_fill=0.85, show_foreground=False)
         d = ImageDraw.Draw(img)
         # golden flow from rim to lips, with the (tiny) hero marked
-        rim = glass_point(*_pose_from_p(1.0), 13.0 * GS, -GLASS_H * GS)
+        P = drink_pose(1.0)
+        rim = glass_point(P['gpos'], P['gang'], 13.0 * GS, -GLASS_H * GS)
         m = st['mouth']
         a = cam.p(rim[0] + 1.0, rim[1])
         b = cam.p(m[0] - 0.4, m[1] + 0.2)

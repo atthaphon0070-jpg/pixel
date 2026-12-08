@@ -127,135 +127,278 @@ def draw_disco_ball(d, ov, cam, t):
         od.polygon([p0, p1, p2], fill=with_a(col, 26))
 
 
-def person_front(d, cam, x, yf, h, skin, hair, top, pants, pose, t, seated=False, extra=None):
-    """Simple adult figure (approx 7.5-8 heads tall), facing camera."""
+def _shade(c, k):
+    """darken (k<0) or lighten (k>0) a colour, with a slight violet cast in shadows (club lighting)."""
+    if k < 0:
+        return mix(c, hx('2A1240'), -k)
+    return mix(c, hx('FFF4EC'), k)
+
+
+def _face_front(d, cam, hx_, head_y, hr, skin, hair, pose, female):
+    sk_d = _shade(skin, -0.28)
+    # ears
+    for s_ in (-1, 1):
+        cam.ell(d, hx_ + s_ * hr * 0.92, head_y + hr * 0.15, hr * 0.18, hr * 0.28, fill=sk_d if s_ > 0 else skin)
+    # head + side shading
+    cam.ell(d, hx_, head_y, hr * 0.92, hr * 1.08, fill=sk_d)
+    cam.ell(d, hx_ - hr * 0.1, head_y - hr * 0.02, hr * 0.8, hr * 1.04, fill=skin)
+    hs = pose.get('hair', 'short')
+    hl = _shade(hair, 0.35)
+    if hs == 'short':
+        cam.poly(d, [(hx_ - hr, head_y - hr * 0.05), (hx_ - hr * 0.85, head_y - hr * 1.0), (hx_ - hr * 0.2, head_y - hr * 1.38), (hx_ + hr * 0.6, head_y - hr * 1.25), (hx_ + hr, head_y - hr * 0.6), (hx_ + hr * 0.98, head_y - hr * 0.05), (hx_ + hr * 0.75, head_y - hr * 0.55), (hx_ - hr * 0.1, head_y - hr * 0.72), (hx_ - hr * 0.75, head_y - hr * 0.5)], fill=hair)
+        cam.line(d, [(hx_ - hr * 0.5, head_y - hr * 1.05), (hx_ + hr * 0.2, head_y - hr * 1.2)], hl, 0.35)
+    elif hs == 'long':
+        cam.poly(d, [(hx_ - hr * 1.15, head_y + hr * 2.4), (hx_ - hr * 1.2, head_y - hr * 0.5), (hx_ - hr * 0.6, head_y - hr * 1.25), (hx_ + hr * 0.6, head_y - hr * 1.25), (hx_ + hr * 1.2, head_y - hr * 0.5), (hx_ + hr * 1.15, head_y + hr * 2.4), (hx_ + hr * 0.78, head_y + hr * 2.2), (hx_ + hr * 0.82, head_y - hr * 0.35), (hx_ + hr * 0.2, head_y - hr * 0.75), (hx_ - hr * 0.82, head_y - hr * 0.3), (hx_ - hr * 0.78, head_y + hr * 2.2)], fill=hair)
+        for k in (-0.9, 0.95):
+            cam.line(d, [(hx_ + k * hr, head_y - hr * 0.3), (hx_ + k * hr * 1.02, head_y + hr * 1.9)], hl, 0.3)
+        cam.line(d, [(hx_ - hr * 0.4, head_y - hr * 1.05), (hx_ + hr * 0.3, head_y - hr * 1.1)], hl, 0.35)
+    elif hs == 'bun':
+        cam.ell(d, hx_ + hr * 0.1, head_y - hr * 1.35, hr * 0.55, hr * 0.45, fill=hair)
+        cam.ell(d, hx_, head_y - hr * 1.45, hr * 0.25, hr * 0.15, fill=hl)
+        cam.poly(d, [(hx_ - hr * 0.98, head_y + hr * 0.1), (hx_ - hr * 0.75, head_y - hr * 1.0), (hx_ + hr * 0.75, head_y - hr * 1.0), (hx_ + hr * 0.98, head_y + hr * 0.1), (hx_ + hr * 0.62, head_y - hr * 0.48), (hx_ - hr * 0.62, head_y - hr * 0.48)], fill=hair)
+    ey = head_y + hr * 0.05
+    ex_ = hr * 0.38
+    big = cam.s(hr) > 7
+    for s_ in (-1, 1):
+        cx_ = hx_ + s_ * ex_
+        if pose.get('laugh', False):
+            cam.line(d, [(cx_ - hr * 0.2, ey + hr * 0.02), (cx_, ey - hr * 0.16), (cx_ + hr * 0.2, ey + hr * 0.02)], hx('1A0E1E'), 0.32)
+        elif big:
+            cam.ell(d, cx_, ey, hr * 0.2, hr * 0.13, fill=hx('F4F0F0'))
+            cam.ell(d, cx_ + 0.03 * hr, ey, hr * 0.1, hr * 0.12, fill=hx('2A1810'))
+            cam.rect(d, cx_ - 0.02 * hr, ey - 0.08 * hr, cx_ + 0.04 * hr, ey - 0.02 * hr, fill=hx('FFFFFF'))
+            if female:
+                cam.line(d, [(cx_ - hr * 0.22, ey - hr * 0.1), (cx_ + hr * 0.24, ey - hr * 0.14)], hx('140A10'), 0.18)
+        else:
+            cam.rect(d, cx_ - hr * 0.12, ey - hr * 0.12, cx_ + hr * 0.12, ey + hr * 0.15, fill=hx('1A0E1E'))
+        cam.line(d, [(cx_ - hr * 0.22, ey - hr * 0.3 - (0.05 * hr if pose.get('laugh') else 0)), (cx_ + hr * 0.2, ey - hr * 0.34)], hair if hs != 'bun' else _shade(hair, -0.4), 0.22)
+    cam.line(d, [(hx_ + hr * 0.05, ey + hr * 0.1), (hx_ + hr * 0.12, ey + hr * 0.38), (hx_ - hr * 0.05, ey + hr * 0.4)], sk_d, 0.18)  # nose
+    if pose.get('beard'):
+        cam.poly(d, [(hx_ - hr * 0.88, head_y + hr * 0.2), (hx_ + hr * 0.88, head_y + hr * 0.2), (hx_ + hr * 0.55, head_y + hr * 1.05), (hx_, head_y + hr * 1.22), (hx_ - hr * 0.55, head_y + hr * 1.05)], fill=hair)
+        cam.ell(d, hx_, head_y + hr * 0.55, hr * 0.35, hr * 0.18, fill=skin)
+    mo = pose.get('mouth', 0.0)
+    lipc = hx('B8325A') if female else hx('6A2A30')
+    if mo > 0.05:
+        cam.ell(d, hx_, head_y + hr * 0.58, hr * 0.28, hr * 0.12 + hr * 0.22 * mo, fill=hx('4A1424'), outline=lipc, width=0.12)
+        if big:
+            cam.rect(d, hx_ - hr * 0.18, head_y + hr * 0.5, hx_ + hr * 0.18, head_y + hr * 0.56, fill=hx('FFFFFF'))
+    else:
+        cam.line(d, [(hx_ - hr * 0.25, head_y + hr * 0.58), (hx_, head_y + hr * 0.62), (hx_ + hr * 0.25, head_y + hr * 0.58)], lipc, 0.28)
+    if pose.get('earring'):
+        for s_ in (-1, 1):
+            cam.ell(d, hx_ + s_ * hr * 0.95, head_y + hr * 0.55, hr * 0.13, hr * 0.13, fill=PAL['cyan'])
+
+
+def person_front(d, cam, x, yf, h, skin, hair, pants, pose, t, seated=False, female=False, bra=None, shoes=None, extra=None):
+    """Detailed adult figure (~8 heads tall), facing camera.
+    Men: shirtless + trousers.  Women: bra + trousers.  Non-sexualised neutral poses."""
     hr = h / 16.0
     sway = pose.get('sway', 0.0)
     hip_y = yf - h * 0.47 if not seated else yf - h * 0.16
     sh_y = hip_y - h * 0.31
     head_y = sh_y - hr * 1.9 + pose.get('bob', 0)
     hx_ = x + sway
-    shw = h * 0.125
-    # legs
+    shw = h * (0.125 if not female else 0.108)
+    T = hip_y - sh_y
+    sk_d, sk_l = _shade(skin, -0.28), _shade(skin, 0.18)
+    p_d, p_l = _shade(pants, -0.35), _shade(pants, 0.25)
+    rim = pose.get('rim', PAL['pink'])
+    shoes = shoes or hx('ECECF4')
+    waist = hip_y - (T * 0.12 if female else 0)       # women: high-waist trousers
+    # ---------- legs / trousers
     if seated:
-        cam.poly(d, [(x - shw * 0.9, hip_y), (x + shw * 0.9, hip_y), (x + shw * 0.95, hip_y + h * 0.07), (x - shw * 0.95, hip_y + h * 0.07)], fill=pants)
-        cam.rect(d, x - shw * 0.9, hip_y + h * 0.05, x - shw * 0.15, yf, fill=pants)
-        cam.rect(d, x + shw * 0.15, hip_y + h * 0.05, x + shw * 0.9, yf, fill=pants)
+        cam.poly(d, [(x - shw * 0.95, waist), (x + shw * 0.95, waist), (x + shw, hip_y + h * 0.07), (x - shw, hip_y + h * 0.07)], fill=pants)
+        for s_ in (-1, 1):
+            x0, x1 = (x - shw * 0.95, x - shw * 0.1) if s_ < 0 else (x + shw * 0.1, x + shw * 0.95)
+            cam.rect(d, x0, hip_y + h * 0.05, x1, yf, fill=pants)
+            cam.rect(d, x1 - (x1 - x0) * 0.28 if s_ < 0 else x0, hip_y + h * 0.05, x1 if s_ < 0 else x0 + (x1 - x0) * 0.28, yf, fill=p_d)
+        cam.line(d, [(x - shw * 0.95, hip_y + h * 0.065), (x + shw * 0.95, hip_y + h * 0.065)], p_l, 0.35)   # knees highlight
     else:
-        cam.poly(d, [(x - shw * 0.8, hip_y), (x - shw * 0.05, hip_y), (x - shw * 0.2 + pose.get('lk', 0), yf), (x - shw * 0.75 + pose.get('lk', 0), yf)], fill=pants)
-        cam.poly(d, [(x + shw * 0.05, hip_y), (x + shw * 0.8, hip_y), (x + shw * 0.75 + pose.get('rk', 0), yf), (x + shw * 0.2 + pose.get('rk', 0), yf)], fill=pants)
-    cam.rect(d, x - shw * 0.85 + pose.get('lk', 0), yf - 2, x - shw * 0.05 + pose.get('lk', 0), yf + 1, fill=hx('0A0610'))
-    cam.rect(d, x + shw * 0.05 + pose.get('rk', 0), yf - 2, x + shw * 0.85 + pose.get('rk', 0), yf + 1, fill=hx('0A0610'))
-    # torso
-    cam.poly(d, [(x - shw + sway * 0.5, sh_y), (x + shw + sway * 0.5, sh_y), (x + shw * 0.82, hip_y + 2), (x - shw * 0.82, hip_y + 2)], fill=top)
-    if extra and 'dress' in extra:
-        cam.poly(d, [(x - shw * 0.85, hip_y - 2), (x + shw * 0.85, hip_y - 2), (x + shw * 1.2, hip_y + h * 0.2), (x - shw * 1.2, hip_y + h * 0.2)], fill=top)
-    # collar/neck
-    cam.rect(d, hx_ - hr * 0.38, sh_y - hr * 0.6, hx_ + hr * 0.38, sh_y + 1, fill=skin)
-    # arms (shoulder -> elbow -> hand)
-    aw = h * 0.045
-    for side, key in ((-1, 'la'), (1, 'ra')):
-        sx_ = x + side * shw * 0.92 + sway * 0.5
-        elb, hand = pose.get(key, ((sx_ + side * 4, sh_y + h * 0.16), (sx_ + side * 5, sh_y + h * 0.3)))
-        cam.line(d, [(sx_, sh_y + 2), elb, hand], top, aw * 1.15)
-        cam.ell(d, hand[0], hand[1], hr * 0.42, hr * 0.42, fill=skin)
-    # head
-    cam.ell(d, hx_, head_y, hr * 0.92, hr * 1.08, fill=skin)
-    hs = pose.get('hair', 'short')
-    if hs == 'short':
-        cam.poly(d, [(hx_ - hr, head_y - hr * 0.1), (hx_ - hr * 0.8, head_y - hr * 1.05), (hx_, head_y - hr * 1.3), (hx_ + hr * 0.85, head_y - hr * 1.0), (hx_ + hr, head_y - hr * 0.1), (hx_ + hr * 0.7, head_y - hr * 0.55), (hx_ - hr * 0.7, head_y - hr * 0.55)], fill=hair)
-    elif hs == 'long':
-        cam.poly(d, [(hx_ - hr * 1.1, head_y + hr * 2.0), (hx_ - hr * 1.15, head_y - hr * 0.5), (hx_ - hr * 0.6, head_y - hr * 1.2), (hx_ + hr * 0.6, head_y - hr * 1.2), (hx_ + hr * 1.15, head_y - hr * 0.5), (hx_ + hr * 1.1, head_y + hr * 2.0), (hx_ + hr * 0.75, head_y + hr * 2.0), (hx_ + hr * 0.8, head_y - hr * 0.3), (hx_ - hr * 0.8, head_y - hr * 0.3), (hx_ - hr * 0.75, head_y + hr * 2.0)], fill=hair)
-    elif hs == 'bun':
-        cam.ell(d, hx_, head_y - hr * 1.3, hr * 0.5, hr * 0.42, fill=hair)
-        cam.poly(d, [(hx_ - hr, head_y), (hx_ - hr * 0.7, head_y - hr * 1.0), (hx_ + hr * 0.7, head_y - hr * 1.0), (hx_ + hr, head_y), (hx_ + hr * 0.6, head_y - hr * 0.5), (hx_ - hr * 0.6, head_y - hr * 0.5)], fill=hair)
-    # face
-    ex_ = hr * 0.38
-    ey = head_y + hr * 0.05
-    eyes_closed = pose.get('laugh', False)
-    for s_ in (-1, 1):
-        if eyes_closed:
-            cam.line(d, [(hx_ + s_ * ex_ - hr * 0.18, ey), (hx_ + s_ * ex_, ey - hr * 0.15), (hx_ + s_ * ex_ + hr * 0.18, ey)], hx('1A0E1E'), 0.35)
+        lk, rk = pose.get('lk', 0), pose.get('rk', 0)
+        L = [(x - shw * 0.82, waist), (x - shw * 0.02, waist), (x - shw * 0.08, hip_y + h * 0.05), (x - shw * 0.18 + lk, yf), (x - shw * 0.78 + lk, yf)]
+        R = [(x + shw * 0.02, waist), (x + shw * 0.82, waist), (x + shw * 0.78 + rk, yf), (x + shw * 0.18 + rk, yf), (x + shw * 0.08, hip_y + h * 0.05)]
+        cam.poly(d, L, fill=pants)
+        cam.poly(d, R, fill=p_d)
+        cam.poly(d, [(x + shw * 0.02, waist), (x + shw * 0.3, waist), (x + shw * 0.28 + rk, yf), (x + shw * 0.18 + rk, yf), (x + shw * 0.08, hip_y + h * 0.05)], fill=pants)
+        for s_, k in ((-1, lk), (1, rk)):     # trouser crease + knee fold
+            cam.line(d, [(x + s_ * shw * 0.45, waist + T * 0.2), (x + s_ * shw * 0.48 + k, yf - 2)], p_l if s_ < 0 else pants, 0.3)
+            cam.line(d, [(x + s_ * shw * 0.3 + k * 0.5, hip_y + h * 0.22), (x + s_ * shw * 0.6 + k * 0.5, hip_y + h * 0.21)], p_d, 0.3)
+    # belt + buckle
+    cam.rect(d, x - shw * 0.82, waist - 0.6, x + shw * 0.82, waist + 2.0, fill=hx('15101C'))
+    cam.rect(d, x - 1.1, waist - 0.3, x + 1.1, waist + 1.7, fill=hx('E6C25A'))
+    # shoes (sneakers)
+    for s_, k in ((-1, pose.get('lk', 0)), (1, pose.get('rk', 0))):
+        if seated:
+            k = 0
+            x0 = x - shw * 0.95 if s_ < 0 else x + shw * 0.1
+            x1 = x - shw * 0.1 if s_ < 0 else x + shw * 0.95
         else:
-            cam.rect(d, hx_ + s_ * ex_ - hr * 0.12, ey - hr * 0.12, hx_ + s_ * ex_ + hr * 0.12, ey + hr * 0.15, fill=hx('1A0E1E'))
-    if pose.get('beard'):
-        cam.poly(d, [(hx_ - hr * 0.9, head_y + hr * 0.15), (hx_ + hr * 0.9, head_y + hr * 0.15), (hx_ + hr * 0.55, head_y + hr * 1.05), (hx_, head_y + hr * 1.25), (hx_ - hr * 0.55, head_y + hr * 1.05)], fill=hair)
-    mo = pose.get('mouth', 0.0)
-    if mo > 0.05:
-        cam.ell(d, hx_, head_y + hr * 0.55, hr * 0.28, hr * 0.12 + hr * 0.22 * mo, fill=hx('4A1424'))
+            x0 = x + (-shw * 0.85 if s_ < 0 else shw * 0.1) + k
+            x1 = x + (-shw * 0.1 if s_ < 0 else shw * 0.85) + k
+        cam.rect(d, x0 - 0.5, yf - 2.6, x1 + 0.5, yf + 0.6, fill=shoes)
+        cam.rect(d, x0 - 0.5, yf, x1 + 0.5, yf + 1.2, fill=hx('3A3448'))
+        cam.line(d, [(x0 + 0.6, yf - 1.6), (x1 - 0.6, yf - 1.6)], PAL['pink'] if female else PAL['cyan'], 0.3)
+    # ---------- torso (bare skin)
+    sx = sway * 0.5
+    if female:
+        torso = [(x - shw * 0.9 + sx, sh_y), (x + shw * 0.9 + sx, sh_y), (x + shw * 0.66, sh_y + T * 0.62), (x + shw * 0.82, waist + 1),
+                 (x - shw * 0.82, waist + 1), (x - shw * 0.66, sh_y + T * 0.62)]
     else:
-        cam.line(d, [(hx_ - hr * 0.25, head_y + hr * 0.55), (hx_ + hr * 0.25, head_y + hr * 0.55)], hx('6A2A30'), 0.3)
-    if pose.get('earring'):
-        cam.ell(d, hx_ - hr * 0.95, head_y + hr * 0.45, hr * 0.13, hr * 0.13, fill=PAL['cyan'])
-        cam.ell(d, hx_ + hr * 0.95, head_y + hr * 0.45, hr * 0.13, hr * 0.13, fill=PAL['cyan'])
+        torso = [(x - shw + sx, sh_y), (x + shw + sx, sh_y), (x + shw * 0.95 + sx, sh_y + T * 0.25), (x + shw * 0.74, waist + 1),
+                 (x - shw * 0.74, waist + 1), (x - shw * 0.95 + sx, sh_y + T * 0.25)]
+    cam.poly(d, torso, fill=skin)
+    # side shadow (right) + rim light (left)
+    cam.poly(d, [(x + shw * 0.45 + sx, sh_y), (torso[1][0], sh_y), (torso[2][0], torso[2][1]), (torso[3][0], torso[3][1]), (x + shw * 0.42, waist + 1)], fill=sk_d)
+    cam.line(d, [torso[0], torso[-1], torso[-2]], rim, 0.45)
+    cam.rect(d, hx_ - hr * 0.38, sh_y - hr * 0.6, hx_ + hr * 0.38, sh_y + 1, fill=skin)          # neck
+    cam.rect(d, hx_ + hr * 0.05, sh_y - hr * 0.6, hx_ + hr * 0.38, sh_y + 1, fill=sk_d)
+    cam.line(d, [(x - shw * 0.6 + sx, sh_y + 0.6), (x + sx, sh_y + T * 0.06), (x + shw * 0.6 + sx, sh_y + 0.6)], sk_d, 0.3)   # collarbones
+    if female:
+        bc = bra or PAL['pink']
+        bcl, bcd = _shade(bc, 0.3), _shade(bc, -0.3)
+        cy_ = sh_y + T * 0.27
+        for s_ in (-1, 1):
+            cam.line(d, [(x + s_ * shw * 0.42 + sx, cy_ - T * 0.06), (x + s_ * shw * 0.55 + sx, sh_y)], bc, 0.45)     # straps
+        cam.rect(d, x - shw * 0.7, cy_ + T * 0.04, x + shw * 0.7, cy_ + T * 0.1, fill=bcd)                               # band
+        for s_ in (-1, 1):
+            cam.ell(d, x + s_ * shw * 0.34 + sx * 0.8, cy_, shw * 0.36, T * 0.1, fill=bc)
+            cam.ell(d, x + s_ * shw * 0.34 - shw * 0.1 + sx * 0.8, cy_ - T * 0.03, shw * 0.1, T * 0.025, fill=bcl)
+        cam.rect(d, x - 0.5 + sx * 0.8, cy_ - T * 0.03, x + 0.5 + sx * 0.8, cy_ + T * 0.08, fill=bcd)
+        # sequin sparkle on the bra (club lights)
+        if int(t * 8 + x) % 3 == 0:
+            cam.rect(d, x - shw * 0.4, cy_ - 0.5, x - shw * 0.4 + 0.8, cy_ + 0.3, fill=hx('FFFFFF'))
+        cam.ell(d, x, sh_y + T * 0.78, 0.5, 0.7, fill=sk_d)          # navel
+    else:
+        py = sh_y + T * 0.3
+        for s_ in (-1, 1):            # pecs
+            cam.line(d, [(x + s_ * shw * 0.78 + sx, py - T * 0.04), (x + s_ * shw * 0.45 + sx, py + T * 0.02), (x + s_ * shw * 0.05 + sx, py)], sk_d, 0.35)
+        cam.line(d, [(x + sx, sh_y + T * 0.12), (x, sh_y + T * 0.62)], sk_d, 0.25)     # sternum / ab line
+        for k in range(3):
+            yy = sh_y + T * (0.45 + k * 0.12)
+            for s_ in (-1, 1):
+                cam.line(d, [(x + s_ * shw * 0.12, yy), (x + s_ * shw * 0.35, yy + T * 0.01)], sk_d, 0.22)
+        cam.ell(d, x, sh_y + T * 0.84, 0.5, 0.7, fill=sk_d)          # navel
+        cam.line(d, [(x - shw * 0.5 + sx, sh_y + T * 0.08), (x + sx * 0.4, sh_y + T * 0.2), (x + shw * 0.5 + sx, sh_y + T * 0.08)], hx('E6C25A'), 0.3)  # gold chain
+        cam.line(d, [(torso[0][0] + 1.5, sh_y + 2), (torso[0][0] + 1.0, sh_y + T * 0.2)], sk_l, 0.3)  # highlight
+    # ---------- arms (bare)
+    aw = h * (0.042 if not female else 0.034)
+    for side, key in ((-1, 'la'), (1, 'ra')):
+        sx_ = x + side * shw * 0.86 + sx
+        elb, hand = pose.get(key, ((sx_ + side * 4, sh_y + h * 0.16), (sx_ + side * 5, sh_y + h * 0.3)))
+        cam.line(d, [(sx_, sh_y + 1.5), elb, hand], skin if side < 0 else sk_d, aw)
+        cam.line(d, [(sx_ - side * aw * 0.25, sh_y + 2), (elb[0] - side * aw * 0.25, elb[1])], sk_l if side < 0 else skin, aw * 0.3)
+        cam.ell(d, sx_ - side * aw * 0.15, sh_y + 2.0, aw * 0.5, aw * 0.45, fill=skin if side < 0 else sk_d)     # shoulder cap
+        cam.ell(d, hand[0], hand[1], hr * 0.42, hr * 0.42, fill=skin)
+        if female and side > 0:
+            wx_ = elb[0] + (hand[0] - elb[0]) * 0.8; wy_ = elb[1] + (hand[1] - elb[1]) * 0.8
+            cam.ell(d, wx_, wy_, aw * 0.6, aw * 0.3, fill=PAL['cyan'])   # bracelet
+    _face_front(d, cam, hx_, head_y, hr, skin, hair, pose, female)
     if extra and 'mic' in extra:
         mx_, my_ = pose.get('ra')[1]
         cam.line(d, [(mx_, my_), (mx_ - 2, my_ - 8)], hx('1A1A24'), 1.4)
         cam.ell(d, mx_ - 2.4, my_ - 9.5, 2.0, 2.0, fill=hx('B8BCC8'))
+        cam.rect(d, mx_ - 3.4, my_ - 9.8, mx_ - 1.4, my_ - 9.2, fill=hx('7A7E8C'))
     return head_y
 
 
-def drinker(d, cam, t, p, glass_draw):
-    """Adult guest seated on right sofa arm, side profile facing LEFT. p: 0 (rest) .. 1 (drinking)."""
-    x, seat_y = 287.0, 452.0
-    skin, hair, jacket, pants = hx('B9825E'), hx('2A1A14'), hx('263A63'), hx('1A1626')
-    hip = (x, seat_y - 4)
-    # legs (thigh to the left, shin down)
-    cam.poly(d, [(hip[0] + 6, hip[1] - 7), (hip[0] - 26, hip[1] - 6), (hip[0] - 26, hip[1] + 3), (hip[0] + 6, hip[1] + 4)], fill=pants)
-    cam.poly(d, [(hip[0] - 26, hip[1] - 6), (hip[0] - 18, hip[1] - 6), (hip[0] - 20, 494), (hip[0] - 27, 494)], fill=pants)
-    cam.rect(d, hip[0] - 34, 491, hip[0] - 19, 496, fill=hx('0A0610'))
-    # torso, slight lean back when drinking
-    lean = 4 * ease(lin(p, 0.4, 1.0))
-    sh = (x - 2 + lean, seat_y - 52)
-    cam.poly(d, [(hip[0] - 9, hip[1]), (hip[0] + 9, hip[1]), (sh[0] + 9, sh[1]), (sh[0] - 10, sh[1] + 2)], fill=jacket)
-    cam.line(d, [(sh[0] - 9, sh[1] + 4), (hip[0] - 8, hip[1] - 2)], hx('3C5590'), 0.8)
-    # head (profile, facing left) - tilts back while drinking
-    tilt = -14 * ease(lin(p, 0.55, 1.0))
-    hcx, hcy = sh[0] - 1, sh[1] - 13
-    cam.rect(d, hcx - 2.5, hcy + 5, hcx + 3, sh[1] + 2, fill=skin)  # neck
-    R = 8.5
-    ang = math.radians(tilt)
+# ----------------------------------------------------------------------- drinking guest
+DRK_X, DRK_SEAT = 287.0, 452.0
 
-    def hp(dx, dy):
-        return (hcx + dx * math.cos(ang) - dy * math.sin(ang), hcy + dx * math.sin(ang) + dy * math.cos(ang))
-    face = [(-6, -8), (-8.2, -3), (-8.0, -1), (-10.6, 1.8), (-8.3, 3.2), (-8.6, 5.2), (-7.2, 6.2), (-7.4, 8.2), (-4, 9.5), (3, 9), (8, 5), (8.5, -4), (5, -9.5), (-2, -10.5)]
-    cam.poly(d, [hp(*q) for q in face], fill=skin)
-    cam.poly(d, [hp(*q) for q in [(-6.5, -7.5), (-2, -11.6), (5.5, -10.6), (9.6, -5), (9.3, 2), (5, 1.5), (4, -3.5), (-1, -6.8)]], fill=hair)
-    cam.poly(d, [hp(*q) for q in [(-7.2, 5.6), (-4, 9.8), (3, 9.3), (4.5, 4.5), (0.5, 4.8), (-3, 6.4)]], fill=hair)   # beard
-    cam.ell(d, *hp(2.6, 1.2), 1.5, 2.0, fill=hx('9A6A4A'))   # ear
-    ex, ey = hp(-4.6, -1.6)
-    cam.rect(d, ex - 0.6, ey - 0.6, ex + 0.7, ey + 0.8, fill=hx('1A0E1E'))
-    cam.line(d, [hp(-6.2, -3.6), hp(-3.4, -4.0)], hair, 0.6)
-    mouth = hp(-8.0, 5.4)
-    # arm + glass
-    rest = (GLASS_X, GLASS_BOT)
-    hold = (x - 22, seat_y - 26)
-    lip = (mouth[0] - 6.5 * GS - 1.5, mouth[1] + 1.0)
+
+def drink_pose(p):
+    """Shared pose for the drinking guest: glass tilts TOWARD his mouth (he faces left,
+    so the glass rotates clockwise and its rim meets his lips)."""
+    x, seat_y = DRK_X, DRK_SEAT
+    lean = 3.0 * ease(lin(p, 0.4, 1.0))
+    sh = (x - 2 + lean, seat_y - 52)
+    tilt = 16.0 * ease(lin(p, 0.5, 1.0))          # head tips back
+    hcx, hcy = sh[0] - 1, sh[1] - 13
+    a = math.radians(tilt)
+    hp = lambda dx, dy: (hcx + dx * math.cos(a) - dy * math.sin(a), hcy + dx * math.sin(a) + dy * math.cos(a))
+    mouth = hp(-8.3, 5.2)
+    gh = GLASS_H * GS
+    hold_base = (x - 21, seat_y - 14)
     if p < 0.35:
         u = ease(p / 0.35)
-        gpos = (rest[0] + (hold[0] - rest[0]) * u, rest[1] + (hold[1] + 22 * GS - rest[1]) * u)
-        gang = 0
+        gpos = (GLASS_X + (hold_base[0] - GLASS_X) * u, GLASS_BOT + (hold_base[1] - GLASS_BOT) * u - 8 * math.sin(math.pi * u))
+        gang = 0.0
     else:
-        u = ease((p - 0.35) / 0.65)
-        gpos = (hold[0] + (lip[0] - hold[0]) * u, hold[1] + 22 * GS + (lip[1] + 14 * GS - hold[1] - 22 * GS) * u)
-        gang = -72 * u
-    # upper arm behind glass, forearm to the hand
-    hand = glass_point(gpos, gang, 6 * GS, -24 * GS)
+        gang = 84.0 * ease(lin(p, 0.45, 1.0)) ** 1.1
+        hold_rim = (hold_base[0], hold_base[1] - gh)
+        lip = (mouth[0] - 0.6, mouth[1] + 0.4)
+        u = ease(lin(p, 0.35, 0.75))
+        rim = (hold_rim[0] + (lip[0] - hold_rim[0]) * u, hold_rim[1] + (lip[1] - hold_rim[1]) * u)
+        ga = math.radians(gang)
+        gpos = (rim[0] - gh * math.sin(ga), rim[1] + gh * math.cos(ga))
+    return dict(sh=sh, tilt=tilt, hcx=hcx, hcy=hcy, hp=hp, mouth=mouth, gpos=gpos, gang=gang, lean=lean)
+
+
+def drinker(d, cam, t, p, glass_draw):
+    """Adult male guest, shirtless + trousers, seated on the right sofa arm in profile facing LEFT."""
+    P = drink_pose(p)
+    x, seat_y = DRK_X, DRK_SEAT
+    skin, hair, pants = hx('B9825E'), hx('2A1A14'), hx('2B3550')
+    sk_d, sk_l = _shade(skin, -0.3), _shade(skin, 0.18)
+    p_d, p_l = _shade(pants, -0.35), _shade(pants, 0.3)
+    hip = (x, seat_y - 4)
+    # legs
+    cam.poly(d, [(hip[0] + 6, hip[1] - 7), (hip[0] - 26, hip[1] - 6), (hip[0] - 26, hip[1] + 3), (hip[0] + 6, hip[1] + 4)], fill=pants)
+    cam.line(d, [(hip[0] + 2, hip[1] - 6), (hip[0] - 24, hip[1] - 5)], p_l, 0.4)
+    cam.poly(d, [(hip[0] - 26, hip[1] - 6), (hip[0] - 18, hip[1] - 6), (hip[0] - 20, 494), (hip[0] - 27, 494)], fill=p_d)
+    cam.rect(d, hip[0] - 35, 490.5, hip[0] - 19, 495, fill=hx('ECECF4'))
+    cam.rect(d, hip[0] - 35, 494, hip[0] - 19, 496, fill=hx('3A3448'))
+    sh = P['sh']
+    # bare torso in profile: chest forward (left), back (right)
+    torso = [(hip[0] - 8, hip[1] - 1), (hip[0] + 9, hip[1]), (sh[0] + 8, sh[1] + 2), (sh[0] + 3, sh[1] - 1), (sh[0] - 6, sh[1] + 1),
+             (sh[0] - 10.5, sh[1] + 9), (sh[0] - 10, sh[1] + 17), (sh[0] - 8.5, sh[1] + 30), (hip[0] - 9.5, hip[1] - 10)]
+    cam.poly(d, torso, fill=skin)
+    cam.poly(d, [(hip[0] + 2, hip[1]), (hip[0] + 9, hip[1]), (sh[0] + 8, sh[1] + 2), (sh[0] + 3, sh[1] + 1)], fill=sk_d)
+    cam.line(d, [(sh[0] - 10.3, sh[1] + 9), (sh[0] - 9.8, sh[1] + 17), (sh[0] - 8.3, sh[1] + 30)], PAL['pink'], 0.45)   # rim light
+    cam.line(d, [(sh[0] - 10.2, sh[1] + 15.5), (sh[0] - 5, sh[1] + 17.5)], sk_d, 0.35)        # pec
+    cam.line(d, [(sh[0] - 8.6, sh[1] + 24), (sh[0] - 6.5, sh[1] + 24.5)], sk_d, 0.25)
+    cam.ell(d, hip[0] - 8.6, hip[1] - 12, 0.4, 0.6, fill=sk_d)                                # navel
+    cam.rect(d, hip[0] - 10, hip[1] - 3, hip[0] + 9.5, hip[1] - 0.8, fill=hx('15101C'))        # belt
+    cam.rect(d, hip[0] - 9.6, hip[1] - 2.8, hip[0] - 7.8, hip[1] - 1.0, fill=hx('E6C25A'))
+    # head (profile, facing left)
+    hp = P['hp']
+    hcx, hcy = P['hcx'], P['hcy']
+    cam.poly(d, [hp(-3.0, 5.0), hp(3.5, 4.0), (sh[0] + 3, sh[1] + 1), (sh[0] - 4, sh[1] + 2)], fill=skin)    # neck
+    cam.poly(d, [hp(1.0, 5.0), hp(3.5, 4.0), (sh[0] + 3, sh[1] + 1), (sh[0], sh[1] + 1.5)], fill=sk_d)
+    face = [(-6, -8), (-8.2, -3), (-8.0, -1), (-10.6, 1.8), (-8.3, 3.2), (-8.6, 5.2), (-7.2, 6.2), (-7.4, 8.2), (-4, 9.5), (3, 9), (8, 5), (8.5, -4), (5, -9.5), (-2, -10.5)]
+    cam.poly(d, [hp(*q) for q in face], fill=skin)
+    cam.poly(d, [hp(*q) for q in [(2, 9), (8, 5), (8.5, -4), (5, -3)]], fill=sk_d)
+    cam.poly(d, [hp(*q) for q in [(-6.5, -7.5), (-2, -11.6), (5.5, -10.6), (9.6, -5), (9.3, 2), (5, 1.5), (4, -3.5), (-1, -6.8)]], fill=hair)
+    cam.line(d, [hp(-3, -9.8), hp(4, -9.6)], _shade(hair, 0.35), 0.4)
+    cam.poly(d, [hp(*q) for q in [(-7.2, 5.6), (-4, 9.8), (3, 9.3), (4.5, 4.5), (0.5, 4.8), (-3, 6.4)]], fill=hair)   # beard
+    cam.ell(d, *hp(2.6, 1.2), 1.5, 2.0, fill=sk_d)   # ear
+    ex, ey = hp(-5.0, -1.6)
+    cam.ell(d, ex, ey, 1.0, 0.65, fill=hx('F4F0F0'))
+    cam.ell(d, ex - 0.35, ey, 0.5, 0.6, fill=hx('1A0E1E'))
+    cam.line(d, [hp(-6.6, -3.8), hp(-3.2, -4.3)], hair, 0.6)
+    cam.line(d, [hp(-9.8, 2.2), hp(-8.4, 3.1)], sk_d, 0.3)        # nostril
+    # far arm (behind): reaches the glass
+    gpos, gang = P['gpos'], P['gang']
+    hand = glass_point(gpos, gang, 6 * GS, -22 * GS)
     if p > 0.02:
-        elbow = (sh[0] + 3, sh[1] + 24)
-        cam.line(d, [(sh[0] + 1, sh[1] + 4), elbow, (hand[0] + 6, hand[1] + 4)], jacket, 5.2)
+        el = (sh[0] - 3 - 5 * ease(lin(p, 0.4, 1)), sh[1] + 25 - 5 * ease(lin(p, 0.4, 1)))
+        arm = [(sh[0] + 1, sh[1] + 4), el, (hand[0] + 2.5, hand[1] + 1.5)]
+        cam.line(d, arm, _shade(skin, -0.5), 5.6)          # contour so the arm reads against the bare chest
+        cam.line(d, arm, skin, 4.2)
+        cam.line(d, [(el[0] + 0.8, el[1] - 0.8), (hand[0] + 2.8, hand[1] + 0.4)], sk_l, 1.2)
+        cam.ell(d, el[0], el[1], 2.2, 2.2, fill=skin)
     else:
-        cam.line(d, [(sh[0] + 1, sh[1] + 4), (sh[0] - 2, sh[1] + 24), (sh[0] - 14, sh[1] + 34)], jacket, 5.2)
+        cam.line(d, [(sh[0] + 1, sh[1] + 4), (sh[0] - 2, sh[1] + 24), (sh[0] - 14, sh[1] + 34)], skin, 4.6)
         cam.ell(d, sh[0] - 15, sh[1] + 35, 2.4, 2.2, fill=skin)
+    cam.ell(d, sh[0] + 1.0, sh[1] + 4, 2.6, 3.0, fill=sk_l)   # shoulder
     glass_draw(gpos, gang)
     if p > 0.02:
-        # hand wraps the glass (fingers in front)
+        # fingers wrap the visible face of the glass, thumb on the far side top
         for k in range(4):
-            fx, fy = glass_point(gpos, gang, (6.8 - 0.3 * k) * GS, (-29 + k * 3.4) * GS)
-            cam.ell(d, fx, fy, 3.8 * GS, 1.8 * GS, fill=skin, outline=hx('8E5B3E'), width=0.25 * GS)
-        tx, ty = glass_point(gpos, gang, -9.5 * GS, -27 * GS)
-        cam.ell(d, tx, ty, 1.7 * GS, 3.2 * GS, fill=skin, outline=hx('8E5B3E'), width=0.25 * GS)
-    return mouth
+            fx, fy = glass_point(gpos, gang, (5.5 - 0.3 * k) * GS, (-29 + k * 3.6) * GS)
+            cam.ell(d, fx, fy, 4.6 * GS, 1.8 * GS, fill=skin, outline=sk_d, width=0.25 * GS)
+        tx, ty = glass_point(gpos, gang, -2.0 * GS, -33 * GS)
+        cam.ell(d, tx, ty, 2.6 * GS, 1.5 * GS, fill=sk_l, outline=sk_d, width=0.25 * GS)
+    return P['mouth']
 
 
 def glass_point(base, ang, dx, dy):
@@ -412,22 +555,23 @@ def room_scene(t, cam, drink_p=0.0, glass_draw_extra=None, hero_cb=None, beer_fi
     cam.rect(d, 268, 440, 352, 445, fill=hx('8B4FD6'))
     beat = (t / BEAT) % 1.0
     bounce = abs(math.sin(math.pi * t / BEAT))
-    # Guest A: singer standing left with mic
+    # Guest A: male singer, shirtless + jeans, mic in hand
     sway = 3 * math.sin(t * 2 * math.pi / (BEAT * 2))
     hyA = 470 - 150 * 0.47 - 150 * 0.31
-    person_front(d, cam, 44, 470, 150, hx('C98D6B'), hx('1B1420'), hx('2B7FA8'), hx('1A1626'),
-                 dict(sway=sway, hair='short', mouth=0.5 + 0.5 * abs(math.sin(t * 7)), bob=bounce * 1.2,
-                      la=((30, hyA + 22), (26, hyA + 42)), ra=((62 + sway, hyA + 18), (50 + sway, hyA - 4)), beard=False), t, extra=('mic',))
-    # Guest B: dancer (woman, long hair) arm up on beat
+    person_front(d, cam, 44, 470, 150, hx('C98D6B'), hx('1B1420'), hx('2E4C7E'),
+                 dict(sway=sway, hair='short', mouth=0.5 + 0.5 * abs(math.sin(t * 7)), bob=bounce * 1.2, rim=PAL['cyan'],
+                      la=((30, hyA + 22), (26, hyA + 42)), ra=((62 + sway, hyA + 18), (50 + sway, hyA - 4))), t, extra=('mic',))
+    # Guest B: female dancer, bra + high-waist trousers, arm up on the beat
     up = 0.5 + 0.5 * math.sin(t * 2 * math.pi / (BEAT * 2))
     hyB = 470 - 142 * 0.47 - 142 * 0.31
-    person_front(d, cam, 104, 456, 142, hx('8D5A3B'), hx('140C10'), hx('B03A8A'), hx('140C18'),
+    person_front(d, cam, 104, 456, 142, hx('8D5A3B'), hx('140C10'), hx('16101E'),
                  dict(sway=-sway, hair='long', mouth=0.3 + 0.4 * up, bob=bounce * 1.5, earring=True,
-                      la=((84, hyB + 14 - 18 * up), (80 + 4 * up, hyB - 14 - 22 * up)), ra=((122, hyB + 20), (126, hyB + 38)), lk=-1, rk=1), t, extra=('dress',))
-    # Guest C: seated laughing on sofa
-    person_front(d, cam, 170, 430, 128, hx('E0B08F'), hx('D9B45A'), hx('5B3BA0'), hx('22183A'),
-                 dict(hair='bun', laugh=True, mouth=0.4 + 0.5 * abs(math.sin(t * 9)), bob=1.2 * abs(math.sin(t * 9)),
-                      la=((156, 384), (162, 404)), ra=((184, 384), (182, 404))), t, seated=True)
+                      la=((86, hyB + 14 - 18 * up), (82 + 4 * up, hyB - 14 - 22 * up)), ra=((120, hyB + 20), (124, hyB + 38)), lk=-1, rk=1),
+                 t, female=True, bra=PAL['pink'], shoes=hx('F34CA9'))
+    # Guest C: female, seated laughing, bra + light trousers
+    person_front(d, cam, 170, 430, 128, hx('E0B08F'), hx('D9B45A'), hx('CFC6E2'),
+                 dict(hair='bun', laugh=True, mouth=0.4 + 0.5 * abs(math.sin(t * 9)), bob=1.2 * abs(math.sin(t * 9)), rim=PAL['cyan'],
+                      la=((158, 384), (163, 404)), ra=((182, 384), (178, 404))), t, seated=True, female=True, bra=hx('7134BB'))
     draw_disco_ball(d, ov, cam, t)
     img.alpha_composite(ov)
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
