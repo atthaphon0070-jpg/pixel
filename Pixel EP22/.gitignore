@@ -1,0 +1,3 @@
+Project/.cache_*
+__pycache__/
+Render/*.mp4

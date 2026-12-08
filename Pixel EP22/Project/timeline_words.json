@@ -1,0 +1,678 @@
+[
+ {
+  "start": 0,
+  "end": 2.26,
+  "text": "the vip party is getting wild",
+  "words": [
+   [
+    0.0,
+    0.17,
+    "the"
+   ],
+   [
+    0.17,
+    0.81,
+    "vip"
+   ],
+   [
+    0.81,
+    1.16,
+    "party"
+   ],
+   [
+    1.16,
+    1.31,
+    "is"
+   ],
+   [
+    1.31,
+    1.64,
+    "getting"
+   ],
+   [
+    1.64,
+    2.41,
+    "wild"
+   ]
+  ]
+ },
+ {
+  "start": 2.76,
+  "end": 6.13,
+  "text": "suddenly the little swimmer flies straight into a glass of beer",
+  "words": [
+   [
+    2.72,
+    3.33,
+    "suddenly"
+   ],
+   [
+    3.52,
+    3.58,
+    "the"
+   ],
+   [
+    3.58,
+    3.82,
+    "little"
+   ],
+   [
+    3.82,
+    4.19,
+    "swimmer"
+   ],
+   [
+    4.19,
+    4.51,
+    "flies"
+   ],
+   [
+    4.51,
+    5.03,
+    "straight"
+   ],
+   [
+    5.03,
+    5.29,
+    "into(2)"
+   ],
+   [
+    5.29,
+    5.34,
+    "a"
+   ],
+   [
+    5.34,
+    5.65,
+    "glass"
+   ],
+   [
+    5.65,
+    5.74,
+    "of"
+   ],
+   [
+    5.74,
+    6.28,
+    "beer"
+   ]
+  ]
+ },
+ {
+  "start": 6.47,
+  "end": 8.28,
+  "text": "whoa wrong glass buddy",
+  "words": [
+   [
+    6.42,
+    6.82,
+    "whoa(2)"
+   ],
+   [
+    7.23,
+    7.5,
+    "wrong"
+   ],
+   [
+    7.5,
+    7.92,
+    "glass"
+   ],
+   [
+    7.92,
+    8.29,
+    "buddy"
+   ]
+  ]
+ },
+ {
+  "start": 8.74,
+  "end": 12.22,
+  "text": "he discovers a golden ocean filled with gigantic bubbles",
+  "words": [
+   [
+    8.71,
+    8.82,
+    "he"
+   ],
+   [
+    8.82,
+    9.32,
+    "discovers"
+   ],
+   [
+    9.32,
+    9.38,
+    "a"
+   ],
+   [
+    9.38,
+    9.89,
+    "golden"
+   ],
+   [
+    9.89,
+    10.33,
+    "ocean"
+   ],
+   [
+    10.33,
+    10.78,
+    "filled"
+   ],
+   [
+    10.78,
+    10.92,
+    "with(2)"
+   ],
+   [
+    10.92,
+    11.66,
+    "gigantic"
+   ],
+   [
+    11.66,
+    12.24,
+    "bubbles"
+   ]
+  ]
+ },
+ {
+  "start": 12.51,
+  "end": 14.76,
+  "text": "finally a five star resort",
+  "words": [
+   [
+    12.45,
+    13.35,
+    "finally"
+   ],
+   [
+    13.35,
+    13.42,
+    "a"
+   ],
+   [
+    13.42,
+    13.86,
+    "five"
+   ],
+   [
+    13.86,
+    14.16,
+    "star"
+   ],
+   [
+    14.16,
+    14.91,
+    "resort"
+   ]
+  ]
+ },
+ {
+  "start": 15.22,
+  "end": 17.2,
+  "text": "a tiny yeast cell floats past him",
+  "words": [
+   [
+    15.2,
+    15.27,
+    "a"
+   ],
+   [
+    15.27,
+    15.75,
+    "tiny"
+   ],
+   [
+    15.75,
+    16.08,
+    "yeast"
+   ],
+   [
+    16.08,
+    16.36,
+    "cell"
+   ],
+   [
+    16.36,
+    16.71,
+    "floats"
+   ],
+   [
+    16.71,
+    17.35,
+    "past"
+   ]
+  ]
+ },
+ {
+  "start": 17.66,
+  "end": 21.49,
+  "text": "during brewing yeast converts sugar into alcohol and carbon dioxide",
+  "words": [
+   [
+    17.61,
+    17.92,
+    "during(3)"
+   ],
+   [
+    17.92,
+    18.38,
+    "brewing"
+   ],
+   [
+    18.54,
+    18.88,
+    "yeast"
+   ],
+   [
+    18.88,
+    19.23,
+    "converts(2)"
+   ],
+   [
+    19.23,
+    19.66,
+    "sugar"
+   ],
+   [
+    19.66,
+    19.85,
+    "into(2)"
+   ],
+   [
+    19.85,
+    20.49,
+    "alcohol"
+   ],
+   [
+    20.49,
+    20.59,
+    "and(2)"
+   ],
+   [
+    20.59,
+    20.88,
+    "carbon"
+   ],
+   [
+    20.88,
+    21.64,
+    "dioxide"
+   ]
+  ]
+ },
+ {
+  "start": 21.9,
+  "end": 23.76,
+  "text": "so you're responsible for this party",
+  "words": [
+   [
+    21.85,
+    22.22,
+    "so"
+   ],
+   [
+    22.22,
+    22.53,
+    "you're"
+   ],
+   [
+    22.53,
+    23.11,
+    "responsible"
+   ],
+   [
+    23.11,
+    23.24,
+    "for(2)"
+   ],
+   [
+    23.24,
+    23.38,
+    "this"
+   ],
+   [
+    23.38,
+    23.91,
+    "party"
+   ]
+  ]
+ },
+ {
+  "start": 24.11,
+  "end": 24.85,
+  "text": "respect",
+  "words": [
+   [
+    24.1,
+    25.0,
+    "respect"
+   ]
+  ]
+ },
+ {
+  "start": 25.31,
+  "end": 28.59,
+  "text": "suddenly enormous bubbles launch him across the glass",
+  "words": [
+   [
+    25.28,
+    25.82,
+    "suddenly"
+   ],
+   [
+    26.08,
+    26.69,
+    "enormous(4)"
+   ],
+   [
+    26.69,
+    27.14,
+    "bubbles"
+   ],
+   [
+    27.14,
+    27.58,
+    "launch"
+   ],
+   [
+    27.58,
+    27.67,
+    "him(2)"
+   ],
+   [
+    27.67,
+    28.0,
+    "across"
+   ],
+   [
+    28.0,
+    28.08,
+    "the"
+   ],
+   [
+    28.08,
+    28.6,
+    "glass"
+   ]
+  ]
+ },
+ {
+  "start": 28.89,
+  "end": 29.52,
+  "text": "okay",
+  "words": [
+   [
+    28.94,
+    29.67,
+    "okay"
+   ]
+  ]
+ },
+ {
+  "start": 29.82,
+  "end": 30.99,
+  "text": "who turned on the jacuzzi",
+  "words": [
+   [
+    29.67,
+    29.91,
+    "who"
+   ],
+   [
+    29.91,
+    30.16,
+    "turned"
+   ],
+   [
+    30.16,
+    30.31,
+    "on"
+   ],
+   [
+    30.31,
+    30.38,
+    "the"
+   ],
+   [
+    30.38,
+    31.14,
+    "jacuzzi"
+   ]
+  ]
+ },
+ {
+  "start": 31.47,
+  "end": 33.96,
+  "text": "then the entire world begins to tilt",
+  "words": [
+   [
+    31.45,
+    31.85,
+    "then"
+   ],
+   [
+    31.85,
+    32.04,
+    "the(2)"
+   ],
+   [
+    32.04,
+    32.59,
+    "entire"
+   ],
+   [
+    32.59,
+    33.09,
+    "world"
+   ],
+   [
+    33.09,
+    33.41,
+    "begins"
+   ],
+   [
+    33.41,
+    33.52,
+    "to(3)"
+   ],
+   [
+    33.52,
+    34.11,
+    "tilt"
+   ]
+  ]
+ },
+ {
+  "start": 34.32,
+  "end": 35.71,
+  "text": "someone is drinking the beer",
+  "words": [
+   [
+    34.28,
+    34.69,
+    "someone"
+   ],
+   [
+    34.69,
+    34.81,
+    "is"
+   ],
+   [
+    34.81,
+    35.16,
+    "drinking"
+   ],
+   [
+    35.16,
+    35.24,
+    "the"
+   ],
+   [
+    35.24,
+    35.86,
+    "beer"
+   ]
+  ]
+ },
+ {
+  "start": 36.05,
+  "end": 37.82,
+  "text": "hey i haven't checked out yet",
+  "words": [
+   [
+    36.02,
+    36.6,
+    "hey"
+   ],
+   [
+    36.6,
+    36.68,
+    "i"
+   ],
+   [
+    36.68,
+    36.96,
+    "haven't(2)"
+   ],
+   [
+    36.96,
+    37.26,
+    "checked"
+   ],
+   [
+    37.26,
+    37.46,
+    "out"
+   ],
+   [
+    37.46,
+    37.97,
+    "yet"
+   ]
+  ]
+ },
+ {
+  "start": 38.26,
+  "end": 41.83,
+  "text": "he gets swept into a gigantic mouth and disappears down the throat",
+  "words": [
+   [
+    38.25,
+    38.35,
+    "he"
+   ],
+   [
+    38.35,
+    38.58,
+    "gets(2)"
+   ],
+   [
+    38.58,
+    38.98,
+    "swept"
+   ],
+   [
+    38.98,
+    39.19,
+    "into"
+   ],
+   [
+    39.19,
+    39.24,
+    "a"
+   ],
+   [
+    39.24,
+    39.93,
+    "gigantic"
+   ],
+   [
+    39.93,
+    40.33,
+    "mouth"
+   ],
+   [
+    40.33,
+    40.55,
+    "and(2)"
+   ],
+   [
+    40.55,
+    41.18,
+    "disappears(2)"
+   ],
+   [
+    41.18,
+    41.38,
+    "down"
+   ],
+   [
+    41.38,
+    41.44,
+    "the"
+   ],
+   [
+    41.44,
+    41.98,
+    "throat"
+   ]
+  ]
+ },
+ {
+  "start": 42.17,
+  "end": 44.54,
+  "text": "seriously another wrong entrance",
+  "words": [
+   [
+    42.14,
+    43.0,
+    "seriously"
+   ],
+   [
+    43.17,
+    43.7,
+    "another"
+   ],
+   [
+    43.7,
+    43.97,
+    "wrong"
+   ],
+   [
+    43.97,
+    44.69,
+    "entrance"
+   ]
+  ]
+ },
+ {
+  "start": 44.88,
+  "end": 47.31,
+  "text": "worst vip experience ever",
+  "words": [
+   [
+    44.86,
+    45.32,
+    "worst"
+   ],
+   [
+    45.32,
+    45.91,
+    "vip"
+   ],
+   [
+    45.91,
+    46.53,
+    "experience"
+   ],
+   [
+    46.67,
+    47.31,
+    "ever"
+   ]
+  ]
+ }
+]
