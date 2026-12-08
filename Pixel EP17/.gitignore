@@ -1,0 +1,4 @@
+Render/*.mp4
+Render/preview/
+Project/__pycache__/
+Audio_Mix/mix_premaster.wav
