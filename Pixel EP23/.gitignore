@@ -1,0 +1,8 @@
+Render/segments/
+Render/stills/
+Render/__pycache__/
+Render/render.log
+Render/EP23_video_silent.mp4
+Audio_Mix/*.wav
+Music/*.wav
+Sound_Effects/*.wav
